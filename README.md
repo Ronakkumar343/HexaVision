@@ -52,6 +52,8 @@ the conflict table it resolves.
 
 CAD v2.4d assembled and checked (24 mm leg clearance, all feet level).
 Firmware logic suite passing (14/14 checks: wave gait, sonar avoid, HSV
-classification, IMU tilt guard, power budget). BOM required total 67,350 PKR
-(spare servo + rounding buffer take it to 72,250), over the 60,000 cap by 7,350,
-so the parts order waits on funding.
+classification, IMU tilt guard, power budget). BOM refreshed Nov 29 with real
+Daraz cart prices and delivery to Mithi: 50,961 PKR for the 16 items sitting
+in the cart (4 of 12 servos included), about 9,000 under the 60,000 cap, but
+the complete build with all 12 servos, PCB fab and the ESP32-S3 module reads
+78,961, about 19,000 over, so the servo gap needs a decision before ordering.
