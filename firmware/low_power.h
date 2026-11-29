@@ -1,1 +1,26 @@
-CiNpZm5kZWYgTE9XX1BPV0VSX0gKI2RlZmluZSBMT1dfUE9XRVJfSAojaW5jbHVkZSA8QWRhZnJ1aXRfUFdNU2Vydm9Ecml2ZXIuaD4KCi8vIFNlcnZvIGlkbGUgcG9saWN5IGZvciB2MC4zOiBhZnRlciAzMCBzIHdpdGggbm8gY29tbWFuZCBhbmQgbm8gdmlzaW9uCi8vIHRhcmdldCwgUFdNIG1vZGUgc2xlZXAgKG1vZGUxIFNMRUVQIGJpdCkgLSBzZXJ2b3MgaG9sZCBtZWNoYW5pY2FsbHksCi8vIHRoZSBjaGlwIHN0b3BzIGRyaXZpbmcuIFdha2Ugb24gZmlyc3QgY29tbWFuZCAocmVzdGFydCBvc2NpbGxhdG9yKS4KLy8gU2F2ZSBlc3RpbWF0ZSAoZW5kdXJhbmNlIG1vZGVsIHYwLjIpOiB+MS40IEEgLT4gfjAuMDUgQSBhdCB0aGUgc2Vydm8KLy8gcmFpbCwgc3RyZXRjaGVzIHRoZSBkZW1vIHJlc2VydmUgYnkgcm91Z2hseSA2MC03MCBtaW4gb24gYSBmdWxsIHBhY2suCnZvaWQgcGNhX3NsZWVwKEFkYWZydWl0X1BXTVNlcnZvRHJpdmVyICZwd20pIHsKICB1aW50OF90IG1vZGUxID0gMHgxMDsgICAgICAgICAgICAvLyBTTEVFUCBiaXQgc2V0LCBvc2NpbGxhdG9yIG9mZgogIFdpcmUuYmVnaW5UcmFuc21pc3Npb24oMHg0MCk7CiAgV2lyZS53cml0ZSgweDAwKTsgICAgICAgICAgICAgICAgLy8gTU9ERTEKICBXaXJlLndyaXRlKG1vZGUxKTsKICBXaXJlLmVuZFRyYW5zbWlzc2lvbigpOwp9Cgp2b2lkIHBjYV93YWtlKEFkYWZydWl0X1BXTVNlcnZvRHJpdmVyICZwd20pIHsKICBXaXJlLmJlZ2luVHJhbnNtaXNzaW9uKDB4NDApOwogIFdpcmUud3JpdGUoMHgwMCk7CiAgV2lyZS53cml0ZSgweDAwKTsgICAgICAgICAgICAgICAgLy8gTU9ERTE6IGNsZWFyIFNMRUVQLCByZXN0YXJ0CiAgV2lyZS5lbmRUcmFuc21pc3Npb24oKTsKICBkZWxheU1pY3Jvc2Vjb25kcyg1MDApOyAgICAgICAgICAvLyBvc2NpbGxhdG9yIHJlc3RhcnQgcGVyIGRhdGFzaGVldAp9CiNlbmRpZgo=
+
+#ifndef LOW_POWER_H
+#define LOW_POWER_H
+#include <Adafruit_PWMServoDriver.h>
+
+// Servo idle policy for v0.3: after 30 s with no command and no vision
+// target, PWM mode sleep (mode1 SLEEP bit) - servos hold mechanically,
+// the chip stops driving. Wake on first command (restart oscillator).
+// Save estimate (endurance model v0.2): ~1.4 A -> ~0.05 A at the servo
+// rail, stretches the demo reserve by roughly 60-70 min on a full pack.
+void pca_sleep(Adafruit_PWMServoDriver &pwm) {
+  uint8_t mode1 = 0x10;            // SLEEP bit set, oscillator off
+  Wire.beginTransmission(0x40);
+  Wire.write(0x00);                // MODE1
+  Wire.write(mode1);
+  Wire.endTransmission();
+}
+
+void pca_wake(Adafruit_PWMServoDriver &pwm) {
+  Wire.beginTransmission(0x40);
+  Wire.write(0x00);
+  Wire.write(0x00);                // MODE1: clear SLEEP, restart
+  Wire.endTransmission();
+  delayMicroseconds(500);          // oscillator restart per datasheet
+}
+#endif

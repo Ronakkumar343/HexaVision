@@ -1,1 +1,22 @@
-Ci8vIHNob3dfbG9vcC5oIC0gTWFrZXIgRmFpcmUgZGVtbyBzY3JpcHQgZm9yIEhleGFWaXNpb24gKHYwLjMpCi8vIFN0YXRlczogV0FLRSAoc3RhZ2dlcmVkIHNlcnZvIGVuYWJsZSksIEdSRUVUICh3YXZlIGdhaXQgMSBjeWNsZSksCi8vIEZPTExPVyAodmlzaW9uOiByZS1jZW50ZXIgY29sb3JlZCB0YXJnZXQsIDQtZGVnIHR1cm4gc3RlcHMpLAovLyBPQlNUQUNMRSAoc29uYXIgPDIwIGNtIC0+IGhvcC1iZWF0IG9uIHdhdmUgZ2FpdCksIEJPVyAoZW5kIGxvb3ApCiNpZm5kZWYgU0hPV19MT09QX0gKI2RlZmluZSBTSE9XX0xPT1BfSAplbnVtIFNob3dTdGF0ZSB7IFNIT1dfV0FLRSwgU0hPV19HUkVFVCwgU0hPV19GT0xMT1csIFNIT1dfT0JTVEFDTEUsIFNIT1dfQk9XIH07CgpTaG93U3RhdGUgc2hvd19zdGVwKFNob3dTdGF0ZSBzLCBib29sIHRhcmdldF9vaywgZmxvYXQgc29uYXJfY20pIHsKICBzd2l0Y2ggKHMpIHsKICAgIGNhc2UgU0hPV19XQUtFOiAgICAgcmV0dXJuIFNIT1dfR1JFRVQ7ICAgICAgICAgICAgICAgICAgICAgLy8gYm9vdCBkb25lCiAgICBjYXNlIFNIT1dfR1JFRVQ6ICAgIHJldHVybiBTSE9XX0ZPTExPVzsgICAgICAgICAgICAgICAgICAgIC8vIG9uZSB3YXZlIGN5Y2xlCiAgICBjYXNlIFNIT1dfRk9MTE9XOiAgIGlmIChzb25hcl9jbSA8IDIwLjBmKSByZXR1cm4gU0hPV19PQlNUQUNMRTsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKCF0YXJnZXRfb2spICAgICAgcmV0dXJuIFNIT1dfT0JTVEFDTEU7IC8vIHNjYW4tbGl0ZTogaG9sZAogICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gU0hPV19GT0xMT1c7CiAgICBjYXNlIFNIT1dfT0JTVEFDTEU6IHJldHVybiBTSE9XX0ZPTExPVzsgICAgICAgICAgICAgICAgICAgIC8vIGFmdGVyIGNsZWFyIHN0ZXAKICAgIGNhc2UgU0hPV19CT1c6ICAgICAgcmV0dXJuIFNIT1dfV0FLRTsgICAgICAgICAgICAgICAgICAgICAgLy8gbG9vcCBmb3IgcXVldWUKICB9CiAgcmV0dXJuIHM7Cn0KI2VuZGlmCg==
+
+// show_loop.h - Maker Faire demo script for HexaVision (v0.3)
+// States: WAKE (staggered servo enable), GREET (wave gait 1 cycle),
+// FOLLOW (vision: re-center colored target, 4-deg turn steps),
+// OBSTACLE (sonar <20 cm -> hop-beat on wave gait), BOW (end loop)
+#ifndef SHOW_LOOP_H
+#define SHOW_LOOP_H
+enum ShowState { SHOW_WAKE, SHOW_GREET, SHOW_FOLLOW, SHOW_OBSTACLE, SHOW_BOW };
+
+ShowState show_step(ShowState s, bool target_ok, float sonar_cm) {
+  switch (s) {
+    case SHOW_WAKE:     return SHOW_GREET;                     // boot done
+    case SHOW_GREET:    return SHOW_FOLLOW;                    // one wave cycle
+    case SHOW_FOLLOW:   if (sonar_cm < 20.0f) return SHOW_OBSTACLE;
+                        if (!target_ok)      return SHOW_OBSTACLE; // scan-lite: hold
+                        return SHOW_FOLLOW;
+    case SHOW_OBSTACLE: return SHOW_FOLLOW;                    // after clear step
+    case SHOW_BOW:      return SHOW_WAKE;                      // loop for queue
+  }
+  return s;
+}
+#endif
