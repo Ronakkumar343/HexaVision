@@ -1,1 +1,287 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJHZXJiZXIgKFJTLTI3NFgpICsgRXhjZWxsb24gZXhwb3J0ZXIgZm9yIGhleGF2aXNpb25fcmV2My5raWNhZF9wY2IuCk5vIEtpQ2FkIENMSSBpbiB0aGlzIGVudmlyb25tZW50LCBzbyByZXYzJ3MgZmFiIHBhY2thZ2UgaXMgZ2VuZXJhdGVkIGhlcmUuCkxheWVyczogRi5DdSwgQi5DdSwgRi5NYXNrLCBCLk1hc2ssIEYuU2lsa3NjcmVlbiwgRWRnZS5DdXRzICsgRXhjZWxsb24gZHJpbGwuClBhZHMvdmlhcy90cmFjZXMgb25seSAodGhlIDMgem9uZXMgYXJlIGtlZXBvdXRzLCB0aGVyZSBhcmUgbm8gZmlsbGVkIHBvdXJzKS4KVXNhZ2U6IHB5dGhvbjMgdG9vbHMvZXhwb3J0X2dlcmJlcnMucHkgW291dF9kaXJdIiIiCmltcG9ydCBzeXMsIG9zLCByZSwgbWF0aCwgemlwZmlsZQpzeXMucGF0aC5pbnNlcnQoMCwgJy93b3Jrc3BhY2UvaGV4YXZpc2lvbi90b29scycpCmZyb20gcmV2M19jaGVja2VyIGltcG9ydCBwYXJzZQoKUENCID0gJ3JldjNfa2ljYWQvaGV4YXZpc2lvbl9yZXYzLmtpY2FkX3BjYicKT1VUID0gc3lzLmFyZ3ZbMV0gaWYgbGVuKHN5cy5hcmd2KSA+IDEgZWxzZSAncmV2M19raWNhZC9nZXJiZXJzJwpNQVNLX0VYUCA9IDAuMDUgICMgbWFzayBvcGVuaW5nIGV4cGFuc2lvbiBhcm91bmQgY29wcGVyCgpkZWYgVChlKToKICAgIHJldHVybiBlWzFdIGlmIGlzaW5zdGFuY2UoZSwgdHVwbGUpIGFuZCBsZW4oZSkgPT0gMiBhbmQgZVswXSA9PSAnYScgZWxzZSBOb25lCmRlZiB0ZyhlKToKICAgIHJldHVybiBUKGVbMF0pIGlmIGlzaW5zdGFuY2UoZSwgbGlzdCkgYW5kIGUgZWxzZSBOb25lCmRlZiBnZXQxKGUsIG5hbWUpOgogICAgZm9yIHggaW4gZVsxOl06CiAgICAgICAgaWYgaXNpbnN0YW5jZSh4LCBsaXN0KSBhbmQgeCBhbmQgdGcoeCkgPT0gbmFtZToKICAgICAgICAgICAgcmV0dXJuIHgKICAgIHJldHVybiBOb25lCmRlZiBrdihlLCBuYW1lLCBpZHgpOgogICAgbiA9IGdldDEoZSwgbmFtZSkKICAgIHJldHVybiBuW2lkeF1bMV0gaWYgbiBhbmQgbGVuKG4pID4gaWR4IGVsc2UgTm9uZQoKdHJlZSA9IHBhcnNlKG9wZW4oUENCKS5yZWFkKCkpCmlmIGxlbih0cmVlKSA9PSAxIGFuZCBpc2luc3RhbmNlKHRyZWVbMF0sIGxpc3QpOgogICAgdHJlZSA9IHRyZWVbMF0KCiMgLS0tLSBjb2xsZWN0IGdlb21ldHJ5CnNlZ3MgPSBbXSAgICMgKHgxLHkxLHgyLHkyLHdpZHRoLGxheWVyKQp2aWFzID0gW10gICAjICh4LHksc2l6ZSxkcmlsbCkKcGFkcyA9IFtdCnJlZnMgPSBbXQpyZWZzID0gW10gICAjICh4LHksdyxoLHNoYXBlLGxheWVyLGRyaWxsKQpmb3IgZSBpbiB0cmVlWzE6XToKICAgIGlmIG5vdCBpc2luc3RhbmNlKGUsIGxpc3QpIG9yIG5vdCBlOgogICAgICAgIGNvbnRpbnVlCiAgICBrID0gdGcoZSkKICAgIGlmIGsgPT0gJ2dyX2xpbmUnOgogICAgICAgIHMsIGVuID0gZ2V0MShlLCAnc3RhcnQnKSwgZ2V0MShlLCAnZW5kJykKICAgICAgICBsYXkgPSBrdihlLCAnbGF5ZXInLCAxKQogICAgICAgIHdpZCA9IGt2KGUsICd3aWR0aCcsIDEpCiAgICAgICAgaWYgd2lkIGlzIE5vbmU6CiAgICAgICAgICAgIHN0ID0gZ2V0MShlLCAnc3Ryb2tlJykKICAgICAgICAgICAgaWYgc3QgaXMgbm90IE5vbmU6CiAgICAgICAgICAgICAgICB3aWQgPSBrdihzdCwgJ3dpZHRoJywgMSkKICAgICAgICB3aWQgPSBmbG9hdCh3aWQgaWYgd2lkIGlzIG5vdCBOb25lIGVsc2UgMC4wNSkKICAgICAgICBzZWdzLmFwcGVuZCgoZmxvYXQoc1sxXVsxXSksIGZsb2F0KHNbMl1bMV0pLCBmbG9hdChlblsxXVsxXSksIGZsb2F0KGVuWzJdWzFdKSwgd2lkLCBsYXkpKQogICAgZWxpZiBrID09ICd2aWEnOgogICAgICAgIGEgPSBnZXQxKGUsICdhdCcpCiAgICAgICAgdmlhcy5hcHBlbmQoKGZsb2F0KGFbMV1bMV0pLCBmbG9hdChhWzJdWzFdKSwgZmxvYXQoa3YoZSwgJ3NpemUnLCAxKSksIGZsb2F0KGt2KGUsICdkcmlsbCcsIDEpKSkpCiAgICBlbGlmIGsgPT0gJ2Zvb3RwcmludCc6CiAgICAgICAgZmF0ID0gZ2V0MShlLCAnYXQnKTsgZngsIGZ5ID0gZmxvYXQoZmF0WzFdWzFdKSwgZmxvYXQoZmF0WzJdWzFdKQogICAgICAgIGZvciBwIGluIGVbMTpdOgogICAgICAgICAgICBpZiBpc2luc3RhbmNlKHAsIGxpc3QpIGFuZCBwIGFuZCB0ZyhwKSA9PSAncHJvcGVydHknIGFuZCBsZW4ocCkgPiAyIGFuZCBpc2luc3RhbmNlKHBbMV0sIHR1cGxlKSBhbmQgcFsxXVsxXSA9PSAnUmVmZXJlbmNlJzoKICAgICAgICAgICAgICAgIGxheV9wID0gZ2V0MShwLCAnbGF5ZXInKQogICAgICAgICAgICAgICAgbGF5X24gPSBsYXlfcFsxXVsxXSBpZiBsYXlfcCBpcyBub3QgTm9uZSBlbHNlICdGLlNpbGtTJwogICAgICAgICAgICAgICAgaWYgbGF5X24gPT0gJ0YuU2lsa1MnOgogICAgICAgICAgICAgICAgICAgIHBhdCA9IGdldDEocCwgJ2F0JykKICAgICAgICAgICAgICAgICAgICBveCwgb3kgPSAoZmxvYXQocGF0WzFdWzFdKSwgZmxvYXQocGF0WzJdWzFdKSkgaWYgcGF0IGlzIG5vdCBOb25lIGVsc2UgKDAuMCwgLTIuNSkKICAgICAgICAgICAgICAgICAgICByZWZzLmFwcGVuZCgocFsyXVsxXSwgZnggKyBveCwgZnkgKyBveSkpCiAgICAgICAgZm9yIHAgaW4gZVsxOl06CiAgICAgICAgICAgIGlmIGlzaW5zdGFuY2UocCwgbGlzdCkgYW5kIHAgYW5kIHRnKHApID09ICdwYWQnOgogICAgICAgICAgICAgICAgcGF0ID0gZ2V0MShwLCAnYXQnKTsgcHgsIHB5ID0gZmxvYXQocGF0WzFdWzFdKSwgZmxvYXQocGF0WzJdWzFdKQogICAgICAgICAgICAgICAgIyBwYWQgcm90YXRpb246IG9ubHkgMC85MCBvY2N1ciBoZXJlLCBmb2xkIGludG8gdy9oCiAgICAgICAgICAgICAgICBhbmcgPSBmbG9hdChwYXRbM11bMV0pIGlmIGxlbihwYXQpID4gMyBhbmQgcGF0WzNdWzBdID09ICdhJyBlbHNlIDAuMAogICAgICAgICAgICAgICAgcHN6ID0gZ2V0MShwLCAnc2l6ZScpOyB3LCBoID0gZmxvYXQocHN6WzFdWzFdKSwgZmxvYXQocHN6WzJdWzFdKQogICAgICAgICAgICAgICAgaWYgaW50KGFuZykgJSAxODAgPT0gOTA6CiAgICAgICAgICAgICAgICAgICAgdywgaCA9IGgsIHcKICAgICAgICAgICAgICAgIHNoYXBlID0ga3YocCwgJ3NoYXBlJywgMSkKICAgICAgICAgICAgICAgIGxheXMgPSBnZXQxKHAsICdsYXllcnMnKQogICAgICAgICAgICAgICAgbG5hbWVzID0gW3hbMV0gZm9yIHggaW4gbGF5c1sxOl1dIGlmIGxheXMgaXMgbm90IE5vbmUgZWxzZSBbXQogICAgICAgICAgICAgICAgZHIgPSBnZXQxKHAsICdkcmlsbCcpCiAgICAgICAgICAgICAgICBkcmlsbCA9IGZsb2F0KGRyWzFdWzFdKSBpZiBkciBpcyBub3QgTm9uZSBhbmQgZHJbMV0gZWxzZSBOb25lCiAgICAgICAgICAgICAgICBpZiBkcmlsbCBpcyBOb25lIGFuZCBkciBpcyBub3QgTm9uZToKICAgICAgICAgICAgICAgICAgICBmb3IgeCBpbiBkclsxOl06CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIGlzaW5zdGFuY2UoeCwgdHVwbGUpOgogICAgICAgICAgICAgICAgICAgICAgICAgICAgZHJpbGwgPSBmbG9hdCh4WzFdKTsgYnJlYWsKICAgICAgICAgICAgICAgIGxheWVycyA9ICdib3RoJyBpZiBhbnkoJy5DdScgaW4gbCBhbmQgbC5zdGFydHN3aXRoKCcqJykgZm9yIGwgaW4gbG5hbWVzKSBcCiAgICAgICAgICAgICAgICAgICAgZWxzZSAoJ0YnIGlmIGFueShsLnN0YXJ0c3dpdGgoJ0YnKSBhbmQgbC5lbmRzd2l0aCgnLkN1JykgZm9yIGwgaW4gbG5hbWVzKSBlbHNlICdCJykKICAgICAgICAgICAgICAgIHBhZHMuYXBwZW5kKChmeCArIHB4LCBmeSArIHB5LCB3LCBoLCBzaGFwZSBvciAnY2lyY2xlJywgbGF5ZXJzLCBkcmlsbCkpCgpmc2VncyA9IFtzIGZvciBzIGluIHNlZ3MgaWYgc1s1XSA9PSAnRi5DdSddCmJzZWdzID0gW3MgZm9yIHMgaW4gc2VncyBpZiBzWzVdID09ICdCLkN1J10KZXNlZ3MgPSBbcyBmb3IgcyBpbiBzZWdzIGlmIHNbNV0gPT0gJ0VkZ2UuQ3V0cyddCnNzZWdzID0gW3MgZm9yIHMgaW4gc2VncyBpZiBzWzVdID09ICdGLlNpbGtTJ10KZnBhZHMgPSBbcCBmb3IgcCBpbiBwYWRzIGlmIHBbNV0gaW4gKCdGJywgJ2JvdGgnKV0KYnBhZHMgPSBbcCBmb3IgcCBpbiBwYWRzIGlmIHBbNV0gaW4gKCdCJywgJ2JvdGgnKV0KCkJPQVJEX0ggPSA4MC4wCmRlZiBGWSh5KTogICMgS2lDYWQgeS1kb3duIC0+IGdlcmJlciB5LXVwCiAgICByZXR1cm4gQk9BUkRfSCAtIHkKZGVmIGdudW0odik6ICAjIGludGVnZXIgMWUtNiBtbSwgbm8gZGVjaW1hbCBwb2ludCAoRlNMQVgzNikKICAgIHJldHVybiAnJWQnICUgaW50KHJvdW5kKHYpKQoKY2xhc3MgR2VyYmVyOgogICAgZGVmIF9faW5pdF9fKHNlbGYsIG5hbWUpOgogICAgICAgIHNlbGYubmFtZSA9IG5hbWUKICAgICAgICBzZWxmLmhlYWQgPSBbJ0cwNCBIZXhhVmlzaW9uIHJldjMgJXMgLSBnZW5lcmF0ZWQgYnkgZXhwb3J0X2dlcmJlcnMucHkqJyAlIG5hbWUsCiAgICAgICAgICAgICAgICAgICAgICclRlNMQVgzNlkzNiolJywgJyVNT01NKiUnLCAnJUxQRColJywgJ0cwMSonXQogICAgICAgIHNlbGYuYXBzID0ge30gICAjIGNvZGUgLT4gZGVmaW5pdGlvbgogICAgICAgIHNlbGYuYm9keSA9IFtdCiAgICBkZWYgYXAoc2VsZiwga2luZCwgcGFyYW1zKToKICAgICAgICBmb3IgY29kZSwgKGsyLCBwMikgaW4gc2VsZi5hcHMuaXRlbXMoKToKICAgICAgICAgICAgaWYgazIgPT0ga2luZCBhbmQgcDIgPT0gcGFyYW1zOgogICAgICAgICAgICAgICAgcmV0dXJuIGNvZGUKICAgICAgICBjb2RlID0gJ0QlMDJkJyAlICgxMCArIGxlbihzZWxmLmFwcykpCiAgICAgICAgc2VsZi5hcHNbY29kZV0gPSAoa2luZCwgcGFyYW1zKQogICAgICAgIHJldHVybiBjb2RlCiAgICBkZWYgY2lyY2xlKHNlbGYsIGQpOgogICAgICAgIHJldHVybiBzZWxmLmFwKCdDJywgWyclLjZmJyAlIGRdKQogICAgZGVmIG9icm91bmQoc2VsZiwgdywgaCk6CiAgICAgICAgcmV0dXJuIHNlbGYuYXAoJ08nLCBbJyUuNmYnICUgdywgJyUuNmYnICUgaF0pCiAgICBkZWYgcmVjdChzZWxmLCB3LCBoKToKICAgICAgICByZXR1cm4gc2VsZi5hcCgnUicsIFsnJS42ZicgJSB3LCAnJS42ZicgJSBoXSkKICAgIGRlZiBsaW5lKHNlbGYsIGNvZGUsIHgxLCB5MSwgeDIsIHkyKToKICAgICAgICBzZWxmLmJvZHkuYXBwZW5kKCdEJXMqJyAlIGNvZGUpCiAgICAgICAgc2VsZi5ib2R5LmFwcGVuZCgnWCVzWSVzRDAyKicgJSAoZ251bSh4MSAqIDFlNiksIGdudW0oRlkoeTEpICogMWU2KSkpCiAgICAgICAgc2VsZi5ib2R5LmFwcGVuZCgnWCVzWSVzRDAxKicgJSAoZ251bSh4MiAqIDFlNiksIGdudW0oRlkoeTIpICogMWU2KSkpCiAgICBkZWYgZmxhc2goc2VsZiwgY29kZSwgeCwgeSk6CiAgICAgICAgc2VsZi5ib2R5LmFwcGVuZCgnRCVzKicgJSBjb2RlKQogICAgICAgIHNlbGYuYm9keS5hcHBlbmQoJ1glc1klc0QwMyonICUgKGdudW0oeCAqIDFlNiksIGdudW0oRlkoeSkgKiAxZTYpKSkKICAgIGRlZiB3cml0ZShzZWxmKToKICAgICAgICBvdXQgPSBsaXN0KHNlbGYuaGVhZCkKICAgICAgICBmb3IgY29kZSwgKGtpbmQsIHApIGluIHNvcnRlZChzZWxmLmFwcy5pdGVtcygpKToKICAgICAgICAgICAgb3V0LmFwcGVuZCgnJSVBREQlcyVzLCVzKiUlJyAlIChjb2RlLCBraW5kLCAnWCcuam9pbihwKSkpCiAgICAgICAgb3V0LmV4dGVuZChzZWxmLmJvZHkpCiAgICAgICAgb3V0LmFwcGVuZCgnTTAyKicpCiAgICAgICAgcmV0dXJuICdcbicuam9pbihvdXQpICsgJ1xuJwoKZGVmIHRyYWNlX2xheWVyKGcsIHNlZ3NfbGlzdCk6CiAgICB3aWR0aHMgPSB7fQogICAgZm9yICh4MSwgeTEsIHgyLCB5MiwgdywgX2wpIGluIHNlZ3NfbGlzdDoKICAgICAgICBjID0gZy5jaXJjbGUodykKICAgICAgICB3aWR0aHMuc2V0ZGVmYXVsdCh3LCBjKQogICAgICAgIGcubGluZShjLCB4MSwgeTEsIHgyLCB5MikKCmRlZiBwYWRfYXAocCwgZywgZXhwYW5kPTAuMCk6CiAgICAoeCwgeSwgdywgaCwgc2hhcGUsIF9sLCBfZCkgPSBwCiAgICBpZiBzaGFwZSBpbiAoJ2NpcmNsZScsICdyb3VuZHJlY3QnKToKICAgICAgICByZXR1cm4gZy5jaXJjbGUodyArIDIgKiBleHBhbmQpCiAgICBpZiBzaGFwZSA9PSAnb3ZhbCc6CiAgICAgICAgcmV0dXJuIGcub2Jyb3VuZCh3ICsgMiAqIGV4cGFuZCwgaCArIDIgKiBleHBhbmQpCiAgICByZXR1cm4gZy5yZWN0KHcgKyAyICogZXhwYW5kLCBoICsgMiAqIGV4cGFuZCkKCiMgLS0tLSBjb3BwZXIKZm9yIHNpZGUsIHNsLCBwbCBpbiAoKCdGLkN1JywgZnNlZ3MsIGZwYWRzKSwgKCdCLkN1JywgYnNlZ3MsIGJwYWRzKSk6CiAgICBnID0gR2VyYmVyKHNpZGUpCiAgICB0cmFjZV9sYXllcihnLCBzbCkKICAgIGZvciBwIGluIHBsOgogICAgICAgIGcuZmxhc2gocGFkX2FwKHAsIGcpLCBwWzBdLCBwWzFdKQogICAgZm9yICh4LCB5LCBzaXplLCBfZCkgaW4gdmlhczoKICAgICAgICBnLmZsYXNoKGcuY2lyY2xlKHNpemUpLCB4LCB5KQogICAgb3Blbihvcy5wYXRoLmpvaW4oT1VULCBzaWRlICsgJy5nYnInKSwgJ3cnKS53cml0ZShnLndyaXRlKCkpCgojIC0tLS0gbWFzayAoTFBEOiBmbGFzaGVkID0gb3BlbmluZykKZm9yIHNpZGUsIHBsIGluICgoJ0YuTWFzaycsIGZwYWRzKSwgKCdCLk1hc2snLCBicGFkcykpOgogICAgZyA9IEdlcmJlcihzaWRlKQogICAgZm9yIHAgaW4gcGw6CiAgICAgICAgZy5mbGFzaChwYWRfYXAocCwgZywgTUFTS19FWFApLCBwWzBdLCBwWzFdKQogICAgZm9yICh4LCB5LCBzaXplLCBfZCkgaW4gdmlhczoKICAgICAgICBnLmZsYXNoKGcuY2lyY2xlKHNpemUgKyAyICogTUFTS19FWFApLCB4LCB5KQogICAgb3Blbihvcy5wYXRoLmpvaW4oT1VULCBzaWRlICsgJy5nYnInKSwgJ3cnKS53cml0ZShnLndyaXRlKCkpCgojIC0tLS0gc2lsayAodHJhY2VzICsgcmVmZXJlbmNlIGRlc2lnbmF0b3JzIGFzIHN0cm9rZSB0ZXh0KQpnID0gR2VyYmVyKCdGLlNpbGtzY3JlZW4nKQp0cmFjZV9sYXllcihnLCBzc2VncykKCkZPTlQgPSB7CiAnQSc6IFtbKDAsNiksKDIsMCksKDQsNildLFsoMSw0KSwoMyw0KV1dLAogJ0InOiBbWygwLDYpLCgwLDApLCgyLjUsMCksKDMuNSwwLjcpLCgzLjUsMi4zKSwoMi41LDMpLCgwLDMpXSxbKDAsMyksKDIuNywzKSwoMy44LDMuOCksKDMuOCw1LjIpLCgyLjcsNiksKDAsNildXSwKICdDJzogW1soNCwxLjUpLCgzLDApLCgxLDApLCgwLDEuNSksKDAsNC41KSwoMSw2KSwoMyw2KSwoNCw0LjUpXV0sCiAnRCc6IFtbKDAsMCksKDAsNildLFsoMCwwKSwoMi41LDApLCg0LDEuNSksKDQsNC41KSwoMi41LDYpLCgwLDYpXV0sCiAnRSc6IFtbKDQsMCksKDAsMCksKDAsNiksKDQsNildLFsoMCwzKSwoMywzKV1dLAogJ0YnOiBbWyg0LDApLCgwLDApLCgwLDYpXSxbKDAsMyksKDMsMyldXSwKICdHJzogW1soNCwxLjUpLCgzLDApLCgxLDApLCgwLDEuNSksKDAsNC41KSwoMSw2KSwoMyw2KSwoNCw1KSwoNCwzKSwoMiwzKV1dLAogJ0gnOiBbWygwLDApLCgwLDYpXSxbKDQsMCksKDQsNildLFsoMCwzKSwoNCwzKV1dLAogJ0knOiBbWygxLDApLCgzLDApXSxbKDIsMCksKDIsNildLFsoMSw2KSwoMyw2KV1dLAogJ0onOiBbWygzLDYpLCgzLDAuNSksKDIuMiwwKSwoMC41LDApXV0sCiAnSyc6IFtbKDAsMCksKDAsNildLFsoNCwwKSwoMCwzKV0sWygwLDMpLCg0LDYpXV0sCiAnTCc6IFtbKDAsMCksKDAsNiksKDQsNildXSwKICdNJzogW1soMCw2KSwoMCwwKSwoMiwzKSwoNCwwKSwoNCw2KV1dLAogJ04nOiBbWygwLDYpLCgwLDApLCg0LDYpLCg0LDApXV0sCiAnTyc6IFtbKDEsMCksKDAsMS41KSwoMCw0LjUpLCgxLDYpLCgzLDYpLCg0LDQuNSksKDQsMS41KSwoMywwKSwoMSwwKV1dLAogJ1AnOiBbWygwLDYpLCgwLDApXSxbKDAsMCksKDIuNSwwKSwoMy43LDAuOCksKDMuNywyLjIpLCgyLjUsMyksKDAsMyldXSwKICdRJzogW1soMSwwKSwoMCwxLjUpLCgwLDQuNSksKDEsNiksKDMsNiksKDQsNC41KSwoNCwxLjUpLCgzLDApLCgxLDApXSxbKDIuNSw0LjUpLCg0LDYpXV0sCiAnUic6IFtbKDAsNiksKDAsMCldLFsoMCwwKSwoMi41LDApLCgzLjcsMC44KSwoMy43LDIuMiksKDIuNSwzKSwoMCwzKV0sWygyLDMpLCg0LDYpXV0sCiAnUyc6IFtbKDQsMSksKDMsMCksKDEsMCksKDAsMSksKDAsMiksKDEsMyksKDMsMyksKDQsNCksKDQsNSksKDMsNiksKDEsNiksKDAsNSldXSwKICdUJzogW1soMCwwKSwoNCwwKV0sWygyLDApLCgyLDYpXV0sCiAnVSc6IFtbKDAsMCksKDAsNC41KSwoMSw2KSwoMyw2KSwoNCw0LjUpLCg0LDApXV0sCiAnVic6IFtbKDAsMCksKDIsNiksKDQsMCldXSwKICdXJzogW1soMCwwKSwoMSw2KSwoMiwyKSwoMyw2KSwoNCwwKV1dLAogJ1gnOiBbWygwLDApLCg0LDYpXSxbKDAsNiksKDQsMCldXSwKICdZJzogW1soMCwwKSwoMiwzKV0sWyg0LDApLCgyLDMpXSxbKDIsMyksKDIsNildXSwKICdaJzogW1soMCwwKSwoNCwwKSwoMCw2KSwoNCw2KV1dLAogJzAnOiBbWygxLDApLCgwLDEuNSksKDAsNC41KSwoMSw2KSwoMyw2KSwoNCw0LjUpLCg0LDEuNSksKDMsMCksKDEsMCldXSwKICcxJzogW1soMC41LDEuNSksKDIsMCksKDIsNildLFsoMC41LDYpLCgzLjUsNildXSwKICcyJzogW1soMCwxLjUpLCgxLDApLCgzLDApLCg0LDEuNSksKDQsMyksKDAsNiksKDQsNildXSwKICczJzogW1soMCwxKSwoMSwwKSwoMywwKSwoNCwxKSwoNCwyLjUpLCgxLjUsMyldLFsoMS41LDMpLCgzLDMpLCg0LDMuNyksKDQsNSksKDMsNiksKDEsNiksKDAsNSldXSwKICc0JzogW1soMyw2KSwoMywwKV0sWygzLDApLCgwLDQpXSxbKDAsNCksKDQsNCldXSwKICc1JzogW1soNCwwKSwoMCwwKSwoMCwyLjgpLCgzLDIuOCksKDQsMy44KSwoNCw1KSwoMyw2KSwoMSw2KSwoMCw1KV1dLAogJzYnOiBbWygzLjUsMC41KSwoMi41LDApLCgxLDApLCgwLDEuNSksKDAsNC41KSwoMSw2KSwoMyw2KSwoNCw1KSwoNCwzLjUpLCgzLDIuOCksKDEsMi44KSwoMCwzLjUpXV0sCiAnNyc6IFtbKDAsMCksKDQsMCksKDEuNSw2KV1dLAogJzgnOiBbWygxLDApLCgwLDAuOCksKDAsMi4yKSwoMSwzKSwoMywzKSwoNCwyLjIpLCg0LDAuOCksKDMsMCksKDEsMCldLFsoMSwzKSwoMCwzLjgpLCgwLDUuMiksKDEsNiksKDMsNiksKDQsNS4yKSwoNCwzLjgpLCgzLDMpXV0sCiAnOSc6IFtbKDAuNSw1LjUpLCgxLjUsNiksKDMsNiksKDQsNC41KSwoNCwxLjUpLCgzLDApLCgxLDApLCgwLDEpLCgwLDIuNSksKDEsMy4yKSwoMywzLjIpLCg0LDIuNSldXSwKICctJzogW1soMC41LDMpLCgzLjUsMyldXSwKICcrJzogW1soMiwxKSwoMiw1KV0sWygwLDMpLCg0LDMpXV0sCiAnLic6IFtbKDIsNiksKDIsNS43KV1dLAogJy8nOiBbWygzLjUsMCksKDAuNSw2KV1dLAp9CkFEViA9IDUuNQoKZGVmIHRleHRfcG9seXModHh0LCBjeCwgY3ksIGhlaWdodD0xLjApOgogICAgIiIicG9seWxpbmVzIGluIEtpQ2FkIGNvb3JkcyAoeS1kb3duKSwgdGV4dCBjZW50ZXJlZCBhdCAoY3gsY3kpLiIiIgogICAgcyA9IGhlaWdodCAvIDYuMAogICAgdG90YWwgPSAobGVuKHR4dCkgLSAxKSAqIEFEViArIDQKICAgIHgwID0gY3ggLSB0b3RhbCAqIHMgLyAyLjAKICAgIHBvbHlzID0gW10KICAgIHB4ID0geDAKICAgIGZvciBjaCBpbiB0eHQ6CiAgICAgICAgZm9yIHBsIGluIEZPTlQuZ2V0KGNoLCBGT05UWycuJ10pOgogICAgICAgICAgICBwb2x5cy5hcHBlbmQoWyhweCArIGd4ICogcywgY3kgLSAzICogcyArIGd5ICogcykgZm9yIChneCwgZ3kpIGluIHBsXSkKICAgICAgICBweCArPSBBRFYgKiBzCiAgICByZXR1cm4gcG9seXMsICh4MCwgY3kgLSAzICogcywgeDAgKyB0b3RhbCAqIHMsIGN5ICsgMyAqIHMpCgpTSUxLX1QgPSAwLjE1CmRlZiBfcGFkX3JlY3RzKCk6CiAgICBvdXQgPSBbXQogICAgZm9yICh4LCB5LCB3LCBoLCBzaGFwZSwgbGF5LCBfZCkgaW4gcGFkczoKICAgICAgICBpZiBsYXkgbm90IGluICgnRicsICdib3RoJyk6CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgb3V0LmFwcGVuZCgoeCAtIHcgLyAyIC0gMC4yNSwgeSAtIGggLyAyIC0gMC4yNSwgeCArIHcgLyAyICsgMC4yNSwgeSArIGggLyAyICsgMC4yNSkpCiAgICByZXR1cm4gb3V0Cl9wYWRyID0gX3BhZF9yZWN0cygpCmRlZiBfaGl0cyh4MSwgeTEsIHgyLCB5Mik6CiAgICByZXR1cm4gYW55KG5vdCAoeDIgPCBhIG9yIHgxID4gYyBvciB5MiA8IGIgb3IgeTEgPiBkKSBmb3IgKGEsIGIsIGMsIGQpIGluIF9wYWRyKQpwbGFjZWQgPSAwCmZvciAobmFtZSwgdHgsIHR5KSBpbiByZWZzOgogICAgZm9yIGR4LCBkeSBpbiAoKDAsIDApLCAoMCwgLTEuNyksICgwLCAxLjcpLCAoLTIuMiwgMCksICgyLjIsIDApLAogICAgICAgICAgICAgICAgICAgKDAsIC0zLjApLCAoMCwgMy4wKSwgKC0zLjYsIDApLCAoMy42LCAwKSwKICAgICAgICAgICAgICAgICAgICgtMi4yLCAtMS43KSwgKDIuMiwgLTEuNyksICgtMi4yLCAxLjcpLCAoMi4yLCAxLjcpKToKICAgICAgICBwb2x5cywgYmIgPSB0ZXh0X3BvbHlzKG5hbWUsIHR4ICsgZHgsIHR5ICsgZHksIDEuMCkKICAgICAgICBpZiBub3QgX2hpdHMoYmJbMF0gLSAwLjIsIGJiWzFdIC0gMC4yLCBiYlsyXSArIDAuMiwgYmJbM10gKyAwLjIpOgogICAgICAgICAgICBjID0gZy5jaXJjbGUoU0lMS19UKQogICAgICAgICAgICBmb3IgcGwgaW4gcG9seXM6CiAgICAgICAgICAgICAgICBmb3IgKGF4LCBheSksIChieCwgYnkpIGluIHppcChwbCwgcGxbMTpdKToKICAgICAgICAgICAgICAgICAgICBnLmxpbmUoYywgYXgsIGF5LCBieCwgYnkpCiAgICAgICAgICAgIHBsYWNlZCArPSAxCiAgICAgICAgICAgIGJyZWFrCnByaW50KCdzaWxrIHJlZmRlcyBwbGFjZWQgJWQgb2YgJWQnICUgKHBsYWNlZCwgbGVuKHJlZnMpKSkKb3Blbihvcy5wYXRoLmpvaW4oT1VULCAnRi5TaWxrc2NyZWVuLmdicicpLCAndycpLndyaXRlKGcud3JpdGUoKSkKCiMgLS0tLSBlZGdlIGN1dHMgKGNsb3NlZCBwcm9maWxlIG5lZWRlZDogZW1pdCBhcyBkcmF3bikKZyA9IEdlcmJlcignRWRnZS5DdXRzJykKdHJhY2VfbGF5ZXIoZywgZXNlZ3MpCm9wZW4ob3MucGF0aC5qb2luKE9VVCwgJ0VkZ2UuQ3V0cy5nYnInKSwgJ3cnKS53cml0ZShnLndyaXRlKCkpCgojIC0tLS0gRXhjZWxsb24gZHJpbGwgKHZpYSBob2xlcyArIFRIVCBwYWQgaG9sZXMpCmhvbGVzID0gWyh4LCB5LCBkKSBmb3IgKHgsIHksIF9zLCBkKSBpbiB2aWFzIGlmIGRdCmhvbGVzICs9IFsocFswXSwgcFsxXSwgcFs2XSkgZm9yIHAgaW4gcGFkcyBpZiBwWzZdXQpieWQgPSB7fQpmb3IgKHgsIHksIGQpIGluIGhvbGVzOgogICAgYnlkLnNldGRlZmF1bHQoZCwgW10pLmFwcGVuZCgoeCwgeSkpCmRyID0gWydNNDgnLCAnRk1BVCxTVEFOREFSRCcsICc7IEhleGFWaXNpb24gcmV2MyBkcmlsbCwgZ2VuZXJhdGVkIGJ5IGV4cG9ydF9nZXJiZXJzLnB5J10KdG9vbHMgPSBzb3J0ZWQoYnlkKQpmb3IgaSwgZCBpbiBlbnVtZXJhdGUodG9vbHMpOgogICAgZHIuYXBwZW5kKCdUJWRDJS4zZicgJSAoaSArIDEsIGQpKQpkciArPSBbJyUnLCAnRzkwJywgJ0cwNScsICdNMzAnXVs6MF0gICMgcGxhY2Vob2xkZXIgcmVwbGFjZWQgYmVsb3cKZHIgPSBbJ000OCcsICdGTUFULFNUQU5EQVJEJywgJ0lOQ0gsVFonXSArIFsnOyB0b29sICVkID0gJS4zZiBtbScgJSAoaSArIDEsIGQpIGZvciBpLCBkIGluIGVudW1lcmF0ZSh0b29scyldCmRyMiA9IFsnTTQ4JywgJ01FVFJJQyxUWicsICdGTUFULFNUQU5EQVJEJ10KZm9yIGksIGQgaW4gZW51bWVyYXRlKHRvb2xzKToKICAgIGRyMi5hcHBlbmQoJ1QlZEMlLjNmJyAlIChpICsgMSwgZCkpCmRyMi5hcHBlbmQoJyUnKQpmb3IgaSwgZCBpbiBlbnVtZXJhdGUodG9vbHMpOgogICAgZHIyLmFwcGVuZCgnVCVkJyAlIChpICsgMSkpCiAgICBmb3IgKHgsIHkpIGluIGJ5ZFtkXToKICAgICAgICBkcjIuYXBwZW5kKCdYJTA2ZFklMDZkJyAlIChyb3VuZCh4ICogMTAwMCksIHJvdW5kKChCT0FSRF9IIC0geSkgKiAxMDAwKSkpCmRyMi5hcHBlbmQoJ1QwJyk7IGRyMi5hcHBlbmQoJ00zMCcpCm9wZW4ob3MucGF0aC5qb2luKE9VVCwgJ2hleGF2aXNpb25fcmV2My5kcmwnKSwgJ3cnKS53cml0ZSgnXG4nLmpvaW4oZHIyKSArICdcbicpCgpvcy5tYWtlZGlycyhPVVQsIGV4aXN0X29rPVRydWUpCnByaW50KCd3cm90ZSBnZXJiZXJzIHRvJywgT1VUKQpwcmludCgnRi5DdSBzZWdzICVkIHBhZHMgJWQgfCBCLkN1IHNlZ3MgJWQgcGFkcyAlZCB8IGVkZ2UgJWQgfCBzaWxrICVkIHwgdmlhcyAlZCB8IGhvbGVzICVkJwogICAgICAlIChsZW4oZnNlZ3MpLCBsZW4oZnBhZHMpLCBsZW4oYnNlZ3MpLCBsZW4oYnBhZHMpLCBsZW4oZXNlZ3MpLCBsZW4oc3NlZ3MpLCBsZW4odmlhcyksIGxlbihob2xlcykpKQo=
+#!/usr/bin/env python3
+"""Gerber (RS-274X) + Excellon exporter for hexavision_rev3.kicad_pcb.
+No KiCad CLI in this environment, so rev3's fab package is generated here.
+Layers: F.Cu, B.Cu, F.Mask, B.Mask, F.Silkscreen, Edge.Cuts + Excellon drill.
+Pads/vias/traces only (the 3 zones are keepouts, there are no filled pours).
+Usage: python3 tools/export_gerbers.py [out_dir]"""
+import sys, os, re, math, zipfile
+sys.path.insert(0, '/workspace/hexavision/tools')
+from rev3_checker import parse
+
+PCB = 'rev3_kicad/hexavision_rev3.kicad_pcb'
+OUT = sys.argv[1] if len(sys.argv) > 1 else 'rev3_kicad/gerbers'
+MASK_EXP = 0.05  # mask opening expansion around copper
+
+def T(e):
+    return e[1] if isinstance(e, tuple) and len(e) == 2 and e[0] == 'a' else None
+def tg(e):
+    return T(e[0]) if isinstance(e, list) and e else None
+def get1(e, name):
+    for x in e[1:]:
+        if isinstance(x, list) and x and tg(x) == name:
+            return x
+    return None
+def kv(e, name, idx):
+    n = get1(e, name)
+    return n[idx][1] if n and len(n) > idx else None
+
+tree = parse(open(PCB).read())
+if len(tree) == 1 and isinstance(tree[0], list):
+    tree = tree[0]
+
+# ---- collect geometry
+segs = []   # (x1,y1,x2,y2,width,layer)
+vias = []   # (x,y,size,drill)
+pads = []
+refs = []
+refs = []   # (x,y,w,h,shape,layer,drill)
+for e in tree[1:]:
+    if not isinstance(e, list) or not e:
+        continue
+    k = tg(e)
+    if k == 'gr_line':
+        s, en = get1(e, 'start'), get1(e, 'end')
+        lay = kv(e, 'layer', 1)
+        wid = kv(e, 'width', 1)
+        if wid is None:
+            st = get1(e, 'stroke')
+            if st is not None:
+                wid = kv(st, 'width', 1)
+        wid = float(wid if wid is not None else 0.05)
+        segs.append((float(s[1][1]), float(s[2][1]), float(en[1][1]), float(en[2][1]), wid, lay))
+    elif k == 'via':
+        a = get1(e, 'at')
+        vias.append((float(a[1][1]), float(a[2][1]), float(kv(e, 'size', 1)), float(kv(e, 'drill', 1))))
+    elif k == 'footprint':
+        fat = get1(e, 'at'); fx, fy = float(fat[1][1]), float(fat[2][1])
+        for p in e[1:]:
+            if isinstance(p, list) and p and tg(p) == 'property' and len(p) > 2 and isinstance(p[1], tuple) and p[1][1] == 'Reference':
+                lay_p = get1(p, 'layer')
+                lay_n = lay_p[1][1] if lay_p is not None else 'F.SilkS'
+                if lay_n == 'F.SilkS':
+                    pat = get1(p, 'at')
+                    ox, oy = (float(pat[1][1]), float(pat[2][1])) if pat is not None else (0.0, -2.5)
+                    refs.append((p[2][1], fx + ox, fy + oy))
+        for p in e[1:]:
+            if isinstance(p, list) and p and tg(p) == 'pad':
+                pat = get1(p, 'at'); px, py = float(pat[1][1]), float(pat[2][1])
+                # pad rotation: only 0/90 occur here, fold into w/h
+                ang = float(pat[3][1]) if len(pat) > 3 and pat[3][0] == 'a' else 0.0
+                psz = get1(p, 'size'); w, h = float(psz[1][1]), float(psz[2][1])
+                if int(ang) % 180 == 90:
+                    w, h = h, w
+                shape = kv(p, 'shape', 1)
+                lays = get1(p, 'layers')
+                lnames = [x[1] for x in lays[1:]] if lays is not None else []
+                dr = get1(p, 'drill')
+                drill = float(dr[1][1]) if dr is not None and dr[1] else None
+                if drill is None and dr is not None:
+                    for x in dr[1:]:
+                        if isinstance(x, tuple):
+                            drill = float(x[1]); break
+                layers = 'both' if any('.Cu' in l and l.startswith('*') for l in lnames) \
+                    else ('F' if any(l.startswith('F') and l.endswith('.Cu') for l in lnames) else 'B')
+                pads.append((fx + px, fy + py, w, h, shape or 'circle', layers, drill))
+
+fsegs = [s for s in segs if s[5] == 'F.Cu']
+bsegs = [s for s in segs if s[5] == 'B.Cu']
+esegs = [s for s in segs if s[5] == 'Edge.Cuts']
+ssegs = [s for s in segs if s[5] == 'F.SilkS']
+fpads = [p for p in pads if p[5] in ('F', 'both')]
+bpads = [p for p in pads if p[5] in ('B', 'both')]
+
+BOARD_H = 80.0
+def FY(y):  # KiCad y-down -> gerber y-up
+    return BOARD_H - y
+def gnum(v):  # integer 1e-6 mm, no decimal point (FSLAX36)
+    return '%d' % int(round(v))
+
+class Gerber:
+    def __init__(self, name):
+        self.name = name
+        self.head = ['G04 HexaVision rev3 %s - generated by export_gerbers.py*' % name,
+                     '%FSLAX36Y36*%', '%MOMM*%', '%LPD*%', 'G01*']
+        self.aps = {}   # code -> definition
+        self.body = []
+    def ap(self, kind, params):
+        for code, (k2, p2) in self.aps.items():
+            if k2 == kind and p2 == params:
+                return code
+        code = 'D%02d' % (10 + len(self.aps))
+        self.aps[code] = (kind, params)
+        return code
+    def circle(self, d):
+        return self.ap('C', ['%.6f' % d])
+    def obround(self, w, h):
+        return self.ap('O', ['%.6f' % w, '%.6f' % h])
+    def rect(self, w, h):
+        return self.ap('R', ['%.6f' % w, '%.6f' % h])
+    def line(self, code, x1, y1, x2, y2):
+        self.body.append('D%s*' % code)
+        self.body.append('X%sY%sD02*' % (gnum(x1 * 1e6), gnum(FY(y1) * 1e6)))
+        self.body.append('X%sY%sD01*' % (gnum(x2 * 1e6), gnum(FY(y2) * 1e6)))
+    def flash(self, code, x, y):
+        self.body.append('D%s*' % code)
+        self.body.append('X%sY%sD03*' % (gnum(x * 1e6), gnum(FY(y) * 1e6)))
+    def write(self):
+        out = list(self.head)
+        for code, (kind, p) in sorted(self.aps.items()):
+            out.append('%%ADD%s%s,%s*%%' % (code, kind, 'X'.join(p)))
+        out.extend(self.body)
+        out.append('M02*')
+        return '\n'.join(out) + '\n'
+
+def trace_layer(g, segs_list):
+    widths = {}
+    for (x1, y1, x2, y2, w, _l) in segs_list:
+        c = g.circle(w)
+        widths.setdefault(w, c)
+        g.line(c, x1, y1, x2, y2)
+
+def pad_ap(p, g, expand=0.0):
+    (x, y, w, h, shape, _l, _d) = p
+    if shape in ('circle', 'roundrect'):
+        return g.circle(w + 2 * expand)
+    if shape == 'oval':
+        return g.obround(w + 2 * expand, h + 2 * expand)
+    return g.rect(w + 2 * expand, h + 2 * expand)
+
+# ---- copper
+for side, sl, pl in (('F.Cu', fsegs, fpads), ('B.Cu', bsegs, bpads)):
+    g = Gerber(side)
+    trace_layer(g, sl)
+    for p in pl:
+        g.flash(pad_ap(p, g), p[0], p[1])
+    for (x, y, size, _d) in vias:
+        g.flash(g.circle(size), x, y)
+    open(os.path.join(OUT, side + '.gbr'), 'w').write(g.write())
+
+# ---- mask (LPD: flashed = opening)
+for side, pl in (('F.Mask', fpads), ('B.Mask', bpads)):
+    g = Gerber(side)
+    for p in pl:
+        g.flash(pad_ap(p, g, MASK_EXP), p[0], p[1])
+    for (x, y, size, _d) in vias:
+        g.flash(g.circle(size + 2 * MASK_EXP), x, y)
+    open(os.path.join(OUT, side + '.gbr'), 'w').write(g.write())
+
+# ---- silk (traces + reference designators as stroke text)
+g = Gerber('F.Silkscreen')
+trace_layer(g, ssegs)
+
+FONT = {
+ 'A': [[(0,6),(2,0),(4,6)],[(1,4),(3,4)]],
+ 'B': [[(0,6),(0,0),(2.5,0),(3.5,0.7),(3.5,2.3),(2.5,3),(0,3)],[(0,3),(2.7,3),(3.8,3.8),(3.8,5.2),(2.7,6),(0,6)]],
+ 'C': [[(4,1.5),(3,0),(1,0),(0,1.5),(0,4.5),(1,6),(3,6),(4,4.5)]],
+ 'D': [[(0,0),(0,6)],[(0,0),(2.5,0),(4,1.5),(4,4.5),(2.5,6),(0,6)]],
+ 'E': [[(4,0),(0,0),(0,6),(4,6)],[(0,3),(3,3)]],
+ 'F': [[(4,0),(0,0),(0,6)],[(0,3),(3,3)]],
+ 'G': [[(4,1.5),(3,0),(1,0),(0,1.5),(0,4.5),(1,6),(3,6),(4,5),(4,3),(2,3)]],
+ 'H': [[(0,0),(0,6)],[(4,0),(4,6)],[(0,3),(4,3)]],
+ 'I': [[(1,0),(3,0)],[(2,0),(2,6)],[(1,6),(3,6)]],
+ 'J': [[(3,6),(3,0.5),(2.2,0),(0.5,0)]],
+ 'K': [[(0,0),(0,6)],[(4,0),(0,3)],[(0,3),(4,6)]],
+ 'L': [[(0,0),(0,6),(4,6)]],
+ 'M': [[(0,6),(0,0),(2,3),(4,0),(4,6)]],
+ 'N': [[(0,6),(0,0),(4,6),(4,0)]],
+ 'O': [[(1,0),(0,1.5),(0,4.5),(1,6),(3,6),(4,4.5),(4,1.5),(3,0),(1,0)]],
+ 'P': [[(0,6),(0,0)],[(0,0),(2.5,0),(3.7,0.8),(3.7,2.2),(2.5,3),(0,3)]],
+ 'Q': [[(1,0),(0,1.5),(0,4.5),(1,6),(3,6),(4,4.5),(4,1.5),(3,0),(1,0)],[(2.5,4.5),(4,6)]],
+ 'R': [[(0,6),(0,0)],[(0,0),(2.5,0),(3.7,0.8),(3.7,2.2),(2.5,3),(0,3)],[(2,3),(4,6)]],
+ 'S': [[(4,1),(3,0),(1,0),(0,1),(0,2),(1,3),(3,3),(4,4),(4,5),(3,6),(1,6),(0,5)]],
+ 'T': [[(0,0),(4,0)],[(2,0),(2,6)]],
+ 'U': [[(0,0),(0,4.5),(1,6),(3,6),(4,4.5),(4,0)]],
+ 'V': [[(0,0),(2,6),(4,0)]],
+ 'W': [[(0,0),(1,6),(2,2),(3,6),(4,0)]],
+ 'X': [[(0,0),(4,6)],[(0,6),(4,0)]],
+ 'Y': [[(0,0),(2,3)],[(4,0),(2,3)],[(2,3),(2,6)]],
+ 'Z': [[(0,0),(4,0),(0,6),(4,6)]],
+ '0': [[(1,0),(0,1.5),(0,4.5),(1,6),(3,6),(4,4.5),(4,1.5),(3,0),(1,0)]],
+ '1': [[(0.5,1.5),(2,0),(2,6)],[(0.5,6),(3.5,6)]],
+ '2': [[(0,1.5),(1,0),(3,0),(4,1.5),(4,3),(0,6),(4,6)]],
+ '3': [[(0,1),(1,0),(3,0),(4,1),(4,2.5),(1.5,3)],[(1.5,3),(3,3),(4,3.7),(4,5),(3,6),(1,6),(0,5)]],
+ '4': [[(3,6),(3,0)],[(3,0),(0,4)],[(0,4),(4,4)]],
+ '5': [[(4,0),(0,0),(0,2.8),(3,2.8),(4,3.8),(4,5),(3,6),(1,6),(0,5)]],
+ '6': [[(3.5,0.5),(2.5,0),(1,0),(0,1.5),(0,4.5),(1,6),(3,6),(4,5),(4,3.5),(3,2.8),(1,2.8),(0,3.5)]],
+ '7': [[(0,0),(4,0),(1.5,6)]],
+ '8': [[(1,0),(0,0.8),(0,2.2),(1,3),(3,3),(4,2.2),(4,0.8),(3,0),(1,0)],[(1,3),(0,3.8),(0,5.2),(1,6),(3,6),(4,5.2),(4,3.8),(3,3)]],
+ '9': [[(0.5,5.5),(1.5,6),(3,6),(4,4.5),(4,1.5),(3,0),(1,0),(0,1),(0,2.5),(1,3.2),(3,3.2),(4,2.5)]],
+ '-': [[(0.5,3),(3.5,3)]],
+ '+': [[(2,1),(2,5)],[(0,3),(4,3)]],
+ '.': [[(2,6),(2,5.7)]],
+ '/': [[(3.5,0),(0.5,6)]],
+}
+ADV = 5.5
+
+def text_polys(txt, cx, cy, height=1.0):
+    """polylines in KiCad coords (y-down), text centered at (cx,cy)."""
+    s = height / 6.0
+    total = (len(txt) - 1) * ADV + 4
+    x0 = cx - total * s / 2.0
+    polys = []
+    px = x0
+    for ch in txt:
+        for pl in FONT.get(ch, FONT['.']):
+            polys.append([(px + gx * s, cy - 3 * s + gy * s) for (gx, gy) in pl])
+        px += ADV * s
+    return polys, (x0, cy - 3 * s, x0 + total * s, cy + 3 * s)
+
+SILK_T = 0.15
+def _pad_rects():
+    out = []
+    for (x, y, w, h, shape, lay, _d) in pads:
+        if lay not in ('F', 'both'):
+            continue
+        out.append((x - w / 2 - 0.25, y - h / 2 - 0.25, x + w / 2 + 0.25, y + h / 2 + 0.25))
+    return out
+_padr = _pad_rects()
+def _hits(x1, y1, x2, y2):
+    return any(not (x2 < a or x1 > c or y2 < b or y1 > d) for (a, b, c, d) in _padr)
+placed = 0
+for (name, tx, ty) in refs:
+    for dx, dy in ((0, 0), (0, -1.7), (0, 1.7), (-2.2, 0), (2.2, 0),
+                   (0, -3.0), (0, 3.0), (-3.6, 0), (3.6, 0),
+                   (-2.2, -1.7), (2.2, -1.7), (-2.2, 1.7), (2.2, 1.7)):
+        polys, bb = text_polys(name, tx + dx, ty + dy, 1.0)
+        if not _hits(bb[0] - 0.2, bb[1] - 0.2, bb[2] + 0.2, bb[3] + 0.2):
+            c = g.circle(SILK_T)
+            for pl in polys:
+                for (ax, ay), (bx, by) in zip(pl, pl[1:]):
+                    g.line(c, ax, ay, bx, by)
+            placed += 1
+            break
+print('silk refdes placed %d of %d' % (placed, len(refs)))
+open(os.path.join(OUT, 'F.Silkscreen.gbr'), 'w').write(g.write())
+
+# ---- edge cuts (closed profile needed: emit as drawn)
+g = Gerber('Edge.Cuts')
+trace_layer(g, esegs)
+open(os.path.join(OUT, 'Edge.Cuts.gbr'), 'w').write(g.write())
+
+# ---- Excellon drill (via holes + THT pad holes)
+holes = [(x, y, d) for (x, y, _s, d) in vias if d]
+holes += [(p[0], p[1], p[6]) for p in pads if p[6]]
+byd = {}
+for (x, y, d) in holes:
+    byd.setdefault(d, []).append((x, y))
+dr = ['M48', 'FMAT,STANDARD', '; HexaVision rev3 drill, generated by export_gerbers.py']
+tools = sorted(byd)
+for i, d in enumerate(tools):
+    dr.append('T%dC%.3f' % (i + 1, d))
+dr += ['%', 'G90', 'G05', 'M30'][:0]  # placeholder replaced below
+dr = ['M48', 'FMAT,STANDARD', 'INCH,TZ'] + ['; tool %d = %.3f mm' % (i + 1, d) for i, d in enumerate(tools)]
+dr2 = ['M48', 'METRIC,TZ', 'FMAT,STANDARD']
+for i, d in enumerate(tools):
+    dr2.append('T%dC%.3f' % (i + 1, d))
+dr2.append('%')
+for i, d in enumerate(tools):
+    dr2.append('T%d' % (i + 1))
+    for (x, y) in byd[d]:
+        dr2.append('X%06dY%06d' % (round(x * 1000), round((BOARD_H - y) * 1000)))
+dr2.append('T0'); dr2.append('M30')
+open(os.path.join(OUT, 'hexavision_rev3.drl'), 'w').write('\n'.join(dr2) + '\n')
+
+os.makedirs(OUT, exist_ok=True)
+print('wrote gerbers to', OUT)
+print('F.Cu segs %d pads %d | B.Cu segs %d pads %d | edge %d | silk %d | vias %d | holes %d'
+      % (len(fsegs), len(fpads), len(bsegs), len(bpads), len(esegs), len(ssegs), len(vias), len(holes)))
