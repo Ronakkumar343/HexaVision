@@ -1,1 +1,43 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJCYXRjaC1leHBvcnQgU1RFUCBmaWxlcyBmcm9tIGEgRnJlZUNBRCBhc3NlbWJseS4KClVzYWdlIChpbnNpZGUgRnJlZUNBRCdzIHB5dGhvbiwgb3IgZnJlZWNhZGNtZCk6CiAgICBmcmVlY2FkY21kIHRvb2xzL2V4cG9ydF9zdGVwLnB5IC0tIDxhc3NlbWJseS5GQ1N0ZD4gPG91dF9kaXI+CgpFeHBvcnRzIGV2ZXJ5IFBhcnQ6OkZlYXR1cmUgc29saWQgYXMgPGxhYmVsPi5zdGVwIGludG8gb3V0X2Rpci4KU2tpcHMgc2tldGNoZXMsIHNwcmVhZHNoZWV0LWRyaXZlbiBwYXJhbXMgYW5kIGFscmVhZHktY29tcG91bmQgZW1wdGllcy4KIiIiCmltcG9ydCBvcwppbXBvcnQgc3lzCgppbXBvcnQgRnJlZUNBRAppbXBvcnQgUGFydAoKCmRlZiBleHBvcnRfYWxsKGFzbV9wYXRoLCBvdXRfZGlyKToKICAgIG9zLm1ha2VkaXJzKG91dF9kaXIsIGV4aXN0X29rPVRydWUpCiAgICBkb2MgPSBGcmVlQ0FELm9wZW5Eb2N1bWVudChhc21fcGF0aCkKICAgIGNvdW50ID0gMAogICAgZm9yIG9iaiBpbiBkb2MuT2JqZWN0czoKICAgICAgICBpZiBub3Qgb2JqLmlzRGVyaXZlZEZyb20oIlBhcnQ6OkZlYXR1cmUiKToKICAgICAgICAgICAgY29udGludWUKICAgICAgICBpZiBvYmouVHlwZUlkIGluICgiU2tldGNoZXI6OlNrZXRjaE9iamVjdCIsICJQYXJ0OjpDb21wb3VuZDIiKToKICAgICAgICAgICAgY29udGludWUKICAgICAgICBzaGFwZSA9IGdldGF0dHIob2JqLCAiU2hhcGUiLCBOb25lKQogICAgICAgIGlmIHNoYXBlIGlzIE5vbmUgb3Igc2hhcGUuaXNOdWxsKCkgb3Igbm90IHNoYXBlLlNvbGlkczoKICAgICAgICAgICAgY29udGludWUKICAgICAgICBuYW1lID0gIiIuam9pbihjIGlmIGMuaXNhbG51bSgpIG9yIGMgaW4gIi1fIiBlbHNlICJfIiBmb3IgYyBpbiBvYmouTGFiZWwpCiAgICAgICAgb3V0ID0gb3MucGF0aC5qb2luKG91dF9kaXIsIGYie25hbWV9LnN0ZXAiKQogICAgICAgIFBhcnQuZXhwb3J0KFtvYmpdLCBvdXQpCiAgICAgICAgcHJpbnQoZiJleHBvcnRlZCB7b3V0fSIpCiAgICAgICAgY291bnQgKz0gMQogICAgcHJpbnQoZiJkb25lOiB7Y291bnR9IFNURVAgZmlsZXMiKQogICAgcmV0dXJuIGNvdW50CgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIGFyZ3MgPSBbYSBmb3IgYSBpbiBzeXMuYXJndlsxOl0gaWYgbm90IGEuc3RhcnRzd2l0aCgiLSIpXQogICAgaWYgbGVuKGFyZ3MpIDwgMjoKICAgICAgICBwcmludChfX2RvY19fKQogICAgICAgIHN5cy5leGl0KDIpCiAgICBleHBvcnRfYWxsKGFyZ3NbMF0sIGFyZ3NbMV0pCg==
+#!/usr/bin/env python3
+"""Batch-export STEP files from a FreeCAD assembly.
+
+Usage (inside FreeCAD's python, or freecadcmd):
+    freecadcmd tools/export_step.py -- <assembly.FCStd> <out_dir>
+
+Exports every Part::Feature solid as <label>.step into out_dir.
+Skips sketches, spreadsheet-driven params and already-compound empties.
+"""
+import os
+import sys
+
+import FreeCAD
+import Part
+
+
+def export_all(asm_path, out_dir):
+    os.makedirs(out_dir, exist_ok=True)
+    doc = FreeCAD.openDocument(asm_path)
+    count = 0
+    for obj in doc.Objects:
+        if not obj.isDerivedFrom("Part::Feature"):
+            continue
+        if obj.TypeId in ("Sketcher::SketchObject", "Part::Compound2"):
+            continue
+        shape = getattr(obj, "Shape", None)
+        if shape is None or shape.isNull() or not shape.Solids:
+            continue
+        name = "".join(c if c.isalnum() or c in "-_" else "_" for c in obj.Label)
+        out = os.path.join(out_dir, f"{name}.step")
+        Part.export([obj], out)
+        print(f"exported {out}")
+        count += 1
+    print(f"done: {count} STEP files")
+    return count
+
+
+if __name__ == "__main__":
+    args = [a for a in sys.argv[1:] if not a.startswith("-")]
+    if len(args) < 2:
+        print(__doc__)
+        sys.exit(2)
+    export_all(args[0], args[1])

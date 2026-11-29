@@ -1,1 +1,42 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJTdGF0aWMgcGluLWNvbmZsaWN0IGNoZWNrIGFjcm9zcyB0aGUgSGV4YVZpc2lvbiBmaXJtd2FyZSBzb3VyY2VzLgoKUmVhZHMgdGhlICNkZWZpbmUgU0RBX1BJTi1zdHlsZSBwaW4gZGVmaW5lcyBvdXQgb2YgZmlybXdhcmUvKi5pbm8gYW5kICouaAphbmQgcmVwb3J0cyBhbnkgR1BJTyBjbGFpbWVkIGJ5IHR3byBvciBtb3JlIHBlcmlwaGVyYWxzLiBNYWNoaW5lLWNoZWNrYWJsZQpjb21wYW5pb24gdG8gZG9jcy9LSUNBRF9SRVYzX1BJTk1BUC5tZCAod2hpY2ggc3RheXMgUFJPUE9TRUQgdW50aWwgUm9uYWsKc2lnbnMgb2ZmOyBub3RoaW5nIGdldHMgcm91dGVkIG9uIHRoaXMgc2NyaXB0J3Mgd29yZCBhbG9uZSkuCgpVc2FnZTogcHl0aG9uMyB0b29scy9waW5fY29uZmxpY3RfY2hlY2sucHkgW2Zpcm13YXJlX2Rpcl0KIiIiCmltcG9ydCBvcywgcmUsIHN5cywgY29sbGVjdGlvbnMKClBJTl9SRSA9IHJlLmNvbXBpbGUociIjZGVmaW5lXHMrKFtBLVowLTlfXSooPzpQSU58VlNZTkN8WENMS3xIUkVGfFBDTEt8VFJJR3xFQ0hPfFNEQXxTQ0x8U0lPRHxTSU9DfEdQSU8pW0EtWjAtOV9dKilccysoXGQrKVxiIikKCmRlZiBzY2FuKGQpOgogICAgY2xhaW1zID0gY29sbGVjdGlvbnMuZGVmYXVsdGRpY3QobGlzdCkKICAgIGZvciBmbiBpbiBzb3J0ZWQob3MubGlzdGRpcihkKSk6CiAgICAgICAgaWYgbm90IGZuLmVuZHN3aXRoKCgiLmlubyIsICIuaCIpKToKICAgICAgICAgICAgY29udGludWUKICAgICAgICBzcmMgPSBvcGVuKG9zLnBhdGguam9pbihkLCBmbikpLnJlYWQoKQogICAgICAgICMgc2tpcCB0aGUgcmV2My1wcm9wb3NlZCBibG9jazogaXQgaXMgY2xlYXJseSBtYXJrZWQKICAgICAgICBmb3IgbSBpbiBQSU5fUkUuZmluZGl0ZXIoc3JjKToKICAgICAgICAgICAgbmFtZSwgcGluID0gbS5ncm91cCgxKSwgaW50KG0uZ3JvdXAoMikpCiAgICAgICAgICAgIGNsYWltc1twaW5dLmFwcGVuZChmIntuYW1lfSAoe2ZufSkiKQogICAgcmV0dXJuIGNsYWltcwoKZGVmIG1haW4oKToKICAgIGQgPSBzeXMuYXJndlsxXSBpZiBsZW4oc3lzLmFyZ3YpID4gMSBlbHNlICJmaXJtd2FyZSIKICAgIGNsYWltcyA9IHNjYW4oZCkKICAgIGNvbmZsaWN0cyA9IHtwOiB2IGZvciBwLCB2IGluIGNsYWltcy5pdGVtcygpIGlmIGxlbih2KSA+IDF9CiAgICBwcmludChmImNoZWNrZWQge2R9OiB7c3VtKGxlbih2KSBmb3IgdiBpbiBjbGFpbXMudmFsdWVzKCkpfSBwaW4gY2xhaW1zLCAiCiAgICAgICAgICBmIntsZW4oY2xhaW1zKX0gdW5pcXVlIEdQSU8iKQogICAgaWYgY29uZmxpY3RzOgogICAgICAgIHByaW50KCJDT05GTElDVFM6IikKICAgICAgICBmb3IgcCBpbiBzb3J0ZWQoY29uZmxpY3RzKToKICAgICAgICAgICAgcHJpbnQoZiIgIEdQSU8ge3B9OiAiICsgIiB8ICIuam9pbihjb25mbGljdHNbcF0pKQogICAgICAgIHJldHVybiAxCiAgICBwcmludCgibm8gY29uZmxpY3RzIGluIHRoZSBkZWZpbmVzIGFzIHdyaXR0ZW4iKQogICAgcmV0dXJuIDAKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBzeXMuZXhpdChtYWluKCkpCg==
+#!/usr/bin/env python3
+"""Static pin-conflict check across the HexaVision firmware sources.
+
+Reads the #define SDA_PIN-style pin defines out of firmware/*.ino and *.h
+and reports any GPIO claimed by two or more peripherals. Machine-checkable
+companion to docs/KICAD_REV3_PINMAP.md (which stays PROPOSED until Ronak
+signs off; nothing gets routed on this script's word alone).
+
+Usage: python3 tools/pin_conflict_check.py [firmware_dir]
+"""
+import os, re, sys, collections
+
+PIN_RE = re.compile(r"#define\s+([A-Z0-9_]*(?:PIN|VSYNC|XCLK|HREF|PCLK|TRIG|ECHO|SDA|SCL|SIOD|SIOC|GPIO)[A-Z0-9_]*)\s+(\d+)\b")
+
+def scan(d):
+    claims = collections.defaultdict(list)
+    for fn in sorted(os.listdir(d)):
+        if not fn.endswith((".ino", ".h")):
+            continue
+        src = open(os.path.join(d, fn)).read()
+        # skip the rev3-proposed block: it is clearly marked
+        for m in PIN_RE.finditer(src):
+            name, pin = m.group(1), int(m.group(2))
+            claims[pin].append(f"{name} ({fn})")
+    return claims
+
+def main():
+    d = sys.argv[1] if len(sys.argv) > 1 else "firmware"
+    claims = scan(d)
+    conflicts = {p: v for p, v in claims.items() if len(v) > 1}
+    print(f"checked {d}: {sum(len(v) for v in claims.values())} pin claims, "
+          f"{len(claims)} unique GPIO")
+    if conflicts:
+        print("CONFLICTS:")
+        for p in sorted(conflicts):
+            print(f"  GPIO {p}: " + " | ".join(conflicts[p]))
+        return 1
+    print("no conflicts in the defines as written")
+    return 0
+
+if __name__ == "__main__":
+    sys.exit(main())
