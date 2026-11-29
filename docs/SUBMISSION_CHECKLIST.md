@@ -14,4 +14,4 @@ Maps the 6-step wizard to what exists. Owner column: R = Ronak's to do
 
 Timeline check: board stays gated on Ronak's go-ahead (< 4,000 PKR fab).
 Routing holds at 36/39 nets (holdouts CAM_D4, PWR_3V3, I2C_SCL need the
-J5 pinout redesign, see the routing blockers doc). Final form Dec 9.
+J5 pinout redesign, see docs/ROUTING_BLOCKERS.md). Final form Dec 9.
