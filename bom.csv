@@ -1,21 +1,23 @@
 item,qty,unit_pkr,total_pkr,status / live price check,source / link
-"TD-8120MG 20KG waterproof digital servo (Daraz substitute for the DS3218MG), same torque class",12,3500,42000,"live page read Nov 29: Rs 3,500, in stock, add-to-cart open, MAX 3 PER ORDER so the cart takes 4 adds; multanelectronics DS3218MG 3,850 is still the exact-part fallback",https://www.daraz.pk/products/td-8120mg-20-kg-i1986072296.html
-PCA9685 16-channel PWM servo driver,1,3934,3934,"live page read Nov 29: Rs 3,934 in stock; every Daraz listing of this module now sits 3,900-4,100 (the old 650 digilog estimate is stale); digilog.pk/robostan.pk may still be cheaper if verified at order time",https://www.daraz.pk/products/16-1-9685-i1984893036.html
-GY-521 MPU6050 IMU,1,580,580,live page read Nov 29: Rs 580 in stock,https://www.daraz.pk/products/gy-521-mpu6050-3-i1959895371.html
-ESP32-CAM board with OV2640 2MP (camera donor for HexaShield; bare 24-pin OV2640 is not on Daraz),1,2500,2500,"live page read Nov 29: Rs 2,500 in stock",https://www.daraz.pk/products/esp32-cam-ov2640-2mp-i1954826047.html
-HC-SR04 ultrasonic sensor,1,300,300,live page read Nov 29: Rs 300 in stock,https://www.daraz.pk/products/hc-sr04-hc-sr04-i418243465.html
-Turnigy 2200mAh 3S 11.1V 25C LiPo XT60/T-plug,1,10470,10470,"live page read Nov 29: Rs 10,470 in stock; ONLY 3S 2200 listing on Daraz, 5,570 over the old 4,900 estimate - biggest budget lever",https://www.daraz.pk/products/3s-2200-v-25c-t-i419890607.html
-LM2596 buck converter module,1,240,240,live page read Nov 29: Rs 240 in stock,https://www.daraz.pk/products/lm2596-adjustable-dc-step-down-power-supply-2596-module-i420969804.html
-PLA+ filament 1.75mm 1kg (JAMG HE),1,6000,6000,"live page read Nov 29: Rs 6,000 in stock; Sunlu 7,499; cheapest TPU on Daraz ~5,400 for 0.5kg",https://www.daraz.pk/products/jamg-he-pla-3d-175mm-1kgroll-i461544310.html
-XT60 connector pair (male/female),1,230,230,live page read Nov 29: Rs 230 in stock,https://www.daraz.pk/products/xt60-rc-i231926991.html
-Silicone wire 14-30AWG 5m set (16AWG legs for the power runs),1,1364,1364,"live page read Nov 29: Rs 1,364 in stock; confirm the 16AWG variant price at cart",https://www.daraz.pk/products/5m-14-30-awg-i1958839130.html
-M2/M2.5/M3 screw and nut kit 250pcs,1,2166,2166,"live page read Nov 29: Rs 2,166 in stock",https://www.daraz.pk/products/m2-m25-m3-250500pcs-i1954210452.html
-iMAX B3 Pro 2-3S LiPo balance charger,1,1900,1900,"live page read Nov 29: Rs 1,900 in stock",https://www.daraz.pk/products/rc-b3-2-3s-i1977182039.html
-15A blade fuses 10-pack (2A-40A kit),1,160,160,live page read Nov 29: Rs 160 in stock,https://www.daraz.pk/products/10-1a-2a-3a-5a-75a-10a-15a-20a-25a-30a-35a-40a-i360182920.html
-Inline blade fuse holder with 16AWG leads,1,1578,1578,"live page read Nov 29: Rs 1,578 in stock; every fuse-holder listing on Daraz runs 1,500-1,800 today",https://www.daraz.pk/products/1-10a-16awg-i1956981525.html
-"2200uF 16V electrolytic capacitors 5-pack (need 2, 3 spare)",1,600,600,live page read Nov 29: Rs 600 in stock,https://www.daraz.pk/products/5pcs-2200uf-16v-aluminum-electrolytic-capacitor-radial-2200mf16v-i436368673.html
+"TD-8120MG 20KG waterproof digital servo (Daraz substitute for the DS3218MG), same torque class",12,3500,42000,"cart read Nov 29: only about 4 units landed in the cart (the seller caps 3 per order and the listing now shows 1 in stock, so 3 of the 4 may not fulfill); the other 8 of 12 are NOT in the cart and add ~28,000 - this is the budget gap; multanelectronics DS3218MG 3,850 is the exact-part fallback",https://www.daraz.pk/products/i1986072296-s14081726452.html
+PCA9685 16-channel PWM servo driver,1,3934,3934,"in cart Nov 29 at Rs 3,934; every Daraz listing of this module sits 3,900-4,100 (the old 650 digilog estimate is stale)",https://www.daraz.pk/products/16-1-9685-i1984893036.html
+GY-521 MPU6050 IMU,1,702,702,"in cart Nov 29: Rs 702 substitute from iot_lahore because the Rs 580 listing went out of stock (+122)",https://www.daraz.pk/products/i1980295202-s14068660958.html
+ESP32-CAM board with OV2640 2MP (camera donor for HexaShield; bare 24-pin OV2640 is not on Daraz),1,2500,2500,in cart Nov 29 at Rs 2,500,https://www.daraz.pk/products/i1954826047-s14015875723.html
+HC-SR04 ultrasonic sensor,1,343,343,"in cart Nov 29: Rs 343 substitute from Arduino Mart because the Rs 300 listing went out of stock (+43)",https://www.daraz.pk/products/i430753048-s2054586770.html
+Turnigy 2200mAh 3S 11.1V 25C LiPo XT60/T-plug,1,10470,10470,"in cart Nov 29 at Rs 10,470; still the only 3S 2200 listing on Daraz and the biggest single line",https://www.daraz.pk/products/i419890607-s1984853125.html
+LM2596 buck converter module,1,500,500,"in cart Nov 29: Rs 500 for the LED-voltmeter version because the plain Rs 240 module was unavailable (+260)",https://www.daraz.pk/products/i1959927742-s14025728078.html
+PLA+ filament 1.75mm 1kg (JAMG HE),1,6000,6000,"in cart Nov 29 at Rs 6,000; Sunlu 7,499; cheapest TPU on Daraz ~5,400 for 0.5kg",https://www.daraz.pk/products/i461544310-s2194007790.html
+XT60 connector pair (male/female),1,214,214,in cart Nov 29 at Rs 214 (-16 vs the old 230),https://www.daraz.pk/products/i231926991-s1451548917.html
+Silicone wire 16AWG 5m, red (power legs),1,1629,1629,"in cart Nov 29 at Rs 1,629, 16 AWG confirmed; an earlier wrong-gauge wire line (~Rs 1,364) is also in the cart and should be deleted",https://www.daraz.pk/products/141618202224262830-awg-silicone-electric-wire-5-meter165ft-soft-flexible-tin-copper-wire-high-temperature-resistant-i1958839130-s14023376024.html
+Silicone wire 16AWG 5m, black (ground legs),1,1611,1611,in cart Nov 29 at Rs 1,611,https://www.daraz.pk/products/141618202224262830-awg-silicone-electric-wire-5-meter165ft-soft-flexible-tin-copper-wire-high-temperature-resistant-i1958839130-s14023376017.html
+M2/M2.5/M3 screw and nut kit 250pcs,1,2166,2166,in cart Nov 29 at Rs 2,166,https://www.daraz.pk/products/i1954210452.html
+iMAX B3 Pro 2-3S LiPo balance charger,1,1900,1900,in cart Nov 29 at Rs 1,900,https://www.daraz.pk/products/i1977182039-s14066573993.html
+15A blade fuses 10-pack (2A-40A kit),1,160,160,in cart Nov 29 at Rs 160,https://www.daraz.pk/products/i360182920-s1806065451.html
+Inline blade fuse holder with 16AWG leads,1,1578,1578,in cart Nov 29 at Rs 1,578,https://www.daraz.pk/products/i1956981525.html
+"2200uF 16V electrolytic capacitors 5-pack (need 2, 3 spare)",1,299,299,in cart Nov 29 at Rs 299 (-301 vs the old 600),https://www.daraz.pk/products/i436368673-s2095396510.html
 "PCB rev V3 fab, JLCPCB 100x80mm 5-pack",1,1600,1600,"estimate; JLCPCB is overseas not PK retail, fresh quote at order time, gated on Ronak",
 ESP32-S3-WROOM-1-N8R2 bare module (HexaShield rev V3),1,2400,2400,"estimate; NOT sold on Daraz (only dev boards); Mouser live Nov 16 $5.88 (~1,650 PKR), order gated on Ronak",
-"Daraz delivery charges (all sellers, Mithi)",1,3000,3000,PLACEHOLDER - replaced by the exact per-seller delivery shown at cart after login; listed prices already include GST,
-TOTAL (required),,,81022,"needs levers to fit the 60,000 cap; biggest jumps vs the old BOM: LiPo +5,570, PCA9685 +3,284, filament +3,000; servos saved 4,200",
-OPTIONAL / SELF-FUNDED: TD-8120MG spare servo,1,3500,3500,"same live listing as above, excluded from the required total",https://www.daraz.pk/products/td-8120mg-20-kg-i1986072296.html
+"Daraz delivery charges (all sellers, Mithi)",1,3000,3000,"per-seller Rs 200-300 across ~11 sellers per the product pages; the cart shows the real shipping only after items are selected; listed prices already include GST",
+"TOTAL (parts now in cart: 16 items, 4 of 12 servos)",,,48006,"+~2,500-3,000 delivery = ~51,000, under the 60,000 cap; delete the wrong-gauge wire line (~1,364) first",
+"TOTAL (complete build: 12 servos, PCB, ESP32-S3, delivery)",,,83006,"over the 60,000 cap by ~23,000; the 8 missing servos are the gap - no cheaper servo found on Daraz, so this needs a decision before ordering",
+OPTIONAL / SELF-FUNDED: TD-8120MG spare servo,1,3500,3500,"same live listing as above, excluded from the required totals",https://www.daraz.pk/products/i1986072296-s14081726452.html
