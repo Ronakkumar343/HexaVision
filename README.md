@@ -1,1 +1,21 @@
-IyBIZXhhVmlzaW9uCgpUaGlzIGlzIGEgc2l4LWxlZ2dlZCByb2JvdCBJJ20gYnVpbGRpbmcgZm9yIEhhY2sgQ2x1YiBGYWxsZW4gMjAyNi4gSXQgd2Fsa3Mgd2l0aCAxMiBzZXJ2b3MgKDMgcGVyIGxlZyksIHNlZXMgd2l0aCBhbiBPVjI2NDAgY2FtZXJhIGFuZCBhbiB1bHRyYXNvbmljIHNlbnNvciwgYW5kIGRyaXZlcyB0b3dhcmQgd2hhdGV2ZXIgY29sb3IgeW91IHBpY2suIFRoZSBkZW1vIGdvYWwgaXMgTWFrZXIgRmFpcmUgU2hlbnpoZW4sIERlYyAxMS0xNC4KCiMjIEhvdyBpdCB3b3JrcwoKVGhlIGJyYWluIGlzIGFuIEVTUDMyLVMzIHJ1bm5pbmcgdHdvIGNvcmVzIGF0IG9uY2U6IGNvcmUgMCBoYW5kbGVzIHRoZSB3YWxraW5nIGdhaXQsIGNvcmUgMSBoYW5kbGVzIHRoZSBjYW1lcmEgYW5kIHRoZSBjb2xvciBjbGFzc2lmaWVyLiBBIFBDQTk2ODUgYm9hcmQgZHJpdmVzIHRoZSBzZXJ2b3Mgb3ZlciBJMkMuIFRoZXJlJ3MgYW4gTVBVLTYwNTAgc28gaXQgZG9lc24ndCB0aXAgb3ZlciBvbiB1bmV2ZW4gZ3JvdW5kLCBhbmQgYW4gSEMtU1IwNCBzbyBpdCBzdG9wcyBiZWZvcmUgaXQgYnVtcHMgaW50byB0aGluZ3MuIEV2ZXJ5dGhpbmcgc2l0cyBvbiBhIGN1c3RvbSBQQ0IgSSBkZXNpZ25lZCBpbiBLaUNhZCBjYWxsZWQgSGV4YVNoaWVsZCAocmV2IFYzLCAyIGxheWVyLCAxMDB4ODAgbW0pLiBQb3dlciBjb21lcyBmcm9tIGEgM1MgMjIwMCBtQWggbGlwbyB0aHJvdWdoIGFuIExNMjU5NiBidWNrIHRoYXQga2VlcHMgdGhlIHNlcnZvIHJhaWwgYXQgNS45IFYuCgojIyBXaGF0J3MgaW4gdGhpcyByZXBvCgotIGZpcm13YXJlLyAtIHRoZSBBcmR1aW5vIHNrZXRjaGVzIGZvciB0aGUgRVNQMzItUzMgKGdhaXQgZW5naW5lLCBzb25hciBhdm9pZCwgY2FtZXJhIHN0cmVhbSwgSFNWIGNvbG9yIGxvb2t1cCB0YWJsZSkKLSBjYWQvIC0gU1RFUCBmaWxlcyBmb3IgZXZlcnkgcHJpbnRlZCBwYXJ0IHBsdXMgdGhlIGZ1bGwgYXNzZW1ibHkgKEZyZWVDQUQpCi0gcGNiLyAtIHRoZSBLaUNhZCBwcm9qZWN0IGZvciBIZXhhU2hpZWxkIHJldiBWMyBhbmQgdGhlIGdlcmJlcnMKLSBkb2NzLyAtIHBpbiBtYXAsIGNhbGlicmF0aW9uIHByb2NlZHVyZSwgcm9hZG1hcAotIHRlc3RzLyAtIHJlc3VsdHMgZnJvbSBteSBmaXJtd2FyZSB0ZXN0IGhhcm5lc3MgKHdhdmUgZ2FpdCwgc29uYXIsIEhTViBjbGFzc2lmaWNhdGlvbiwgSU1VIHRpbHQgZ3VhcmQpCi0gdG9vbHMvIC0gcHl0aG9uIHNjcmlwdHMgSSB3cm90ZSB0byByb3V0ZSB0aGUgYm9hcmQsIGNoZWNrIG5ldHMgYW5kIGV4cG9ydCBmaWxlcwotIGJvbS5jc3YgLSBldmVyeSBwYXJ0IHdpdGggYSBsaW5rIGFuZCB0aGUgcHJpY2UgaW4gUEtSCgojIyBXaGVyZSBpdCdzIGF0IHJpZ2h0IG5vdwoKQ0FEIGlzIGFzc2VtYmxlZCBhbmQgY2hlY2tlZCAoMjQgbW0gbGVnIGNsZWFyYW5jZSwgYWxsIGZlZXQgbGV2ZWwpLiBGaXJtd2FyZSBsb2dpYyB0ZXN0cyBwYXNzIDE0LzE0LiBUaGUgYm9hcmQgaXMgcm91dGVkIDM2IG91dCBvZiAzOSBuZXRzOyB0aGUgbGFzdCB0aHJlZSBuZWVkIGEgaGVhZGVyIHJlZGVzaWduIGFuZCBJJ20gZmluaXNoaW5nIHRob3NlIGJlZm9yZSB0aGUgRGVjIDkgZm9ybS4gVGhlIHBhcnRzIHRvdGFsIGlzIDY3LDM1MCBQS1IsIG92ZXIgdGhlIDYwLDAwMCBjYXAsIHNvIHRoZSBvcmRlciB3YWl0cyBvbiB0aGUgZnVuZGluZyBkZWNpc2lvbi4K
+# HexaVision
+
+This is a six-legged robot I'm building for Hack Club Fallen 2026. It walks with 12 servos (3 per leg), sees with an OV2640 camera and an ultrasonic sensor, and drives toward whatever color you pick. The demo goal is Maker Faire Shenzhen, Dec 11-14.
+
+## How it works
+
+The brain is an ESP32-S3 running two cores at once: core 0 handles the walking gait, core 1 handles the camera and the color classifier. A PCA9685 board drives the servos over I2C. There's an MPU-6050 so it doesn't tip over on uneven ground, and an HC-SR04 so it stops before it bumps into things. Everything sits on a custom PCB I designed in KiCad called HexaShield (rev V3, 2 layer, 100x80 mm). Power comes from a 3S 2200 mAh lipo through an LM2596 buck that keeps the servo rail at 5.9 V.
+
+## What's in this repo
+
+- firmware/ - the Arduino sketches for the ESP32-S3 (gait engine, sonar avoid, camera stream, HSV color lookup table)
+- cad/ - STEP files for every printed part plus the full assembly (FreeCAD)
+- pcb/ - the KiCad project for HexaShield rev V3 and the gerbers
+- docs/ - pin map, calibration procedure, roadmap
+- tests/ - results from my firmware test harness (wave gait, sonar, HSV classification, IMU tilt guard)
+- tools/ - python scripts I wrote to route the board, check nets and export files
+- bom.csv - every part with a link and the price in PKR
+
+## Where it's at right now
+
+CAD is assembled and checked (24 mm leg clearance, all feet level). Firmware logic tests pass 14/14. The board is routed 36 out of 39 nets; the last three need a header redesign and I'm finishing those before the Dec 9 form. The parts total is 67,350 PKR, over the 60,000 cap, so the order waits on the funding decision.
