@@ -15,8 +15,8 @@ iMAX B3 Pro 2-3S LiPo balance charger,1,1900,1900,in cart Nov 29 at Rs 1,900,htt
 15A blade fuses 10-pack (2A-40A kit),1,160,160,in cart Nov 29 at Rs 160,https://www.daraz.pk/products/i360182920-s1806065451.html
 Inline blade fuse holder with 16AWG leads,1,1578,1578,in cart Nov 29 at Rs 1,578,https://www.daraz.pk/products/i1956981525.html
 "2200uF 16V electrolytic capacitors 5-pack (need 2, 3 spare)",1,299,299,in cart Nov 29 at Rs 299 (-301 vs the old 600),https://www.daraz.pk/products/i436368673-s2095396510.html
-"PCB rev V3 fab, JLCPCB 100x80mm 5-pack",1,1600,1600,"estimate; JLCPCB is overseas not PK retail, fresh quote at order time, gated on Ronak",
-ESP32-S3-WROOM-1-N8R2 bare module (HexaShield rev V3),1,2400,2400,"estimate; NOT sold on Daraz (only dev boards); Mouser live Nov 16 $5.88 (~1,650 PKR), order gated on Ronak",
+"PCB rev V3 fab, JLCPCB 100x80mm 5-pack",1,1600,1600,"estimate; JLCPCB is overseas not PK retail, fresh quote at order time, gated on Ronak; quote page link (price comes after uploading the rev V3 gerbers, 2-layer 100x80mm, 5 pcs)",https://cart.jlcpcb.com/quote
+ESP32-S3-WROOM-1-N8R2 bare module (HexaShield rev V3),1,2400,2400,"Mouser Nov 16 read $5.88 (~1,650 PKR); NOT sold on Daraz (only dev boards); could not re-check price Nov 29, Mouser blocks automated reads, so 2,400 stays the safe estimate, order gated on Ronak",https://www.mouser.com/ProductDetail/Espressif-Systems/ESP32-S3-WROOM-1-N8R2?qs=Wj%2FVkw3K%2BMCC1Ha9x85iJA%3D%3D
 "Daraz delivery charges (all sellers, Mithi)",1,3000,3000,"per-seller Rs 200-300 across ~11 sellers per the product pages; the cart shows the real shipping only after items are selected; listed prices already include GST",
 "TOTAL (parts now in cart: 16 items, 4 of 12 servos)",,,48006,"+~2,500-3,000 delivery = ~51,000, under the 60,000 cap; delete the wrong-gauge wire line (~1,364) first",
 "TOTAL (complete build: 12 servos, PCB, ESP32-S3, delivery)",,,83006,"over the 60,000 cap by ~23,000; the 8 missing servos are the gap - no cheaper servo found on Daraz, so this needs a decision before ordering",
