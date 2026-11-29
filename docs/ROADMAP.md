@@ -1,1 +1,28 @@
-IyBIRVhBVklTSU9OIFJPQURNQVAgKHdyaXR0ZW4gTm92IDgsIDIwMjYgYWZ0ZXJub29uKQoKRG9uZSBzbyBmYXI6IENBRCB2YWxpZGF0ZWQgKDI0IG1tIGNsZWFyYW5jZSwgbGV2ZWwgZmVldCksIGZpcm13YXJlIHYwLjIKbG9naWMtdmFsaWRhdGVkLCB2MC4zIHN0dWRpZXMgZmluaXNoZWQgdG9kYXkgKHdhdmUgZ2FpdCwgSFNWIGZhbWlseSBmaXgsCmR1YWwtY29yZSBza2VsZXRvbiwgaGVhZGluZyBjb250cm9sbGVyLCBQQ0IgcmV2IFYyIGNoZWNrcywgc2hvdyBsb29wLApzZXJ2byBjYWxpYnJhdGlvbiBtb2R1bGUpLiBTaXRlOiA0NCBYUCwgMzMgZGF5cyBsZWZ0LgoKIyMgTWlsZXN0b25lcwotIE5vdiA4LTEwOiBvcmRlciBkZWNpc2lvbiBmb3IgdGhlIDEyIHNlcnZvcyArIFBDQTk2ODUgKyBjaGFzc2lzIChCT00KICBQS1IgMzgsNzUwKS4gSGFyZHdhcmUgbGVhZCB0aW1lIGlzIHRoZSBjcml0aWNhbCBwYXRoOiBKTENQQ0IgZmFiIGlzCiAgNy0xMiBkYXlzLCBBbGlFeHByZXNzIHNlcnZvIHNoaXBwaW5nIHRvIFBha2lzdGFuIDEwLTE1IGRheXMuCi0gTm92IDEwLTE0OiBQQ0IgcmV2IFYyIGZpbGVzIGZpbmFsaXplZCwgb3JkZXIgcGxhY2VkIGFzIHNvb24gYXMgdGhlCiAgYnVkZ2V0IHF1ZXN0aW9uIGNvbWVzIGJhY2sgZnJvbSB0aGUgRmFsbGVuIHRlYW0gKGVtYWlsIHNlbnQgTm92IDgpLgotIE5vdiAxNC0yNTogZmlybXdhcmUgdjAuMyBtZXJnZSBjb21wbGV0ZWQgb24gaGFyZHdhcmU7IGNhbWVyYSBtaWxlc3RvbmUKICBNMSAoY2FtX3N0cmVhbSkgd2lyZWQgb24gYSBiZW5jaDsgSFNWIExVVCBiZW5jaC1jYWxpYnJhdGVkIHBlciB0aGUKICBjYWxpYnJhdGlvbiBwcm9jZWR1cmUuCi0gTm92IDI1IC0gRGVjIDE6IGludGVncmF0aW9uIC0gd2FsayArIHR1cm4gKyB2aXNpb24gKyBzb25hciBvbiB0aGUgcmVhbAogIGJvdDsgZW5kdXJhbmNlIHRlc3QgKHRhcmdldDogb25lIGZ1bGwgTWFrZXIgRmFpcmUgZGF5IG9uIHRoZSAzUyBwYWNrCiAgd2l0aCAzMCUgcmVzZXJ2ZSkuCi0gRGVjIDEtODogc2hvdyBwb2xpc2ggKHNob3dfbG9vcCksIGpvdXJuYWwgZmluYWxpemF0aW9uLCBmaW5hbCBmb3JtCiAgc3VibWlzc2lvbiAoc2l0ZSBkZWFkbGluZSBEZWMgOSkuCi0gRGVjIDktMTA6IHRyYXZlbCBwcmVwLCBwYWNraW5nIGxpc3QsIHNwYXJlIGJhdHRlcnkgcGFjaywgc3BhcmUgc2Vydm8uCi0gRGVjIDExLTE0OiBNYWtlciBGYWlyZSBTaGVuemhlbi4KCiMjIFRoZSBvbmUgcmlzawpIYXJkd2FyZSBtb25leSBhbmQgc2hpcHBpbmcgbGVhZCB0aW1lLiBFdmVyeXRoaW5nIHNvZnR3YXJlLXNpZGUgY2FuIGJlCmZpbmlzaGVkIGJ5IE5vdiAyNSBldmVuIHdpdGhvdXQgdGhlIHBhcnRzLCBidXQgdGhlIGFzc2VtYmxlZCByb2JvdCBuZWVkcwpwYXJ0cyBpbiBoYW5kIGJ5IH5Ob3YgMjAgdG8gbGVhdmUgYSB3ZWVrIG9mIGludGVncmF0aW9uLgo=
+# HEXAVISION ROADMAP (written Nov 8, 2026 afternoon)
+
+Done so far: CAD validated (24 mm clearance, level feet), firmware v0.2
+logic-validated, v0.3 studies finished today (wave gait, HSV family fix,
+dual-core skeleton, heading controller, PCB rev V2 checks, show loop,
+servo calibration module). Site: 44 XP, 33 days left.
+
+## Milestones
+- Nov 8-10: order decision for the 12 servos + PCA9685 + chassis (BOM
+  PKR 38,750). Hardware lead time is the critical path: JLCPCB fab is
+  7-12 days, AliExpress servo shipping to Pakistan 10-15 days.
+- Nov 10-14: PCB rev V2 files finalized, order placed as soon as the
+  budget question comes back from the Fallen team (email sent Nov 8).
+- Nov 14-25: firmware v0.3 merge completed on hardware; camera milestone
+  M1 (cam_stream) wired on a bench; HSV LUT bench-calibrated per the
+  calibration procedure.
+- Nov 25 - Dec 1: integration - walk + turn + vision + sonar on the real
+  bot; endurance test (target: one full Maker Faire day on the 3S pack
+  with 30% reserve).
+- Dec 1-8: show polish (show_loop), journal finalization, final form
+  submission (site deadline Dec 9).
+- Dec 9-10: travel prep, packing list, spare battery pack, spare servo.
+- Dec 11-14: Maker Faire Shenzhen.
+
+## The one risk
+Hardware money and shipping lead time. Everything software-side can be
+finished by Nov 25 even without the parts, but the assembled robot needs
+parts in hand by ~Nov 20 to leave a week of integration.

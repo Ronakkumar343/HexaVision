@@ -1,1 +1,17 @@
-ewogICJtZXRhIjogewogICAgImZpbGVuYW1lIjogImhleGF2aXNpb25fcmV2My5raWNhZF9wcm8iLAogICAgInZlcnNpb24iOiAzCiAgfSwKICAic2NoZW1hdGljIjogewogICAgImxlZ2FjeV9saWJfZGlyIjogIiIsCiAgICAibGVnYWN5X2xpYl9saXN0IjogW10KICB9LAogICJzaGVldHMiOiBbCiAgICBbCiAgICAgICI2ZTNkODVmNC0wYjQ2LTQyZTAtOGEwYS1lNzhiM2RhM2U4ZDMiLAogICAgICAiUm9vdCIKICAgIF0KICBdLAogICJ0ZXh0X3ZhcmlhYmxlcyI6IHt9Cn0=
+{
+  "meta": {
+    "filename": "hexavision_rev3.kicad_pro",
+    "version": 3
+  },
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "sheets": [
+    [
+      "6e3d85f4-0b46-42e0-8a0a-e78b3da3e8d3",
+      "Root"
+    ]
+  ],
+  "text_variables": {}
+}

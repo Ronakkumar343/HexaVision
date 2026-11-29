@@ -1,1 +1,4 @@
-Ki5iYWsKKi5weWMKX19weWNhY2hlX18vCi5EU19TdG9yZQo=
+*.bak
+*.pyc
+__pycache__/
+.DS_Store

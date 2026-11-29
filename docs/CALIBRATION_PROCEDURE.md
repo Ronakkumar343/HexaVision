@@ -1,1 +1,28 @@
-IyBIZXhhVmlzaW9uIEJlbmNoIENhbGlicmF0aW9uIFByb2NlZHVyZSAoYmVmb3JlIGZpcnN0IHBvd2VyLXVwKQoKIyMgMS4gQmVuY2ggY2hlY2ssIG5vIGJhdHRlcnkKMS4gVVNCIHBvd2VyIG9ubHkuIENvbmZpcm0gdGhlIEVTUDMyLVMzIGJvb3RzIGFuZCB0aGUgc2VyaWFsIG1vbml0b3Igb3BlbnMgYXQgMTE1MjAwLgoyLiBDb25maXJtIHRoZSBQQ0E5Njg1IEFDS3Mgb24gSTJDIGF0IDB4NDAgYW5kIHRoZSBNUFUtNjA1MCBhdCAweDY4LgozLiBBbGwgMTIgc2Vydm9zIHVucGx1Z2dlZCBhdCB0aGlzIHN0YWdlOiBjaGVjayA1IFYgcmFpbCBzdGF5cyBhdCA1LjkgKy8tIDAuMSBWLgoKIyMgMi4gU2Vydm8gZWxlY3RyaWNhbCBjaGVjawo0LiBQbHVnIGluIG9uZSBzZXJ2byBhdCBhIHRpbWUgb24gdGhlIGJlbmNoIHN1cHBseSAoMiBBIGxpbWl0KSwgY29tbWFuZCBuZXV0cmFsIDkwCiAgIHZpYSB0aGUgc2VyaWFsIHRlc3QgbW9kZS4gQ29uZmlybSBubyBicm93bm91dCAocmFpbCBzdGF5cyBhYm92ZSA1LjUgVikuCjUuIE5vdGUgZWFjaCBzZXJ2bydzIGlkbGUgY3VycmVudDsgYW55dGhpbmcgb3ZlciAxNTAgbUEgYXQgcmVzdCBnb2VzIGJhY2suCgojIyAzLiBNZWNoYW5pY2FsIG5ldXRyYWwKNi4gV2l0aCB0aGUgc2Vydm8gaG9ybiBzY3Jld3MgTE9PU0UsIGNvbW1hbmQgYWxsIHNlcnZvcyB0byBuZXV0cmFsLgo3LiBUaWdodGVuIGhvcm5zIGF0OiBoaXBzIDkwIGRlZyAobGVnIHBvaW50aW5nIHN0cmFpZ2h0IG91dCBzaWRld2F5cyksIGZlbXVycwogICAyOCBkZWcgYmVsb3cgaG9yaXpvbnRhbCAodGhlIG5ldXRyYWwgc3RhbmNlIGFuZ2xlIGZyb20gQVNTRU1CTFkubWQpLgo4LiBDeWNsZSBwb3dlciBhbmQgcmUtY29tbWFuZCBuZXV0cmFsOiBsZWdzIG11c3QgcmV0dXJuIHRvIHRoZSBzYW1lIHBvc2UuCgojIyA0LiBUcmltIHBhc3MKOS4gRm9yIGVhY2ggbGVnLCBsaWZ0IGFuZCBzZXQgZG93biBvbiBhIGZsYXQgcGxhdGU7IHRoZSA2IGZvb3QgcGFkcyBtdXN0IGFsbAogICB0b3VjaC4gU2hpbSB0cmltcyBpbnRvIHRoZSBTZXJ2b0NhbCB0YWJsZSAoY2FsW10gaW4gaGV4YXZpc2lvbl9mdy5pbm8pLgoxMC4gU2F2ZSB0cmltcyB0byBOVlMgd2l0aCB0aGUgc2VyaWFsICd3JyBjb21tYW5kLCBwb3dlciBjeWNsZSwgdmVyaWZ5LgoKIyMgNS4gRmlyc3Qgd2FsawoxMS4gUHJvcCB0aGUgcm9ib3Qgb24gYSBzdGFuZDogcnVuIHRoZSB0cmlwb2QgY3ljbGUgaW4gdGhlIGFpciBmb3IgMiBmdWxsCiAgICBjeWNsZXMsIHdhdGNoIGZvciBiaW5kaW5nIG9yIGEgbGVnIG1vdmluZyB3cm9uZy4KMTIuIEdyb3VuZCB0ZXN0IG9uIHRoZSBkZW1vIG1hdCwgMiBjeWNsZSBsZW5ndGhzLCBjYXRjaCBhdCB0aGUgZmFyIGVuZC4KMTMuIFNvbmFyIHRlc3Q6IGhhbmQgaW4gZnJvbnQsIHdhbGsgbXVzdCBmcmVlemUgdW5kZXIgMjAgY20uCg==
+# HexaVision Bench Calibration Procedure (before first power-up)
+
+## 1. Bench check, no battery
+1. USB power only. Confirm the ESP32-S3 boots and the serial monitor opens at 115200.
+2. Confirm the PCA9685 ACKs on I2C at 0x40 and the MPU-6050 at 0x68.
+3. All 12 servos unplugged at this stage: check 5 V rail stays at 5.9 +/- 0.1 V.
+
+## 2. Servo electrical check
+4. Plug in one servo at a time on the bench supply (2 A limit), command neutral 90
+   via the serial test mode. Confirm no brownout (rail stays above 5.5 V).
+5. Note each servo's idle current; anything over 150 mA at rest goes back.
+
+## 3. Mechanical neutral
+6. With the servo horn screws LOOSE, command all servos to neutral.
+7. Tighten horns at: hips 90 deg (leg pointing straight out sideways), femurs
+   28 deg below horizontal (the neutral stance angle from ASSEMBLY.md).
+8. Cycle power and re-command neutral: legs must return to the same pose.
+
+## 4. Trim pass
+9. For each leg, lift and set down on a flat plate; the 6 foot pads must all
+   touch. Shim trims into the ServoCal table (cal[] in hexavision_fw.ino).
+10. Save trims to NVS with the serial 'w' command, power cycle, verify.
+
+## 5. First walk
+11. Prop the robot on a stand: run the tripod cycle in the air for 2 full
+    cycles, watch for binding or a leg moving wrong.
+12. Ground test on the demo mat, 2 cycle lengths, catch at the far end.
+13. Sonar test: hand in front, walk must freeze under 20 cm.

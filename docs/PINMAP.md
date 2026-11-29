@@ -1,1 +1,49 @@
-IyBLaUNhZCByZXYgVjMgcGluIG1hcCBncm91bmR3b3JrIChOb3YgMTQgZXZlbmluZyBibG9jaykKClNvdXJjZSBvZiB0cnV0aDogdGhlIHBpbiBkZWZpbmVzIGluIGZpcm13YXJlLyouaW5vLCByZWFkIHRvZGF5LiBUaGlzIGZpbGUKZG9lcyB0d28gdGhpbmdzOiB0aGUgY29uZmxpY3QgdGFibGUgdGhlIHJldiBWMyBzY2hlbWF0aWMgaGFzIHRvIHJlc29sdmUsIGFuZAphIHByb3Bvc2VkIGFsbG9jYXRpb24uIFRoZSBwcm9wb3NlZCByb3dzIGFyZSBtYXJrZWQgUFJPUE9TRUQ7IHRoZXkgZ2V0IGEKZmluYWwgcmVhZC10aHJvdWdoIGFnYWluc3QgdGhlIGZpcm13YXJlIGJlZm9yZSBhbnl0aGluZyBnZXRzIHJvdXRlZC4KCiMjIEN1cnJlbnQgcGluIHVzYWdlLCBhcyB3cml0dGVuIGluIHRoZSBmaXJtd2FyZQoKfCBTaWduYWwgfCBHUElPIHwgRmlsZSB8CnwtLS18LS0tfC0tLXwKfCBJMkMgU0RBIChQQ0E5Njg1ICsgTVBVLTYwNTApIHwgMjEgfCBoZXhhdmlzaW9uX2Z3LmlubyB8CnwgSTJDIFNDTCB8IDIyIHwgaGV4YXZpc2lvbl9mdy5pbm8gfAp8IGJhdHRlcnkgZGl2aWRlciAoQURDKSB8IDEgfCBoZXhhdmlzaW9uX2Z3LmlubyB8Cnwgc29uYXIgVFJJRyB8IDQgfCBoZXhhdmlzaW9uX2Z3X3YwNV9zb25hci5pbm8gfAp8IHNvbmFyIEVDSE8gKDEway8yMGsgZGl2aWRlcikgfCA1IHwgaGV4YXZpc2lvbl9md192MDVfc29uYXIuaW5vIHwKfCBjYW1lcmEgWENMSyB8IDE1IHwgY2FtX3N0cmVhbV9tMS5pbm8gfAp8IGNhbWVyYSBTQ0NCIFNEQSAoU0lPRCkgfCA0IHwgY2FtX3N0cmVhbV9tMS5pbm8gfAp8IGNhbWVyYSBTQ0NCIFNDTCAoU0lPQykgfCA1IHwgY2FtX3N0cmVhbV9tMS5pbm8gfAp8IGNhbWVyYSBEMC4uRDcgfCAzMy4uNDAgfCBjYW1fc3RyZWFtX20xLmlubyB8CnwgY2FtZXJhIFZTWU5DIHwgMjEgfCBjYW1fc3RyZWFtX20xLmlubyB8CnwgY2FtZXJhIEhSRUYgfCA0MSB8IGNhbV9zdHJlYW1fbTEuaW5vIHwKfCBjYW1lcmEgUENMSyB8IDQyIHwgY2FtX3N0cmVhbV9tMS5pbm8gfAoKIyMgQ29uZmxpY3RzIHRoZSBtb2R1bGVzIG5ldmVyIGhpdCBvbiB0aGUgYmVuY2gKClRoZSB0aHJlZSBiZW5jaCBoYXJuZXNzZXMgd2VyZSB3aXJlZCBpbmRlcGVuZGVudGx5LCBzbyB0aGUgb3ZlcmxhcCBuZXZlcgpmaXJlZCwgYnV0IG9uIG9uZSByZXYgVjMgYm9hcmQgdGhlc2UgY29sbGlkZToKCnwgR1BJTyB8IENsYWltZWQgYnkgfCBDbGFpbWVkIGJ5IHwKfC0tLXwtLS18LS0tfAp8IDQgfCBjYW1lcmEgU0NDQiBTREEgfCBzb25hciBUUklHIHwKfCA1IHwgY2FtZXJhIFNDQ0IgU0NMIHwgc29uYXIgRUNITyB8CnwgMjEgfCBiYXNlIEkyQyBTREEgfCBjYW1lcmEgVlNZTkMgfAoKIyMgUFJPUE9TRUQgcmV2IFYzIGFsbG9jYXRpb24gKG5lZWRzIFJvbmFrJ3Mgc2lnbi1vZmYpCgotIE9uZSBzaGFyZWQgSTJDIGJ1cyBmb3IgUENBOTY4NSArIE1QVS02MDUwICsgT1YyNjQwIFNDQ0I6IFNEQSBHUElPOCwKICBTQ0wgR1BJTzkuIEZyZWVzIDQsIDUgYW5kIDIxOyB0aGUgY2FtZXJhIGtlZXBzIGl0cyBiZW5jaCB3aXJpbmcuCi0gU29uYXIgc3RheXMgVFJJRyA0IC8gRUNITyA1IHdpdGggdGhlIGV4aXN0aW5nIGRpdmlkZXIuCi0gQ2FtZXJhIHN0YXlzIFhDTEsgMTUsIEQwLi5ENyA9IDMzLi40MCwgVlNZTkMgMjEsIEhSRUYgNDEsIFBDTEsgNDIgc28KICBjYW1fc3RyZWFtX20xIGNhcnJpZXMgb3ZlciB1bmNoYW5nZWQuCi0gQmF0dGVyeSBkaXZpZGVyIHN0YXlzIEdQSU8xLgotIFBDQTk2ODUgL09FIHdpcmVkIHRvIGEgc3BhcmUgR1BJTyBzbyBzZXJ2b3MgYXJlIGRpc2FibGVkIHVudGlsIHRoZQogIGZpcm13YXJlIGVuYWJsZXMgdGhlbSAocG93ZXItb24gamVyayBndWFyZCkuCi0gVkVSSUZZIGJlZm9yZSByb3V0aW5nOiBEMC4uRDcgaW5jbHVkZSBHUElPIDM1Li4zNywgd2hpY2ggb3ZlcmxhcCB0aGUKICBvY3RhbC1QU1JBTSBwaW5zIG9uIHNvbWUgRVNQMzItUzMgbW9kdWxlcy4gVGhlIGN1c3RvbSBQQ0IgcGlja3MgdGhlCiAgbW9kdWxlLCBzbyBjaGVjayB0aGUgY2hvc2VuIG1vZHVsZSdzIGRhdGFzaGVldCBhbmQgcGljayBhIHZhcmlhbnQgd2hvc2UKICBQU1JBTSBkb2VzIG5vdCBzaXQgb24gMzUuLjM3LCBvciByZS1tYXAgdGhvc2UgdGhyZWUgY2FtZXJhIGRhdGEgcGlucy4K
+# KiCad rev V3 pin map groundwork (Nov 14 evening block)
+
+Source of truth: the pin defines in firmware/*.ino, read today. This file
+does two things: the conflict table the rev V3 schematic has to resolve, and
+a proposed allocation. The proposed rows are marked PROPOSED; they get a
+final read-through against the firmware before anything gets routed.
+
+## Current pin usage, as written in the firmware
+
+| Signal | GPIO | File |
+|---|---|---|
+| I2C SDA (PCA9685 + MPU-6050) | 21 | hexavision_fw.ino |
+| I2C SCL | 22 | hexavision_fw.ino |
+| battery divider (ADC) | 1 | hexavision_fw.ino |
+| sonar TRIG | 4 | hexavision_fw_v05_sonar.ino |
+| sonar ECHO (10k/20k divider) | 5 | hexavision_fw_v05_sonar.ino |
+| camera XCLK | 15 | cam_stream_m1.ino |
+| camera SCCB SDA (SIOD) | 4 | cam_stream_m1.ino |
+| camera SCCB SCL (SIOC) | 5 | cam_stream_m1.ino |
+| camera D0..D7 | 33..40 | cam_stream_m1.ino |
+| camera VSYNC | 21 | cam_stream_m1.ino |
+| camera HREF | 41 | cam_stream_m1.ino |
+| camera PCLK | 42 | cam_stream_m1.ino |
+
+## Conflicts the modules never hit on the bench
+
+The three bench harnesses were wired independently, so the overlap never
+fired, but on one rev V3 board these collide:
+
+| GPIO | Claimed by | Claimed by |
+|---|---|---|
+| 4 | camera SCCB SDA | sonar TRIG |
+| 5 | camera SCCB SCL | sonar ECHO |
+| 21 | base I2C SDA | camera VSYNC |
+
+## PROPOSED rev V3 allocation (needs Ronak's sign-off)
+
+- One shared I2C bus for PCA9685 + MPU-6050 + OV2640 SCCB: SDA GPIO8,
+  SCL GPIO9. Frees 4, 5 and 21; the camera keeps its bench wiring.
+- Sonar stays TRIG 4 / ECHO 5 with the existing divider.
+- Camera stays XCLK 15, D0..D7 = 33..40, VSYNC 21, HREF 41, PCLK 42 so
+  cam_stream_m1 carries over unchanged.
+- Battery divider stays GPIO1.
+- PCA9685 /OE wired to a spare GPIO so servos are disabled until the
+  firmware enables them (power-on jerk guard).
+- VERIFY before routing: D0..D7 include GPIO 35..37, which overlap the
+  octal-PSRAM pins on some ESP32-S3 modules. The custom PCB picks the
+  module, so check the chosen module's datasheet and pick a variant whose
+  PSRAM does not sit on 35..37, or re-map those three camera data pins.

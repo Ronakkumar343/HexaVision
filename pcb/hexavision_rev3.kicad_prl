@@ -1,1 +1,11 @@
-ewogICJtZXRhIjogewogICAgImZpbGVuYW1lIjogImhleGF2aXNpb25fcmV2My5raWNhZF9wcmwiLAogICAgInZlcnNpb24iOiAzCiAgfSwKICAic2NoZW1hdGljIjogewogICAgImFubm90YXRlX3N0YXJ0X251bSI6IDAsCiAgICAibGVnYWN5X2xpYl9kaXIiOiAiIiwKICAgICJsZWdhY3lfbGliX2xpc3QiOiBbXQogIH0KfQ==
+{
+  "meta": {
+    "filename": "hexavision_rev3.kicad_prl",
+    "version": 3
+  },
+  "schematic": {
+    "annotate_start_num": 0,
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  }
+}
