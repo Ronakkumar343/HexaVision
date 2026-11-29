@@ -1,1 +1,204 @@
-LyoqCiAqIEhleGFWaXNpb24gRmlybXdhcmUgdjAuMSAg4oCUICBOb3YgOCwgMjAyNiBkZW1vIGJ1aWxkCiAqIEVTUDMyLVMzIERldktpdEMtMSArIFBDQTk2ODUgKGNoMC0xMSkgKyAxMnggRFMzMjE4TUcgc2Vydm9zCiAqIEhhcmR3YXJlIG1hcCBmcm9tIEFTU0VNQkxZLm1kIFN0ZXAgNi4KICovCiNpbmNsdWRlIDxXaXJlLmg+CgovLyAtLS0tIEkyQyAvIFBDQTk2ODUgLS0tLQojZGVmaW5lIFNEQV9QSU4gMjEKI2RlZmluZSBTQ0xfUElOIDIyCiNkZWZpbmUgUENBX0FERFIgMHg0MAojZGVmaW5lIFBXTV9GUkVRIDUwICAgICAgICAgIC8vIEh6CiNkZWZpbmUgT1NDX0ZSRVEgMjUwMDAwMDAuMCAgLy8gaW50ZXJuYWwgb3NjCiNkZWZpbmUgU0VSVk9fTUlOX1VTIDUwMAojZGVmaW5lIFNFUlZPX01BWF9VUyAyNTAwCgovLyAtLS0tIFNlbnNvciBwaW5zIC0tLS0KI2RlZmluZSBIQ19UUklHIDQKI2RlZmluZSBIQ19FQ0hPIDUKI2RlZmluZSBPQlNUQUNMRV9TVE9QX0NNIDIwCgovLyAtLS0tIExlZyBnZW9tZXRyeSAobW0pIC0tLS0KY29uc3QgZmxvYXQgQ09YQSAgPSAzNC4wOwpjb25zdCBmbG9hdCBGRU1VUiA9IDc2LjA7CmNvbnN0IGZsb2F0IE5FVVRSQUxfRkVNVVJfREVHID0gMjguMDsgIC8vIGJlbG93IGhvcml6b250YWwKCi8vIC0tLS0gU2Vydm8gbWFwIChQQ0E5Njg1IGNoKSBwZXIgQVNTRU1CTFkubWQgLS0tLQovLyAwIExGX0hJUCAxIExGX0ZFTSAyIExNX0hJUCAzIExNX0ZFTSA0IExSX0hJUCA1IExSX0ZFTQovLyA2IFJGX0hJUCA3IFJGX0ZFTSA4IFJNX0hJUCA5IFJNX0ZFTSAxMCBSUl9ISVAgMTEgUlJfRkVNCmVudW0gTGVnSWQgeyBMRiwgTE0sIExSLCBSRiwgUk0sIFJSLCBOX0xFR1MgfTsKCnN0cnVjdCBTZXJ2b0NhbCB7IHVpbnQ4X3QgY2g7IGludDE2X3QgdHJpbTsgZmxvYXQgbWluX2RlZywgbWF4X2RlZzsgfTsKU2Vydm9DYWwgZ19jYWxbMTJdID0gewogIHsgMCwgICAwLCAyMCwgMTYwfSwgeyAxLCAgIDAsIDEwLCA4MH0sICAgLy8gTEYKICB7IDIsICAgMCwgMjAsIDE2MH0sIHsgMywgICAwLCAxMCwgODB9LCAgIC8vIExNCiAgeyA0LCAgIDAsIDIwLCAxNjB9LCB7IDUsICAgMCwgMTAsIDgwfSwgICAvLyBMUgogIHsgNiwgICAwLCAyMCwgMTYwfSwgeyA3LCAgIDAsIDEwLCA4MH0sICAgLy8gUkYKICB7IDgsICAgMCwgMjAsIDE2MH0sIHsgOSwgICAwLCAxMCwgODB9LCAgIC8vIFJNCiAgezEwLCAgIDAsIDIwLCAxNjB9LCB7MTEsICAgMCwgMTAsIDgwfSwgICAvLyBSUgp9OwoKLy8gLS0tLSBnYWl0IC0tLS0KZW51bSBHYWl0TW9kZSB7IE1PREVfV0FMSywgTU9ERV9UVVJOIH07CkdhaXRNb2RlIGdhaXRfbW9kZSA9IE1PREVfV0FMSzsKY29uc3QgZmxvYXQgQ1lDTEVfTVMgPSAxMjAwLjA7ICAgLy8gb25lIGZ1bGwgdHJpcG9kIGN5Y2xlCmNvbnN0IGZsb2F0IERVVFkgICAgID0gMC41OyAgICAgIC8vIDMgbGVncyBncm91bmRlZCBhdCBhbnkgdGltZQovLyB0cmlwb2QgQSBzd2luZ3M6IExGLCBMUiwgUk0gOyB0cmlwb2QgQjogTE0sIFJGLCBSUgpjb25zdCBMZWdJZCBUUklQT0RfQVszXSA9IHsgTEYsIExSLCBSTSB9Owpjb25zdCBMZWdJZCBUUklQT0RfQlszXSA9IHsgTE0sIFJGLCBSUiB9OwoKdm9pZCBwY2Ffd3JpdGUodWludDhfdCBjaCwgdWludDE2X3Qgb2ZmX2NvdW50cykgewogIFdpcmUuYmVnaW5UcmFuc21pc3Npb24oUENBX0FERFIpOwogIFdpcmUud3JpdGUoMHgwNiArIDQgKiBjaCk7ICAgICAgICAgICAgLy8gTEVEMF9PTl9MCiAgV2lyZS53cml0ZSgweDAwKTsgV2lyZS53cml0ZSgweDAwKTsgICAvLyBPTiA9IDAKICBXaXJlLndyaXRlKG9mZl9jb3VudHMgJiAweEZGKTsKICBXaXJlLndyaXRlKG9mZl9jb3VudHMgPj4gOCk7CiAgV2lyZS5lbmRUcmFuc21pc3Npb24oKTsKfQoKdm9pZCBzZXRfc2Vydm9fZGVnKHVpbnQ4X3QgY2gsIGZsb2F0IGRlZykgewogIFNlcnZvQ2FsICZjID0gZ19jYWxbY2hdOwogIGZsb2F0IGQgPSBjb25zdHJhaW4oZGVnICsgYy50cmltICogMC4xZiwgYy5taW5fZGVnLCBjLm1heF9kZWcpOwogIHVpbnQxNl90IHVzID0gU0VSVk9fTUlOX1VTICsgKHVpbnQxNl90KSgoU0VSVk9fTUFYX1VTIC0gU0VSVk9fTUlOX1VTKSAqIGQgLyAxODAuMGYpOwogIHVpbnQxNl90IGNvdW50cyA9ICh1aW50MTZfdCkodXMgKiAoUFdNX0ZSRVEgKiA0MDk2LjBmKSAvIDEwMDAuMGYgLyAxMDAwLjBmKTsKICBwY2Ffd3JpdGUoYy5jaCwgY291bnRzKTsKfQoKLy8gLS0tLSAyLURPRiBsZWcgaW52ZXJzZSBraW5lbWF0aWNzIChoaXAgeWF3ICsgZmVtdXIgcGl0Y2gsIHBsYW5hcikgLS0tLQp2b2lkIGxlZ19payhMZWdJZCBsZWcsIGZsb2F0IHN0cmlkZV9kZWcsIGZsb2F0IGxpZnRfZGVnLCBib29sIHN0YW5jZSkgewogIHVpbnQ4X3QgaGlwID0gMiAqIGxlZywgZmVtID0gMiAqIGxlZyArIDE7CiAgaWYgKHN0YW5jZSkgeyBzZXRfc2Vydm9fZGVnKGhpcCwgOTAuMGYgLSBzdHJpZGVfZGVnKTsgc2V0X3NlcnZvX2RlZyhmZW0sIE5FVVRSQUxfRkVNVVJfREVHKTsgfQogIGVsc2UgICAgICAgIHsgc2V0X3NlcnZvX2RlZyhoaXAsIDkwLjBmICsgc3RyaWRlX2RlZyk7IHNldF9zZXJ2b19kZWcoZmVtLCBORVVUUkFMX0ZFTVVSX0RFRyArIGxpZnRfZGVnKTsgfQp9CgovLyAtLS0tIHRyaXBvZCBnYWl0IGVuZ2luZSAtLS0tCnZvaWQgZ2FpdF9zdGVwKGZsb2F0IHBoYXNlKSB7ICAgICAgICAgICAvLyBwaGFzZSAwLi4xCiAgY29uc3QgZmxvYXQgU1RSSURFID0gMTQuMGYsIExJRlQgPSAyNC4wZjsgIC8vIDI0LjEgbW0gZm9vdCByYWlzZSA+IDI0IG1tIGdyb3VuZCBjbGVhcmFuY2UgKGtpbmVtYXRpY3NfdGVzdHMuanNvbikKICBmb3IgKGludCBpID0gMDsgaSA8IDM7IGkrKykgewogICAgYm9vbCBhX3N3aW5nID0gcGhhc2UgPCBEVVRZOyAgICAgICAgLy8gQSBzd2luZ3MgZmlyc3QgaGFsZgogICAgbGVnX2lrKFRSSVBPRF9BW2ldLCBTVFJJREUsIExJRlQsIGFfc3dpbmcgPyBmYWxzZSA6IHRydWUpOwogICAgbGVnX2lrKFRSSVBPRF9CW2ldLCBTVFJJREUsIExJRlQsIGFfc3dpbmcgPyB0cnVlIDogZmFsc2UpOwogIH0KfQoKLy8gLS0tLSBIQy1TUjA0IC0tLS0KZmxvYXQgcmVhZF9kaXN0YW5jZV9jbSgpIHsKICBkaWdpdGFsV3JpdGUoSENfVFJJRywgTE9XKTsgIGRlbGF5TWljcm9zZWNvbmRzKDIpOwogIGRpZ2l0YWxXcml0ZShIQ19UUklHLCBISUdIKTsgZGVsYXlNaWNyb3NlY29uZHMoMTApOwogIGRpZ2l0YWxXcml0ZShIQ19UUklHLCBMT1cpOwogIHVpbnQzMl90IHQgPSBwdWxzZUluKEhDX0VDSE8sIEhJR0gsIDMwMDAwKTsKICBpZiAodCA9PSAwKSByZXR1cm4gOTk5LjBmOwogIHJldHVybiB0ICogMC4wMzQzZiAvIDIuMGY7Cn0KCgovLyAtLS0tIHYwLjIgYWRkaXRpb25zIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KLy8gTVBVLTYwNTAgdGlsdCBndWFyZDogYWJvcnQgZ2FpdCBpZiBwaXRjaC9yb2xsIGV4Y2VlZHMgU0FGRV9USUxUCiNkZWZpbmUgTVBVX0FERFIgMHg2OAojZGVmaW5lIFNBRkVfVElMVF9ERUcgMjUuMAoKYm9vbCBtcHVfb2sgPSBmYWxzZTsKCnZvaWQgbXB1X2luaXQoKSB7CiAgV2lyZS5iZWdpblRyYW5zbWlzc2lvbihNUFVfQUREUik7IFdpcmUud3JpdGUoMHg2Qik7IFdpcmUud3JpdGUoMHgwMCk7IFdpcmUuZW5kVHJhbnNtaXNzaW9uKCk7CiAgV2lyZS5iZWdpblRyYW5zbWlzc2lvbihNUFVfQUREUik7IFdpcmUud3JpdGUoMHgxQik7IFdpcmUud3JpdGUoMHgwOCk7IFdpcmUuZW5kVHJhbnNtaXNzaW9uKCk7IC8vICsvLTUwMCBkcHMKICBtcHVfb2sgPSB0cnVlOwp9Cgpib29sIG1wdV9yZWFkX3RpbHQoZmxvYXQgJnBpdGNoLCBmbG9hdCAmcm9sbCkgewogIGlmICghbXB1X29rKSByZXR1cm4gZmFsc2U7CiAgV2lyZS5iZWdpblRyYW5zbWlzc2lvbihNUFVfQUREUik7IFdpcmUud3JpdGUoMHgzQik7IFdpcmUuZW5kVHJhbnNtaXNzaW9uKCk7CiAgaWYgKFdpcmUucmVxdWVzdEZyb20oTVBVX0FERFIsIDYpICE9IDYpIHsgbXB1X29rID0gZmFsc2U7IHJldHVybiBmYWxzZTsgfQogIGludDE2X3QgYXggPSAoV2lyZS5yZWFkKCkgPDwgOCkgfCBXaXJlLnJlYWQoKTsKICBpbnQxNl90IGF5ID0gKFdpcmUucmVhZCgpIDw8IDgpIHwgV2lyZS5yZWFkKCk7CiAgaW50MTZfdCBheiA9IChXaXJlLnJlYWQoKSA8PCA4KSB8IFdpcmUucmVhZCgpOwogIHBpdGNoID0gYXRhbjIoLWF4LCBzcXJ0KChmbG9hdClheSpheSArIChmbG9hdClheipheikpICogNTcuMjk1OGY7CiAgcm9sbCAgPSBhdGFuMiggYXksIHNxcnQoKGZsb2F0KWF4KmF4ICsgKGZsb2F0KWF6KmF6KSkgKiA1Ny4yOTU4ZjsKICByZXR1cm4gdHJ1ZTsKfQoKLy8gdHVybi1pbi1wbGFjZTogcmVwZWF0ZWQgNCBkZWcgbm8tc2xpcCBzdGVwcyByb3RhdGUgdGhlIGJvZHkgYXJvdW5kIENPTSAoc2ltOiBzdGFibGUgNTQuMiBtbSBtYXJnaW4pCnZvaWQgZ2FpdF90dXJuKGZsb2F0IHBoYXNlLCBmbG9hdCBzd2VlcF9kZWcpIHsKICBjb25zdCBmbG9hdCBMSUZUID0gMjQuMGY7CiAgZm9yIChpbnQgaSA9IDA7IGkgPCAzOyBpKyspIHsKICAgIGJvb2wgYV9zd2luZyA9IHBoYXNlIDwgRFVUWTsKICAgIGZsb2F0IHN3aW5nID0gYV9zd2luZyA/IC1zd2VlcF9kZWcgOiBzd2VlcF9kZWc7CiAgICB1aW50OF90IGhpcEEgPSAyICogVFJJUE9EX0FbaV0sIGhpcEIgPSAyICogVFJJUE9EX0JbaV07CiAgICBzZXRfc2Vydm9fZGVnKGhpcEEsIDkwLjBmICsgKGFfc3dpbmcgPyBzd2VlcF9kZWcgOiAwKSk7ICAgLy8gQSBsZWdzIHN3ZWVwIHdoaWxlIHN3aW5naW5nCiAgICBzZXRfc2Vydm9fZGVnKGhpcEIsIDkwLjBmIC0gKGFfc3dpbmcgPyAwIDogc3dlZXBfZGVnKSk7ICAgLy8gQiBsZWdzIHN3ZWVwIHdoaWxlIHN3aW5naW5nCiAgICBzZXRfc2Vydm9fZGVnKGhpcEEgKyAxLCBORVVUUkFMX0ZFTVVSX0RFRyArIChhX3N3aW5nID8gTElGVCA6IDApKTsKICAgIHNldF9zZXJ2b19kZWcoaGlwQiArIDEsIE5FVVRSQUxfRkVNVVJfREVHICsgKGFfc3dpbmcgPyAwIDogTElGVCkpOwogIH0KfQoKLy8gYmF0dGVyeSBtb25pdG9yOiAyUyBMaVBvIHRocm91Z2ggYSAxOjIgZGl2aWRlciBvbiBHUElPMSAoQURDKQpmbG9hdCByZWFkX2JhdHRlcnlfdigpIHsKICB1aW50MzJfdCByYXcgPSBhbmFsb2dSZWFkKDEpOwogIHJldHVybiByYXcgKiAoMy4zZiAvIDQwOTUuMGYpICogMi4wZjsKfQoKI2RlZmluZSBMT1dfQkFUVF9WIDYuNiAgIC8vIDJTOiAzLjMgVi9jZWxsIGZsb29yCgp2b2lkIHNldHVwKCkgewogIFNlcmlhbC5iZWdpbigxMTUyMDApOwogIHBpbk1vZGUoSENfVFJJRywgT1VUUFVUKTsgcGluTW9kZShIQ19FQ0hPLCBJTlBVVCk7CiAgV2lyZS5iZWdpbihTREFfUElOLCBTQ0xfUElOKTsKICBXaXJlLnNldENsb2NrKDQwMDAwMCk7CiAgLy8gUENBOTY4NTogc2xlZXAgLT4gc2V0IHByZXNjYWxlIC0+IHdha2UgLT4gYXV0b2luY3JlbWVudAogIFdpcmUuYmVnaW5UcmFuc21pc3Npb24oUENBX0FERFIpOyBXaXJlLndyaXRlKDB4MDApOyBXaXJlLndyaXRlKDB4MTApOyBXaXJlLmVuZFRyYW5zbWlzc2lvbigpOwogIHVpbnQ4X3QgcHJlc2NhbGUgPSAodWludDhfdClscm91bmRmKE9TQ19GUkVRIC8gKDQwOTYuMGYgKiBQV01fRlJFUSkpIC0gMTsKICBXaXJlLmJlZ2luVHJhbnNtaXNzaW9uKFBDQV9BRERSKTsgV2lyZS53cml0ZSgweEZFKTsgV2lyZS53cml0ZShwcmVzY2FsZSk7IFdpcmUuZW5kVHJhbnNtaXNzaW9uKCk7CiAgV2lyZS5iZWdpblRyYW5zbWlzc2lvbihQQ0FfQUREUik7IFdpcmUud3JpdGUoMHgwMCk7IFdpcmUud3JpdGUoMHgyMCk7IFdpcmUuZW5kVHJhbnNtaXNzaW9uKCk7CiAgZm9yICh1aW50OF90IGNoID0gMDsgY2ggPCAxMjsgY2grKykgc2V0X3NlcnZvX2RlZyhjaCwgMCk7ICAvLyBuZXV0cmFsIChvZmZzZXRzIGFkZCBiYWNrKQogIG1wdV9pbml0KCk7CiAgU2VyaWFsLnByaW50bG4oIkhleGFWaXNpb24gdjAuMiB1cCwgMTIgc2Vydm9zIG5ldXRyYWwiKTsKfQoKdm9pZCBsb29wKCkgewogIGZsb2F0IGQgPSByZWFkX2Rpc3RhbmNlX2NtKCk7CiAgaWYgKGQgPCBPQlNUQUNMRV9TVE9QX0NNKSB7ICAgICAgICAgIC8vIGZyZWV6ZSBpbiBwbGFjZQogICAgU2VyaWFsLnByaW50Zigib2JzdGFjbGUgJS4xZiBjbSwgaG9sZGluZ1xuIiwgZCk7CiAgICBkZWxheSgyMDApOyByZXR1cm47CiAgfQogIHN0YXRpYyB1aW50MzJfdCB0MCA9IDA7CiAgaWYgKHQwID09IDApIHQwID0gbWlsbGlzKCk7CiAgZmxvYXQgcGhhc2UgPSBmbW9kZigobWlsbGlzKCkgLSB0MCkgLyBDWUNMRV9NUywgMS4wZik7CgogIGZsb2F0IHBpdGNoID0gMCwgcm9sbCA9IDA7CiAgaWYgKG1wdV9yZWFkX3RpbHQocGl0Y2gsIHJvbGwpICYmCiAgICAgIChmYWJzZihwaXRjaCkgPiBTQUZFX1RJTFRfREVHIHx8IGZhYnNmKHJvbGwpID4gU0FGRV9USUxUX0RFRykpIHsKICAgIC8vIGZlbGwgb3IgdGlwcGVkOiBmcmVlemUgc3RhbmNlLCB3YWl0IGZvciByZWNvdmVyeQogICAgZm9yICh1aW50OF90IGNoID0gMDsgY2ggPCAxMjsgY2grKykgc2V0X3NlcnZvX2RlZyhjaCwgMCk7CiAgICBTZXJpYWwucHJpbnRmKCJ0aWx0ICUuMWYvJS4xZiwgZnJvemVuXG4iLCBwaXRjaCwgcm9sbCk7CiAgICBkZWxheSg1MDApOyByZXR1cm47CiAgfQoKICBpZiAoZ2FpdF9tb2RlID09IE1PREVfVFVSTikgZ2FpdF90dXJuKHBoYXNlLCA0LjBmKTsgIC8vIG5vLXNsaXAgbGltaXQgcGVyIGN5Y2xlOiB0dXJuID0gcmVwZWF0ZWQgNCBkZWcgc3RlcHMKICBlbHNlICAgICAgICAgICAgICAgICAgICAgICAgZ2FpdF9zdGVwKHBoYXNlKTsKCiAgc3RhdGljIHVpbnQzMl90IGxhc3RfYmF0dCA9IDA7CiAgaWYgKG1pbGxpcygpIC0gbGFzdF9iYXR0ID4gNTAwMCkgewogICAgbGFzdF9iYXR0ID0gbWlsbGlzKCk7CiAgICBmbG9hdCB2ID0gcmVhZF9iYXR0ZXJ5X3YoKTsKICAgIGlmICh2ID4gMC41ZiAmJiB2IDwgTE9XX0JBVFRfVikgU2VyaWFsLnByaW50ZigiTE9XIEJBVFRFUlkgJS4yZiBWXG4iLCB2KTsKICB9CiAgZGVsYXkoMjApOyAgLy8gNTAgSHogcmVmcmVzaAp9CgovLyB3YXZlIGdhaXQgKHYwLjMpOiBvbmUgbGVnIHN3aW5ncyBhdCBhIHRpbWUsIDYgeCAwLjYgcyBzdWItY3ljbGVzLgovLyBTdGFiaWxpdHkgbWFyZ2luIDk0LjMgbW0gaW4gc2ltICh2cyA0Ni4zIHRyaXBvZCkgLSB1c2UgZm9yIHJvdWdoIGdyb3VuZAovLyBvciB3aGVuIHRoZSBiYXR0ZXJ5IG1vbml0b3IgaXMgaW4gdGhlIHdhcm4gYmFuZC4gVXNlcyB0aGUgbGVnX2lrIEFQSQovLyAoc3RyaWRlX2RlZyBvbiB0aGUgaGlwLCBsaWZ0X2RlZyBvbiB0aGUgZmVtdXIpIHdpdGggdGhlIGN5Y2xvaWQgbGlmdAovLyBwcm9maWxlIGZyb20gdGhlIE5vdiA4IHN3aW5nIHN0dWR5OiB6ZXJvIGZvb3Qgc3BlZWQgYXQgdG91Y2hkb3duLgp2b2lkIGdhaXRfd2F2ZShmbG9hdCBwaGFzZSAvKiAwLi4xIGFjcm9zcyB0aGUgZnVsbCAzLjYgcyBjeWNsZSAqLykgewogIGNvbnN0IGZsb2F0IFNUUklERSA9IDE0LjBmLCBMSUZUID0gMjQuMGY7CiAgY29uc3QgTGVnSWQgb3JkZXJbNl0gPSB7TEYsIFJGLCBMTSwgUk0sIExSLCBSUn07ICAgLy8gYWx0ZXJuYXRlIGxlZnQvcmlnaHQKICBpbnQgc2VnID0gKGludCkocGhhc2UgKiA2LjBmKSAlIDY7CiAgZmxvYXQgcyA9IHBoYXNlICogNi4wZiAtIChmbG9hdClzZWc7ICAgICAgICAgICAgICAgICAvLyAwLi4xIGluIHN1Yi1jeWNsZQogIGZsb2F0IGxpZnQgPSBMSUZUICogMC41ZiAqICgxLjBmIC0gY29zZigyLjBmICogKGZsb2F0KU1fUEkgKiBzKSk7CiAgZm9yIChpbnQgaSA9IDA7IGkgPCA2OyBpKyspIHsKICAgIGlmIChvcmRlcltzZWddID09IChMZWdJZClpKSBsZWdfaWsoKExlZ0lkKWksIFNUUklERSwgbGlmdCwgZmFsc2UpOwogICAgZWxzZSAgICAgICAgICAgICAgICAgICAgICAgIGxlZ19paygoTGVnSWQpaSwgMC4wZiwgMC4wZiwgdHJ1ZSk7CiAgfQp9Cg==
+/**
+ * HexaVision Firmware v0.1  —  Nov 8, 2026 demo build
+ * ESP32-S3 DevKitC-1 + PCA9685 (ch0-11) + 12x DS3218MG servos
+ * Hardware map from ASSEMBLY.md Step 6.
+ */
+#include <Wire.h>
+
+// ---- I2C / PCA9685 ----
+#define SDA_PIN 21
+#define SCL_PIN 22
+#define PCA_ADDR 0x40
+#define PWM_FREQ 50          // Hz
+#define OSC_FREQ 25000000.0  // internal osc
+#define SERVO_MIN_US 500
+#define SERVO_MAX_US 2500
+
+// ---- Sensor pins ----
+#define HC_TRIG 4
+#define HC_ECHO 5
+#define OBSTACLE_STOP_CM 20
+
+// ---- Leg geometry (mm) ----
+const float COXA  = 34.0;
+const float FEMUR = 76.0;
+const float NEUTRAL_FEMUR_DEG = 28.0;  // below horizontal
+
+// ---- Servo map (PCA9685 ch) per ASSEMBLY.md ----
+// 0 LF_HIP 1 LF_FEM 2 LM_HIP 3 LM_FEM 4 LR_HIP 5 LR_FEM
+// 6 RF_HIP 7 RF_FEM 8 RM_HIP 9 RM_FEM 10 RR_HIP 11 RR_FEM
+enum LegId { LF, LM, LR, RF, RM, RR, N_LEGS };
+
+struct ServoCal { uint8_t ch; int16_t trim; float min_deg, max_deg; };
+ServoCal g_cal[12] = {
+  { 0,   0, 20, 160}, { 1,   0, 10, 80},   // LF
+  { 2,   0, 20, 160}, { 3,   0, 10, 80},   // LM
+  { 4,   0, 20, 160}, { 5,   0, 10, 80},   // LR
+  { 6,   0, 20, 160}, { 7,   0, 10, 80},   // RF
+  { 8,   0, 20, 160}, { 9,   0, 10, 80},   // RM
+  {10,   0, 20, 160}, {11,   0, 10, 80},   // RR
+};
+
+// ---- gait ----
+enum GaitMode { MODE_WALK, MODE_TURN };
+GaitMode gait_mode = MODE_WALK;
+const float CYCLE_MS = 1200.0;   // one full tripod cycle
+const float DUTY     = 0.5;      // 3 legs grounded at any time
+// tripod A swings: LF, LR, RM ; tripod B: LM, RF, RR
+const LegId TRIPOD_A[3] = { LF, LR, RM };
+const LegId TRIPOD_B[3] = { LM, RF, RR };
+
+void pca_write(uint8_t ch, uint16_t off_counts) {
+  Wire.beginTransmission(PCA_ADDR);
+  Wire.write(0x06 + 4 * ch);            // LED0_ON_L
+  Wire.write(0x00); Wire.write(0x00);   // ON = 0
+  Wire.write(off_counts & 0xFF);
+  Wire.write(off_counts >> 8);
+  Wire.endTransmission();
+}
+
+void set_servo_deg(uint8_t ch, float deg) {
+  ServoCal &c = g_cal[ch];
+  float d = constrain(deg + c.trim * 0.1f, c.min_deg, c.max_deg);
+  uint16_t us = SERVO_MIN_US + (uint16_t)((SERVO_MAX_US - SERVO_MIN_US) * d / 180.0f);
+  uint16_t counts = (uint16_t)(us * (PWM_FREQ * 4096.0f) / 1000.0f / 1000.0f);
+  pca_write(c.ch, counts);
+}
+
+// ---- 2-DOF leg inverse kinematics (hip yaw + femur pitch, planar) ----
+void leg_ik(LegId leg, float stride_deg, float lift_deg, bool stance) {
+  uint8_t hip = 2 * leg, fem = 2 * leg + 1;
+  if (stance) { set_servo_deg(hip, 90.0f - stride_deg); set_servo_deg(fem, NEUTRAL_FEMUR_DEG); }
+  else        { set_servo_deg(hip, 90.0f + stride_deg); set_servo_deg(fem, NEUTRAL_FEMUR_DEG + lift_deg); }
+}
+
+// ---- tripod gait engine ----
+void gait_step(float phase) {           // phase 0..1
+  const float STRIDE = 14.0f, LIFT = 24.0f;  // 24.1 mm foot raise > 24 mm ground clearance (kinematics_tests.json)
+  for (int i = 0; i < 3; i++) {
+    bool a_swing = phase < DUTY;        // A swings first half
+    leg_ik(TRIPOD_A[i], STRIDE, LIFT, a_swing ? false : true);
+    leg_ik(TRIPOD_B[i], STRIDE, LIFT, a_swing ? true : false);
+  }
+}
+
+// ---- HC-SR04 ----
+float read_distance_cm() {
+  digitalWrite(HC_TRIG, LOW);  delayMicroseconds(2);
+  digitalWrite(HC_TRIG, HIGH); delayMicroseconds(10);
+  digitalWrite(HC_TRIG, LOW);
+  uint32_t t = pulseIn(HC_ECHO, HIGH, 30000);
+  if (t == 0) return 999.0f;
+  return t * 0.0343f / 2.0f;
+}
+
+
+// ---- v0.2 additions -------------------------------------------------------
+// MPU-6050 tilt guard: abort gait if pitch/roll exceeds SAFE_TILT
+#define MPU_ADDR 0x68
+#define SAFE_TILT_DEG 25.0
+
+bool mpu_ok = false;
+
+void mpu_init() {
+  Wire.beginTransmission(MPU_ADDR); Wire.write(0x6B); Wire.write(0x00); Wire.endTransmission();
+  Wire.beginTransmission(MPU_ADDR); Wire.write(0x1B); Wire.write(0x08); Wire.endTransmission(); // +/-500 dps
+  mpu_ok = true;
+}
+
+bool mpu_read_tilt(float &pitch, float &roll) {
+  if (!mpu_ok) return false;
+  Wire.beginTransmission(MPU_ADDR); Wire.write(0x3B); Wire.endTransmission();
+  if (Wire.requestFrom(MPU_ADDR, 6) != 6) { mpu_ok = false; return false; }
+  int16_t ax = (Wire.read() << 8) | Wire.read();
+  int16_t ay = (Wire.read() << 8) | Wire.read();
+  int16_t az = (Wire.read() << 8) | Wire.read();
+  pitch = atan2(-ax, sqrt((float)ay*ay + (float)az*az)) * 57.2958f;
+  roll  = atan2( ay, sqrt((float)ax*ax + (float)az*az)) * 57.2958f;
+  return true;
+}
+
+// turn-in-place: repeated 4 deg no-slip steps rotate the body around COM (sim: stable 54.2 mm margin)
+void gait_turn(float phase, float sweep_deg) {
+  const float LIFT = 24.0f;
+  for (int i = 0; i < 3; i++) {
+    bool a_swing = phase < DUTY;
+    float swing = a_swing ? -sweep_deg : sweep_deg;
+    uint8_t hipA = 2 * TRIPOD_A[i], hipB = 2 * TRIPOD_B[i];
+    set_servo_deg(hipA, 90.0f + (a_swing ? sweep_deg : 0));   // A legs sweep while swinging
+    set_servo_deg(hipB, 90.0f - (a_swing ? 0 : sweep_deg));   // B legs sweep while swinging
+    set_servo_deg(hipA + 1, NEUTRAL_FEMUR_DEG + (a_swing ? LIFT : 0));
+    set_servo_deg(hipB + 1, NEUTRAL_FEMUR_DEG + (a_swing ? 0 : LIFT));
+  }
+}
+
+// battery monitor: 2S LiPo through a 1:2 divider on GPIO1 (ADC)
+float read_battery_v() {
+  uint32_t raw = analogRead(1);
+  return raw * (3.3f / 4095.0f) * 2.0f;
+}
+
+#define LOW_BATT_V 6.6   // 2S: 3.3 V/cell floor
+
+void setup() {
+  Serial.begin(115200);
+  pinMode(HC_TRIG, OUTPUT); pinMode(HC_ECHO, INPUT);
+  Wire.begin(SDA_PIN, SCL_PIN);
+  Wire.setClock(400000);
+  // PCA9685: sleep -> set prescale -> wake -> autoincrement
+  Wire.beginTransmission(PCA_ADDR); Wire.write(0x00); Wire.write(0x10); Wire.endTransmission();
+  uint8_t prescale = (uint8_t)lroundf(OSC_FREQ / (4096.0f * PWM_FREQ)) - 1;
+  Wire.beginTransmission(PCA_ADDR); Wire.write(0xFE); Wire.write(prescale); Wire.endTransmission();
+  Wire.beginTransmission(PCA_ADDR); Wire.write(0x00); Wire.write(0x20); Wire.endTransmission();
+  for (uint8_t ch = 0; ch < 12; ch++) set_servo_deg(ch, 0);  // neutral (offsets add back)
+  mpu_init();
+  Serial.println("HexaVision v0.2 up, 12 servos neutral");
+}
+
+void loop() {
+  float d = read_distance_cm();
+  if (d < OBSTACLE_STOP_CM) {          // freeze in place
+    Serial.printf("obstacle %.1f cm, holding\n", d);
+    delay(200); return;
+  }
+  static uint32_t t0 = 0;
+  if (t0 == 0) t0 = millis();
+  float phase = fmodf((millis() - t0) / CYCLE_MS, 1.0f);
+
+  float pitch = 0, roll = 0;
+  if (mpu_read_tilt(pitch, roll) &&
+      (fabsf(pitch) > SAFE_TILT_DEG || fabsf(roll) > SAFE_TILT_DEG)) {
+    // fell or tipped: freeze stance, wait for recovery
+    for (uint8_t ch = 0; ch < 12; ch++) set_servo_deg(ch, 0);
+    Serial.printf("tilt %.1f/%.1f, frozen\n", pitch, roll);
+    delay(500); return;
+  }
+
+  if (gait_mode == MODE_TURN) gait_turn(phase, 4.0f);  // no-slip limit per cycle: turn = repeated 4 deg steps
+  else                        gait_step(phase);
+
+  static uint32_t last_batt = 0;
+  if (millis() - last_batt > 5000) {
+    last_batt = millis();
+    float v = read_battery_v();
+    if (v > 0.5f && v < LOW_BATT_V) Serial.printf("LOW BATTERY %.2f V\n", v);
+  }
+  delay(20);  // 50 Hz refresh
+}
+
+// wave gait (v0.3): one leg swings at a time, 6 x 0.6 s sub-cycles.
+// Stability margin 94.3 mm in sim (vs 46.3 tripod) - use for rough ground
+// or when the battery monitor is in the warn band. Uses the leg_ik API
+// (stride_deg on the hip, lift_deg on the femur) with the cycloid lift
+// profile from the Nov 8 swing study: zero foot speed at touchdown.
+void gait_wave(float phase /* 0..1 across the full 3.6 s cycle */) {
+  const float STRIDE = 14.0f, LIFT = 24.0f;
+  const LegId order[6] = {LF, RF, LM, RM, LR, RR};   // alternate left/right
+  int seg = (int)(phase * 6.0f) % 6;
+  float s = phase * 6.0f - (float)seg;                 // 0..1 in sub-cycle
+  float lift = LIFT * 0.5f * (1.0f - cosf(2.0f * (float)M_PI * s));
+  for (int i = 0; i < 6; i++) {
+    if (order[seg] == (LegId)i) leg_ik((LegId)i, STRIDE, lift, false);
+    else                        leg_ik((LegId)i, 0.0f, 0.0f, true);
+  }
+}
