@@ -8,8 +8,8 @@ import sys, os, re, math, zipfile
 sys.path.insert(0, '/workspace/hexavision/tools')
 from rev3_checker import parse
 
-PCB = 'rev3_kicad/hexavision_rev3.kicad_pcb'
-OUT = sys.argv[1] if len(sys.argv) > 1 else 'rev3_kicad/gerbers'
+PCB = 'pcb/hexavision_rev3.kicad_pcb'
+OUT = sys.argv[1] if len(sys.argv) > 1 else 'pcb/gerbers'
 MASK_EXP = 0.05  # mask opening expansion around copper
 
 def T(e):

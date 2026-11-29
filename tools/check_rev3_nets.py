@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""ERC-style net checker for rev3_kicad/hexavision_rev3.kicad_sch.
+"""ERC-style net checker for pcb/hexavision_rev3.kicad_sch.
 
 Parses the written schematic file itself (not the generator's intent):
 - symbol pin tips from embedded lib_symbols + instance positions
@@ -10,7 +10,7 @@ docs/KICAD_REV3_NETS.md, Nov 16 + Nov 17 VERIFY update).
 import os, sys, math
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SCH = os.path.join(BASE, 'rev3_kicad', 'hexavision_rev3.kicad_sch')
+SCH = os.path.join(BASE, 'pcb', 'hexavision_rev3.kicad_sch')
 
 # ---------- s-expression parser (same as generator) ----------
 def tokenize(s):
@@ -208,7 +208,7 @@ for (ref, pin), (net, ncd, name) in obs.items():
         extra_nets.setdefault(net, []).append('%s.%s' % (ref, pin))
 
 print('=== HexaShield rev V3 net checker (file-parsed, ERC-style) ===')
-print('file: rev3_kicad/hexavision_rev3.kicad_sch')
+print('file: pcb/hexavision_rev3.kicad_sch')
 print('placed symbols: %d | wires: %d | global labels: %d | no_connects: %d'
       % (len([p for p in placed if p[0] and not p[0].startswith('#PWR')]), len(wires), len(glabels), len(ncs)))
 print('spec nets: %d | spec pins: %d' % (len(nets), total_expect))

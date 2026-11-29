@@ -30,7 +30,7 @@ def ser(o):
         return o
     return '(' + ' '.join(ser(x) for x in o) + ')'
 
-text = open('rev3_kicad/hexavision_rev3.kicad_pcb').read()
+text = open('pcb/hexavision_rev3.kicad_pcb').read()
 tree = parse(text)
 if len(tree) == 1 and isinstance(tree[0], list):
     tree = tree[0]
@@ -772,4 +772,4 @@ for (x, y, net) in G_VIAS:
         ['net', ('a', str(netnum_of.get(net, 0)))],
         ['net_name', ('s', net)],
         ['uuid', ('s', str(_u.uuid4()))]])
-open('rev3_kicad/hexavision_rev3.kicad_pcb', 'w').write(ser(tree) + '\n')
+open('pcb/hexavision_rev3.kicad_pcb', 'w').write(ser(tree) + '\n')
