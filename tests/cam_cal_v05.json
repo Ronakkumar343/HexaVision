@@ -1,1 +1,24 @@
-ewogInRlc3QiOiAiY2FtX2NhbF9zeW50aGV0aWNfdjA1IiwKICJkYXRlIjogIjIwMjYtMTEtMTIiLAogInRvb2xpbmciOiAiZ2FpdF9zaW0vY2FtX2NhbF9iZW5jaC5weSIsCiAicG9zZXMiOiAxNSwKICJjb3JuZXJfbm9pc2VfcHgiOiAwLjE1LAogInRydWUiOiB7CiAgImZ4IjogODYxLjEsCiAgImZ5IjogODYxLjEsCiAgImN4IjogMTYxLjgsCiAgImN5IjogMTE3LjYsCiAgImsxIjogLTAuMTIKIH0sCiAicmVjb3ZlcmVkIjogewogICJmeCI6IDg2MS4yLAogICJmeSI6IDg2MS4yLAogICJjeCI6IDE2MS44LAogICJjeSI6IDExNy41OSwKICAiazEiOiAtMC4xMjAyCiB9LAogInJtc19yZXByb2pfcHgiOiAwLjE4NSwKICJmeF9lcnJfcGN0IjogMC4wMSwKICJwYXNzIjogdHJ1ZQp9
+{
+ "test": "cam_cal_synthetic_v05",
+ "date": "2026-11-12",
+ "tooling": "gait_sim/cam_cal_bench.py",
+ "poses": 15,
+ "corner_noise_px": 0.15,
+ "true": {
+  "fx": 861.1,
+  "fy": 861.1,
+  "cx": 161.8,
+  "cy": 117.6,
+  "k1": -0.12
+ },
+ "recovered": {
+  "fx": 861.2,
+  "fy": 861.2,
+  "cx": 161.8,
+  "cy": 117.59,
+  "k1": -0.1202
+ },
+ "rms_reproj_px": 0.185,
+ "fx_err_pct": 0.01,
+ "pass": true
+}

@@ -1,1 +1,12 @@
-ewogImF2b2lkX2h5c3RlcmVzaXNfaG9sZCI6IHRydWUsCiAiYXZvaWRfcmVzdW1lX3dhbGsiOiB0cnVlLAogImF2b2lkX3Jlc3VtZV90dXJuIjogdHJ1ZSwKICJmYWxsZW5fZnJvbV9hdm9pZCI6IHRydWUsCiAibG93YmF0dF9ib3VuZGFyeSI6IHRydWUsCiAic2Nhbl9sb3N0X2JvdW5kYXJ5IjogdHJ1ZSwKICJ0dXJuX2ZsYXBfbm9faHlzdGVyZXNpcyI6IDE5OSwKICJ0dXJuX2ZsYXBfZXhpdF9iYW5kXzAuNSI6IDEsCiAic2Nhbl9wcmVlbXB0X3NvbmFyIjogdHJ1ZSwKICJoeXN0ZXJlc2lzX2dhcF9jb25maXJtZWQiOiB0cnVlCn0=
+{
+ "avoid_hysteresis_hold": true,
+ "avoid_resume_walk": true,
+ "avoid_resume_turn": true,
+ "fallen_from_avoid": true,
+ "lowbatt_boundary": true,
+ "scan_lost_boundary": true,
+ "turn_flap_no_hysteresis": 199,
+ "turn_flap_exit_band_0.5": 1,
+ "scan_preempt_sonar": true,
+ "hysteresis_gap_confirmed": true
+}

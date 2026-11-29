@@ -1,1 +1,200 @@
-ewogInRlc3QiOiAiTVBVLTYwNTAgdGlsdCBkZXRlY3Rpb24gdHVuaW5nIGZvciBGQUxMRU4gKE5vdiAxMCB3YXZlIDMpIiwKICJub3RlIjogImN1cnJlbnQgZmlybXdhcmUgdHJpcHMgRkFMTEVOIG9mZiBhIHNpbmdsZSByYXcgYWNjZWwgc2FtcGxlIChTQUZFX1RJTFRfREVHIDI1LCBubyBmaWx0ZXIsIG5vIGR3ZWxsKTsgYSBidW1weSBmbG9vciBvciBnYWl0IHZpYnJhdGlvbiBjYW4gZmFsc2UtdHJpcCBpdC4gVGhpcyBzd2VlcCB0dW5lcyBhIGNvbXBsZW1lbnRhcnkgZmlsdGVyIHBsdXMgZHdlbGwuIiwKICJtb2RlbCI6IHsKICAiZnNfaHoiOiAxMDAuMCwKICAiYWxwaGFfc3dlZXAiOiBbCiAgIDAuOSwKICAgMC45NSwKICAgMC45OAogIF0sCiAgImR3ZWxsX3N3ZWVwIjogWwogICAwLjIsCiAgIDAuMywKICAgMC40LAogICAwLjUsCiAgIDAuOAogIF0sCiAgImd5cm9fbm9pc2VfZGVnX3MiOiAwLjgsCiAgImd5cm9fYmlhc19kZWdfcyI6IDAuMywKICAiYWNjZWxfYW5nbGVfbm9pc2VfZGVnIjogNC4wLAogICJnYWl0X3BpdGNoX29zY19kZWciOiAyLjUsCiAgInRocmVzaG9sZF9kZWciOiAyNS4wLAogICJzY2VuYXJpb3MiOiAiNjAgcyB3YWxrIHZpYnJhdGlvbjsgYnVtcCB0byAzMCBkZWcgaGVsZCAxNTAvMzAwLzUwMCBtczsgdGlwLW92ZXIgMC02MCBkZWcgaW4gNDAwIG1zIgogfSwKICJncmlkIjogWwogIHsKICAgImFscGhhIjogMC45LAogICAiZHdlbGxfcyI6IDAuMiwKICAgInRhdV9zIjogMC4wOSwKICAgIndhbGtfbWF4X2VzdF9kZWciOiA2LjAsCiAgICJidW1wMTUwX3RyaWdnZXJzIjogZmFsc2UsCiAgICJidW1wMzAwX3RyaWdnZXJzIjogdHJ1ZSwKICAgImJ1bXA1MDBfdHJpZ2dlcnMiOiB0cnVlLAogICAidGlwX2xhdGVuY3lfZnJvbV9ldmVudF9zIjogMC4zNgogIH0sCiAgewogICAiYWxwaGEiOiAwLjksCiAgICJkd2VsbF9zIjogMC4zLAogICAidGF1X3MiOiAwLjA5LAogICAid2Fsa19tYXhfZXN0X2RlZyI6IDUuMiwKICAgImJ1bXAxNTBfdHJpZ2dlcnMiOiBmYWxzZSwKICAgImJ1bXAzMDBfdHJpZ2dlcnMiOiB0cnVlLAogICAiYnVtcDUwMF90cmlnZ2VycyI6IHRydWUsCiAgICJ0aXBfbGF0ZW5jeV9mcm9tX2V2ZW50X3MiOiAwLjQ3CiAgfSwKICB7CiAgICJhbHBoYSI6IDAuOSwKICAgImR3ZWxsX3MiOiAwLjQsCiAgICJ0YXVfcyI6IDAuMDksCiAgICJ3YWxrX21heF9lc3RfZGVnIjogNS45LAogICAiYnVtcDE1MF90cmlnZ2VycyI6IGZhbHNlLAogICAiYnVtcDMwMF90cmlnZ2VycyI6IGZhbHNlLAogICAiYnVtcDUwMF90cmlnZ2VycyI6IHRydWUsCiAgICJ0aXBfbGF0ZW5jeV9mcm9tX2V2ZW50X3MiOiAwLjU3CiAgfSwKICB7CiAgICJhbHBoYSI6IDAuOSwKICAgImR3ZWxsX3MiOiAwLjUsCiAgICJ0YXVfcyI6IDAuMDksCiAgICJ3YWxrX21heF9lc3RfZGVnIjogNS4zLAogICAiYnVtcDE1MF90cmlnZ2VycyI6IGZhbHNlLAogICAiYnVtcDMwMF90cmlnZ2VycyI6IGZhbHNlLAogICAiYnVtcDUwMF90cmlnZ2VycyI6IHRydWUsCiAgICJ0aXBfbGF0ZW5jeV9mcm9tX2V2ZW50X3MiOiAwLjY2CiAgfSwKICB7CiAgICJhbHBoYSI6IDAuOSwKICAgImR3ZWxsX3MiOiAwLjgsCiAgICJ0YXVfcyI6IDAuMDksCiAgICJ3YWxrX21heF9lc3RfZGVnIjogNS4yLAogICAiYnVtcDE1MF90cmlnZ2VycyI6IGZhbHNlLAogICAiYnVtcDMwMF90cmlnZ2VycyI6IGZhbHNlLAogICAiYnVtcDUwMF90cmlnZ2VycyI6IGZhbHNlLAogICAidGlwX2xhdGVuY3lfZnJvbV9ldmVudF9zIjogMC45NwogIH0sCiAgewogICAiYWxwaGEiOiAwLjk1LAogICAiZHdlbGxfcyI6IDAuMiwKICAgInRhdV9zIjogMC4xOSwKICAgIndhbGtfbWF4X2VzdF9kZWciOiAzLjksCiAgICJidW1wMTUwX3RyaWdnZXJzIjogZmFsc2UsCiAgICJidW1wMzAwX3RyaWdnZXJzIjogdHJ1ZSwKICAgImJ1bXA1MDBfdHJpZ2dlcnMiOiB0cnVlLAogICAidGlwX2xhdGVuY3lfZnJvbV9ldmVudF9zIjogMC4zNQogIH0sCiAgewogICAiYWxwaGEiOiAwLjk1LAogICAiZHdlbGxfcyI6IDAuMywKICAgInRhdV9zIjogMC4xOSwKICAgIndhbGtfbWF4X2VzdF9kZWciOiA0LjYsCiAgICJidW1wMTUwX3RyaWdnZXJzIjogZmFsc2UsCiAgICJidW1wMzAwX3RyaWdnZXJzIjogdHJ1ZSwKICAgImJ1bXA1MDBfdHJpZ2dlcnMiOiB0cnVlLAogICAidGlwX2xhdGVuY3lfZnJvbV9ldmVudF9zIjogMC40NQogIH0sCiAgewogICAiYWxwaGEiOiAwLjk1LAogICAiZHdlbGxfcyI6IDAuNCwKICAgInRhdV9zIjogMC4xOSwKICAgIndhbGtfbWF4X2VzdF9kZWciOiA0LjIsCiAgICJidW1wMTUwX3RyaWdnZXJzIjogZmFsc2UsCiAgICJidW1wMzAwX3RyaWdnZXJzIjogZmFsc2UsCiAgICJidW1wNTAwX3RyaWdnZXJzIjogdHJ1ZSwKICAgInRpcF9sYXRlbmN5X2Zyb21fZXZlbnRfcyI6IDAuNTYKICB9LAogIHsKICAgImFscGhhIjogMC45NSwKICAgImR3ZWxsX3MiOiAwLjUsCiAgICJ0YXVfcyI6IDAuMTksCiAgICJ3YWxrX21heF9lc3RfZGVnIjogNC4zLAogICAiYnVtcDE1MF90cmlnZ2VycyI6IGZhbHNlLAogICAiYnVtcDMwMF90cmlnZ2VycyI6IGZhbHNlLAogICAiYnVtcDUwMF90cmlnZ2VycyI6IHRydWUsCiAgICJ0aXBfbGF0ZW5jeV9mcm9tX2V2ZW50X3MiOiAwLjY1CiAgfSwKICB7CiAgICJhbHBoYSI6IDAuOTUsCiAgICJkd2VsbF9zIjogMC44LAogICAidGF1X3MiOiAwLjE5LAogICAid2Fsa19tYXhfZXN0X2RlZyI6IDQuMiwKICAgImJ1bXAxNTBfdHJpZ2dlcnMiOiBmYWxzZSwKICAgImJ1bXAzMDBfdHJpZ2dlcnMiOiBmYWxzZSwKICAgImJ1bXA1MDBfdHJpZ2dlcnMiOiBmYWxzZSwKICAgInRpcF9sYXRlbmN5X2Zyb21fZXZlbnRfcyI6IDAuOTYKICB9LAogIHsKICAgImFscGhhIjogMC45OCwKICAgImR3ZWxsX3MiOiAwLjIsCiAgICJ0YXVfcyI6IDAuNDksCiAgICJ3YWxrX21heF9lc3RfZGVnIjogNC4wLAogICAiYnVtcDE1MF90cmlnZ2VycyI6IGZhbHNlLAogICAiYnVtcDMwMF90cmlnZ2VycyI6IHRydWUsCiAgICJidW1wNTAwX3RyaWdnZXJzIjogdHJ1ZSwKICAgInRpcF9sYXRlbmN5X2Zyb21fZXZlbnRfcyI6IDAuMzUKICB9LAogIHsKICAgImFscGhhIjogMC45OCwKICAgImR3ZWxsX3MiOiAwLjMsCiAgICJ0YXVfcyI6IDAuNDksCiAgICJ3YWxrX21heF9lc3RfZGVnIjogMy43LAogICAiYnVtcDE1MF90cmlnZ2VycyI6IGZhbHNlLAogICAiYnVtcDMwMF90cmlnZ2VycyI6IHRydWUsCiAgICJidW1wNTAwX3RyaWdnZXJzIjogdHJ1ZSwKICAgInRpcF9sYXRlbmN5X2Zyb21fZXZlbnRfcyI6IDAuNDUKICB9LAogIHsKICAgImFscGhhIjogMC45OCwKICAgImR3ZWxsX3MiOiAwLjQsCiAgICJ0YXVfcyI6IDAuNDksCiAgICJ3YWxrX21heF9lc3RfZGVnIjogNC4wLAogICAiYnVtcDE1MF90cmlnZ2VycyI6IGZhbHNlLAogICAiYnVtcDMwMF90cmlnZ2VycyI6IGZhbHNlLAogICAiYnVtcDUwMF90cmlnZ2VycyI6IHRydWUsCiAgICJ0aXBfbGF0ZW5jeV9mcm9tX2V2ZW50X3MiOiAwLjU1CiAgfSwKICB7CiAgICJhbHBoYSI6IDAuOTgsCiAgICJkd2VsbF9zIjogMC41LAogICAidGF1X3MiOiAwLjQ5LAogICAid2Fsa19tYXhfZXN0X2RlZyI6IDMuNSwKICAgImJ1bXAxNTBfdHJpZ2dlcnMiOiBmYWxzZSwKICAgImJ1bXAzMDBfdHJpZ2dlcnMiOiBmYWxzZSwKICAgImJ1bXA1MDBfdHJpZ2dlcnMiOiB0cnVlLAogICAidGlwX2xhdGVuY3lfZnJvbV9ldmVudF9zIjogMC42NgogIH0sCiAgewogICAiYWxwaGEiOiAwLjk4LAogICAiZHdlbGxfcyI6IDAuOCwKICAgInRhdV9zIjogMC40OSwKICAgIndhbGtfbWF4X2VzdF9kZWciOiAzLjUsCiAgICJidW1wMTUwX3RyaWdnZXJzIjogZmFsc2UsCiAgICJidW1wMzAwX3RyaWdnZXJzIjogZmFsc2UsCiAgICJidW1wNTAwX3RyaWdnZXJzIjogZmFsc2UsCiAgICJ0aXBfbGF0ZW5jeV9mcm9tX2V2ZW50X3MiOiAwLjk1CiAgfQogXSwKICJvcGVyYXRpbmdfcG9pbnQiOiB7CiAgImFscGhhIjogMC45OCwKICAiZHdlbGxfbXMiOiA0MDAsCiAgInRhdV9zIjogMC40OSwKICAid2Fsa19tYXhfZXN0X2RlZyI6IDQuMCwKICAiYnVtcDE1MF90cmlnZ2VycyI6IGZhbHNlLAogICJidW1wMzAwX3RyaWdnZXJzIjogZmFsc2UsCiAgImJ1bXA1MDBfdHJpZ2dlcnMiOiB0cnVlLAogICJ0aXBfbGF0ZW5jeV9mcm9tX2V2ZW50X3MiOiAwLjU1CiB9LAogImZpbmRpbmdzIjogWwogICJ3YWxrIHZpYnJhdGlvbiBwZWFrcyB0aGUgZmlsdGVyZWQgZXN0aW1hdGUgYXQgfjQgZGVnIHZzIHRoZSAyNSBkZWcgdGhyZXNob2xkOiA2eCBtYXJnaW4iLAogICJidW1wcyB0byAzMCBkZWcgaGVsZCAxNTAtMzAwIG1zIG5ldmVyIHRyaWdnZXIgYXQgMC40IHMgZHdlbGw7IGEgNTAwIG1zIGhvbGQgZG9lcyB0cmlnZ2VyLCB3aGljaCBpcyB3YW50ZWQgKGEgc3VzdGFpbmVkIDMwIGRlZyB0aWx0IGlzIGEgcmVhbCBzdHVtYmxlLCBmcmVlemluZyBpcyBwcm90ZWN0aXZlKSIsCiAgInRpcC1vdmVyIDAtNjAgZGVnIGluIDQwMCBtcyB0cmlnZ2VycyB+MC41NSBzIGFmdGVyIHRoZSBldmVudCBzdGFydHMgYXQgYWxwaGEgMC45OCAvIGR3ZWxsIDAuNCBzIiwKICAiZHdlbGwgaXMgdGhlIGRvbWluYW50IGtub2I7IGFscGhhIG1vc3RseSBzZXRzIHdhbGsgbm9pc2UgKHRhdSAwLjA5LTAuNDkgcyksIGFsbCB0aHJlZSBhbHBoYXMgYmVoYXZlIGFsaWtlIG9uIGxhdGVuY3kiLAogICJmaXJtd2FyZSBjaGFuZ2U6IHJlcGxhY2UgdGhlIHNpbmdsZS1zYW1wbGUgY2hlY2sgd2l0aCBhIGNvbXBsZW1lbnRhcnkgZmlsdGVyIGF0IDEwMCBIeiAoVElMVF9BTFBIQSAwLjk4KSBwbHVzIGEgNDAwIG1zIGFib3ZlLXRocmVzaG9sZCBkd2VsbCBjb3VudGVyIGJlZm9yZSBlbnRlcmluZyBGQUxMRU4iCiBdLAogImZpcm13YXJlX2NvbnN0YW50cyI6IHsKICAidGlsdF9hbHBoYSI6IDAuOTgsCiAgInRpbHRfZHdlbGxfbXMiOiA0MDAsCiAgImxvb3BfaHoiOiAxMDAsCiAgInNhZmVfdGlsdF9kZWciOiAyNS4wCiB9Cn0=
+{
+ "test": "MPU-6050 tilt detection tuning for FALLEN (Nov 10 wave 3)",
+ "note": "current firmware trips FALLEN off a single raw accel sample (SAFE_TILT_DEG 25, no filter, no dwell); a bumpy floor or gait vibration can false-trip it. This sweep tunes a complementary filter plus dwell.",
+ "model": {
+  "fs_hz": 100.0,
+  "alpha_sweep": [
+   0.9,
+   0.95,
+   0.98
+  ],
+  "dwell_sweep": [
+   0.2,
+   0.3,
+   0.4,
+   0.5,
+   0.8
+  ],
+  "gyro_noise_deg_s": 0.8,
+  "gyro_bias_deg_s": 0.3,
+  "accel_angle_noise_deg": 4.0,
+  "gait_pitch_osc_deg": 2.5,
+  "threshold_deg": 25.0,
+  "scenarios": "60 s walk vibration; bump to 30 deg held 150/300/500 ms; tip-over 0-60 deg in 400 ms"
+ },
+ "grid": [
+  {
+   "alpha": 0.9,
+   "dwell_s": 0.2,
+   "tau_s": 0.09,
+   "walk_max_est_deg": 6.0,
+   "bump150_triggers": false,
+   "bump300_triggers": true,
+   "bump500_triggers": true,
+   "tip_latency_from_event_s": 0.36
+  },
+  {
+   "alpha": 0.9,
+   "dwell_s": 0.3,
+   "tau_s": 0.09,
+   "walk_max_est_deg": 5.2,
+   "bump150_triggers": false,
+   "bump300_triggers": true,
+   "bump500_triggers": true,
+   "tip_latency_from_event_s": 0.47
+  },
+  {
+   "alpha": 0.9,
+   "dwell_s": 0.4,
+   "tau_s": 0.09,
+   "walk_max_est_deg": 5.9,
+   "bump150_triggers": false,
+   "bump300_triggers": false,
+   "bump500_triggers": true,
+   "tip_latency_from_event_s": 0.57
+  },
+  {
+   "alpha": 0.9,
+   "dwell_s": 0.5,
+   "tau_s": 0.09,
+   "walk_max_est_deg": 5.3,
+   "bump150_triggers": false,
+   "bump300_triggers": false,
+   "bump500_triggers": true,
+   "tip_latency_from_event_s": 0.66
+  },
+  {
+   "alpha": 0.9,
+   "dwell_s": 0.8,
+   "tau_s": 0.09,
+   "walk_max_est_deg": 5.2,
+   "bump150_triggers": false,
+   "bump300_triggers": false,
+   "bump500_triggers": false,
+   "tip_latency_from_event_s": 0.97
+  },
+  {
+   "alpha": 0.95,
+   "dwell_s": 0.2,
+   "tau_s": 0.19,
+   "walk_max_est_deg": 3.9,
+   "bump150_triggers": false,
+   "bump300_triggers": true,
+   "bump500_triggers": true,
+   "tip_latency_from_event_s": 0.35
+  },
+  {
+   "alpha": 0.95,
+   "dwell_s": 0.3,
+   "tau_s": 0.19,
+   "walk_max_est_deg": 4.6,
+   "bump150_triggers": false,
+   "bump300_triggers": true,
+   "bump500_triggers": true,
+   "tip_latency_from_event_s": 0.45
+  },
+  {
+   "alpha": 0.95,
+   "dwell_s": 0.4,
+   "tau_s": 0.19,
+   "walk_max_est_deg": 4.2,
+   "bump150_triggers": false,
+   "bump300_triggers": false,
+   "bump500_triggers": true,
+   "tip_latency_from_event_s": 0.56
+  },
+  {
+   "alpha": 0.95,
+   "dwell_s": 0.5,
+   "tau_s": 0.19,
+   "walk_max_est_deg": 4.3,
+   "bump150_triggers": false,
+   "bump300_triggers": false,
+   "bump500_triggers": true,
+   "tip_latency_from_event_s": 0.65
+  },
+  {
+   "alpha": 0.95,
+   "dwell_s": 0.8,
+   "tau_s": 0.19,
+   "walk_max_est_deg": 4.2,
+   "bump150_triggers": false,
+   "bump300_triggers": false,
+   "bump500_triggers": false,
+   "tip_latency_from_event_s": 0.96
+  },
+  {
+   "alpha": 0.98,
+   "dwell_s": 0.2,
+   "tau_s": 0.49,
+   "walk_max_est_deg": 4.0,
+   "bump150_triggers": false,
+   "bump300_triggers": true,
+   "bump500_triggers": true,
+   "tip_latency_from_event_s": 0.35
+  },
+  {
+   "alpha": 0.98,
+   "dwell_s": 0.3,
+   "tau_s": 0.49,
+   "walk_max_est_deg": 3.7,
+   "bump150_triggers": false,
+   "bump300_triggers": true,
+   "bump500_triggers": true,
+   "tip_latency_from_event_s": 0.45
+  },
+  {
+   "alpha": 0.98,
+   "dwell_s": 0.4,
+   "tau_s": 0.49,
+   "walk_max_est_deg": 4.0,
+   "bump150_triggers": false,
+   "bump300_triggers": false,
+   "bump500_triggers": true,
+   "tip_latency_from_event_s": 0.55
+  },
+  {
+   "alpha": 0.98,
+   "dwell_s": 0.5,
+   "tau_s": 0.49,
+   "walk_max_est_deg": 3.5,
+   "bump150_triggers": false,
+   "bump300_triggers": false,
+   "bump500_triggers": true,
+   "tip_latency_from_event_s": 0.66
+  },
+  {
+   "alpha": 0.98,
+   "dwell_s": 0.8,
+   "tau_s": 0.49,
+   "walk_max_est_deg": 3.5,
+   "bump150_triggers": false,
+   "bump300_triggers": false,
+   "bump500_triggers": false,
+   "tip_latency_from_event_s": 0.95
+  }
+ ],
+ "operating_point": {
+  "alpha": 0.98,
+  "dwell_ms": 400,
+  "tau_s": 0.49,
+  "walk_max_est_deg": 4.0,
+  "bump150_triggers": false,
+  "bump300_triggers": false,
+  "bump500_triggers": true,
+  "tip_latency_from_event_s": 0.55
+ },
+ "findings": [
+  "walk vibration peaks the filtered estimate at ~4 deg vs the 25 deg threshold: 6x margin",
+  "bumps to 30 deg held 150-300 ms never trigger at 0.4 s dwell; a 500 ms hold does trigger, which is wanted (a sustained 30 deg tilt is a real stumble, freezing is protective)",
+  "tip-over 0-60 deg in 400 ms triggers ~0.55 s after the event starts at alpha 0.98 / dwell 0.4 s",
+  "dwell is the dominant knob; alpha mostly sets walk noise (tau 0.09-0.49 s), all three alphas behave alike on latency",
+  "firmware change: replace the single-sample check with a complementary filter at 100 Hz (TILT_ALPHA 0.98) plus a 400 ms above-threshold dwell counter before entering FALLEN"
+ ],
+ "firmware_constants": {
+  "tilt_alpha": 0.98,
+  "tilt_dwell_ms": 400,
+  "loop_hz": 100,
+  "safe_tilt_deg": 25.0
+ }
+}

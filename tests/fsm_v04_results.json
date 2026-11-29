@@ -1,1 +1,78 @@
-ewogInN1aXRlIjogImhleGF2aXNpb24gdjAuNCBmc20gbG9naWMgdGVzdHMgKHJldiAzKSIsCiAiY2FzZXMiOiBbCiAgewogICAiY2FzZSI6ICJ0aHJvdHRsZV9yYW1wX3Jlc3BlY3RzX3JhdGVfbGltaXQiLAogICAicGFzcyI6IHRydWUsCiAgICJkZXRhaWwiOiAibWF4IGNoYW5nZSAwLjI1L3MsIGNsYW1wcyBhdCAwLi4xIgogIH0sCiAgewogICAiY2FzZSI6ICJ0aHJvdHRsZV9yYW1wX2NsYW1wc19hdF8xIiwKICAgInBhc3MiOiB0cnVlLAogICAiZGV0YWlsIjogImFmdGVyIDEwcyBvZiBmdWxsIGRlbWFuZCBnPTEuMCIKICB9LAogIHsKICAgImNhc2UiOiAidGhyb3R0bGVfcmFtcF9jbGFtcHNfYXRfMCIsCiAgICJwYXNzIjogdHJ1ZSwKICAgImRldGFpbCI6ICJhZnRlciAxMHMgb2YgemVybyBkZW1hbmQgZz0wLjAiCiAgfSwKICB7CiAgICJjYXNlIjogIm1vZGVfdHJhbnNpdGlvbnNfYWxsX3ZhbGlkIiwKICAgInBhc3MiOiB0cnVlLAogICAiZGV0YWlsIjogIldBTEstPkNSQUItPlRVUk4tPldBTEstPldBVkUiCiAgfSwKICB7CiAgICJjYXNlIjogIm5vX2RpcmVjdF9pbnZhbGlkX21vZGUiLAogICAicGFzcyI6IHRydWUsCiAgICJkZXRhaWwiOiAiIgogIH0sCiAgewogICAiY2FzZSI6ICJzb25hcl9zdG9wX3VuZGVyXzIwY20iLAogICAicGFzcyI6IHRydWUsCiAgICJkZXRhaWwiOiAic3RvcHBlZCBhdCAxOS45IGNtIGFuZCAxOC4wIGNtIgogIH0sCiAgewogICAiY2FzZSI6ICJzb25hcl9yZXN1bWVfYXRfMjBjbSIsCiAgICJwYXNzIjogdHJ1ZSwKICAgImRldGFpbCI6ICJyZXN1bWVkIGF0IDIwLjEgY20gKGZpcnN0IHN0b3BwZWQtPm1vdmluZyBlZGdlKSIKICB9LAogIHsKICAgImNhc2UiOiAic29uYXJfbm9fZmxhcF9hdF90aHJlc2hvbGQiLAogICAicGFzcyI6IHRydWUsCiAgICJkZXRhaWwiOiAiMTggY20gc3RvcHBlZCBhZ2FpbiBjbGVhbmx5IgogIH0sCiAgewogICAiY2FzZSI6ICJ0aWx0X2d1YXJkX292ZXJfMjVkZWciLAogICAicGFzcyI6IHRydWUsCiAgICJkZXRhaWwiOiAiIgogIH0sCiAgewogICAiY2FzZSI6ICJiYXR0ZXJ5X3dhcm5fdW5kZXJfNnA2IiwKICAgInBhc3MiOiB0cnVlLAogICAiZGV0YWlsIjogIiIKICB9LAogIHsKICAgImNhc2UiOiAiY3JhYl9zdHJpZGVfbWF4XzEyZGVnIiwKICAgInBhc3MiOiB0cnVlLAogICAiZGV0YWlsIjogIkNSQUJfU1RSSURFX01BWCA9IDEyLjAgZGVnIgogIH0sCiAgewogICAiY2FzZSI6ICJjcmFiX3N0YW5jZV9vZmZzZXRfMjBtbSIsCiAgICJwYXNzIjogdHJ1ZSwKICAgImRldGFpbCI6ICJDUkFCX0ZPT1RfT0ZGU0VUID0gMjAgbW0iCiAgfSwKICB7CiAgICJjYXNlIjogImNyYWJfeWF3X29mZnNldF8xMnAyZGVnIiwKICAgInBhc3MiOiB0cnVlLAogICAiZGV0YWlsIjogImFzaW4oMjAvOTUpID0gMTIuMiBkZWciCiAgfSwKICB7CiAgICJjYXNlIjogInNlcnZvX3JhdGVfdW5kZXJfbGltaXQiLAogICAicGFzcyI6IHRydWUsCiAgICJkZXRhaWwiOiAiNDAgZGVnL3MgdnMgMzc1IGRlZy9zIgogIH0KIF0sCiAicGFzc2VkIjogMTQsCiAidG90YWwiOiAxNCwKICJ2ZXJkaWN0IjogIlBBU1MiCn0=
+{
+ "suite": "hexavision v0.4 fsm logic tests (rev 3)",
+ "cases": [
+  {
+   "case": "throttle_ramp_respects_rate_limit",
+   "pass": true,
+   "detail": "max change 0.25/s, clamps at 0..1"
+  },
+  {
+   "case": "throttle_ramp_clamps_at_1",
+   "pass": true,
+   "detail": "after 10s of full demand g=1.0"
+  },
+  {
+   "case": "throttle_ramp_clamps_at_0",
+   "pass": true,
+   "detail": "after 10s of zero demand g=0.0"
+  },
+  {
+   "case": "mode_transitions_all_valid",
+   "pass": true,
+   "detail": "WALK->CRAB->TURN->WALK->WAVE"
+  },
+  {
+   "case": "no_direct_invalid_mode",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "sonar_stop_under_20cm",
+   "pass": true,
+   "detail": "stopped at 19.9 cm and 18.0 cm"
+  },
+  {
+   "case": "sonar_resume_at_20cm",
+   "pass": true,
+   "detail": "resumed at 20.1 cm (first stopped->moving edge)"
+  },
+  {
+   "case": "sonar_no_flap_at_threshold",
+   "pass": true,
+   "detail": "18 cm stopped again cleanly"
+  },
+  {
+   "case": "tilt_guard_over_25deg",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "battery_warn_under_6p6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "crab_stride_max_12deg",
+   "pass": true,
+   "detail": "CRAB_STRIDE_MAX = 12.0 deg"
+  },
+  {
+   "case": "crab_stance_offset_20mm",
+   "pass": true,
+   "detail": "CRAB_FOOT_OFFSET = 20 mm"
+  },
+  {
+   "case": "crab_yaw_offset_12p2deg",
+   "pass": true,
+   "detail": "asin(20/95) = 12.2 deg"
+  },
+  {
+   "case": "servo_rate_under_limit",
+   "pass": true,
+   "detail": "40 deg/s vs 375 deg/s"
+  }
+ ],
+ "passed": 14,
+ "total": 14,
+ "verdict": "PASS"
+}

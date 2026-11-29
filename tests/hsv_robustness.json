@@ -1,1 +1,20 @@
-ewogInJlZCI6IHsKICAicmVmX2J1Y2tldCI6IDEsCiAgInN0YWJsZV9wY3QiOiA2Ni41LAogICJkcm9wcGVkX3Rvb19kYXJrX3BjdCI6IDAuMCwKICAiaHVlX2ZsaXBfcGN0IjogMzMuNQogfSwKICJncmVlbiI6IHsKICAicmVmX2J1Y2tldCI6IDksCiAgInN0YWJsZV9wY3QiOiA5MS43LAogICJkcm9wcGVkX3Rvb19kYXJrX3BjdCI6IDAuMSwKICAiaHVlX2ZsaXBfcGN0IjogOC4zCiB9LAogImJsdWUiOiB7CiAgInJlZl9idWNrZXQiOiAxNiwKICAic3RhYmxlX3BjdCI6IDUwLjQsCiAgImRyb3BwZWRfdG9vX2RhcmtfcGN0IjogMC4wLAogICJodWVfZmxpcF9wY3QiOiA0OS42CiB9Cn0=
+{
+ "red": {
+  "ref_bucket": 1,
+  "stable_pct": 66.5,
+  "dropped_too_dark_pct": 0.0,
+  "hue_flip_pct": 33.5
+ },
+ "green": {
+  "ref_bucket": 9,
+  "stable_pct": 91.7,
+  "dropped_too_dark_pct": 0.1,
+  "hue_flip_pct": 8.3
+ },
+ "blue": {
+  "ref_bucket": 16,
+  "stable_pct": 50.4,
+  "dropped_too_dark_pct": 0.0,
+  "hue_flip_pct": 49.6
+ }
+}

@@ -1,1 +1,12 @@
-ewogInRlc3RzX3J1bl90b2RheSI6IFsKICAiaHN2X2ZhbWlseV90ZXN0Lmpzb24iLAogICJoc3Zfcm9idXN0bmVzcy5qc29uIiwKICAibG93X3Bvd2VyX25vdGVzLmpzb24iLAogICJzZXJ2b19jYWxfdGVzdC5qc29uIiwKICAic2hvd19sb29wX3Rlc3QuanNvbiIsCiAgInYwM19kZWFkYmFuZC5qc29uIiwKICAidjAzX2hlYWRpbmdfY29udHJvbGxlci5qc29uIiwKICAid2F2ZV9nYWl0X3Rlc3QuanNvbiIKIF0KfQ==
+{
+ "tests_run_today": [
+  "hsv_family_test.json",
+  "hsv_robustness.json",
+  "low_power_notes.json",
+  "servo_cal_test.json",
+  "show_loop_test.json",
+  "v03_deadband.json",
+  "v03_heading_controller.json",
+  "wave_gait_test.json"
+ ]
+}
