@@ -1,1 +1,37 @@
-ewogInNjZW5hcmlvc19BIjogewogICJzdGFuZGJ5IChzZXJ2b3MgY2VudGVyZWQpIjogMS41LAogICJzdGVhZHkgd2FsayAodHJpcG9kKSI6IDUuNywKICAid29yc3QgdHJhbnNpZW50ICg0IG5lYXItc3RhbGwpIjogMTMuNSwKICAic3RhbmQtdXAgZ3JhYiAoNiBoaWdoIGxvYWQpIjogMTQuNAogfSwKICJyYWlsX1YiOiA1LjksCiAiZHJvcG91dF9oZWFkcm9vbV9WIjogMS44LAogInBhY2tzIjogewogICIyUyAxODY1MCB4MiAoMzAwMCBtQWgsIDcuNCBWKSI6IHsKICAgImlyX29obSI6IDAuMDY1LAogICAidl9pbl9hdF9sb2FkcyI6IHsKICAgICIxLjUiOiA3LjMsCiAgICAiNS43IjogNy4wMywKICAgICIxMC4wIjogNi43NSwKICAgICIxMy41IjogNi41MgogICB9LAogICAicmVndWxhdGVkX2FsbF9sb2FkcyI6IGZhbHNlLAogICAid2giOiAyMi4yLAogICAid2Fsa19ydW50aW1lX21pbiI6IDQwCiAgfSwKICAiM1MgTGlQbyAyMjAwIG1BaCAoMTEuMSBWKSI6IHsKICAgImlyX29obSI6IDAuMDksCiAgICJ2X2luX2F0X2xvYWRzIjogewogICAgIjEuNSI6IDEwLjk2LAogICAgIjUuNyI6IDEwLjU5LAogICAgIjEwLjAiOiAxMC4yLAogICAgIjEzLjUiOiA5Ljg4CiAgIH0sCiAgICJyZWd1bGF0ZWRfYWxsX2xvYWRzIjogdHJ1ZSwKICAgIndoIjogMjQuNCwKICAgIndhbGtfcnVudGltZV9taW4iOiA0NAogIH0KIH0sCiAibm90ZSI6ICJzZXJ2byBjdXJyZW50IGZpZ3VyZXMgYXJlIGNsYXNzIGVzdGltYXRlcyBmb3IgRFMzMjE4TUcgYXQgNi4wIFYgKGlkbGUgMC4xMCwgd2FsayBhdmcgMC40NSwgc3RhbGwgMi40MCBBKSwgYmVuY2gtdmVyaWZ5IG9uIHRoZSBmaXJzdCBwYWNrOyBMTTI1OTYgIzEgaXMgc2l6ZWQgNiBBIGluIFBDQl9QTEFOIHJldiBWMyIKfQ==
+{
+ "scenarios_A": {
+  "standby (servos centered)": 1.5,
+  "steady walk (tripod)": 5.7,
+  "worst transient (4 near-stall)": 13.5,
+  "stand-up grab (6 high load)": 14.4
+ },
+ "rail_V": 5.9,
+ "dropout_headroom_V": 1.8,
+ "packs": {
+  "2S 18650 x2 (3000 mAh, 7.4 V)": {
+   "ir_ohm": 0.065,
+   "v_in_at_loads": {
+    "1.5": 7.3,
+    "5.7": 7.03,
+    "10.0": 6.75,
+    "13.5": 6.52
+   },
+   "regulated_all_loads": false,
+   "wh": 22.2,
+   "walk_runtime_min": 40
+  },
+  "3S LiPo 2200 mAh (11.1 V)": {
+   "ir_ohm": 0.09,
+   "v_in_at_loads": {
+    "1.5": 10.96,
+    "5.7": 10.59,
+    "10.0": 10.2,
+    "13.5": 9.88
+   },
+   "regulated_all_loads": true,
+   "wh": 24.4,
+   "walk_runtime_min": 44
+  }
+ },
+ "note": "servo current figures are class estimates for DS3218MG at 6.0 V (idle 0.10, walk avg 0.45, stall 2.40 A), bench-verify on the first pack; LM2596 #1 is sized 6 A in PCB_PLAN rev V3"
+}

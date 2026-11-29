@@ -1,1 +1,178 @@
-ewogInRlc3QiOiAic29uYXJfYXZvaWRfdjA1IiwKICJkYXRlIjogIjIwMjYtMTEtMTIiLAogImZpcm13YXJlIjogImZpcm13YXJlL2hleGF2aXNpb25fZndfdjA1X3NvbmFyLmlubyIsCiAicmVzdWx0cyI6IFsKICB7CiAgICJuYW1lIjogInByb2JlMV93YWxrX2F2b2lkX3dhbGsiLAogICAiY3ljbGVzIjogOTAwLAogICAidHJhbnNpdGlvbnMiOiBbCiAgICB7CiAgICAgInRfbXMiOiAyMTYwLAogICAgICJmcm9tIjogIldBTEsiLAogICAgICJ0byI6ICJBVk9JRCIsCiAgICAgIm1lZGlhbl9jbSI6IDEyLjAKICAgIH0sCiAgICB7CiAgICAgInRfbXMiOiA2NDIwLAogICAgICJmcm9tIjogIkFWT0lEIiwKICAgICAidG8iOiAiV0FMSyIsCiAgICAgIm1lZGlhbl9jbSI6IDYwLjAKICAgIH0KICAgXSwKICAgImZpbmFsX21vZGUiOiAiV0FMSyIsCiAgICJub3RlIjogIiIKICB9LAogIHsKICAgIm5hbWUiOiAicHJvYmUyX3R1cm5fYXZvaWRfdHVybiIsCiAgICJjeWNsZXMiOiA5MDAsCiAgICJ0cmFuc2l0aW9ucyI6IFsKICAgIHsKICAgICAidF9tcyI6IDExNDAsCiAgICAgImZyb20iOiAiV0FMSyIsCiAgICAgInRvIjogIkFWT0lEIiwKICAgICAibWVkaWFuX2NtIjogMTAuMAogICAgfSwKICAgIHsKICAgICAidF9tcyI6IDU0NjAsCiAgICAgImZyb20iOiAiQVZPSUQiLAogICAgICJ0byI6ICJXQUxLIiwKICAgICAibWVkaWFuX2NtIjogNDAuMAogICAgfQogICBdLAogICAiZmluYWxfbW9kZSI6ICJXQUxLIiwKICAgIm5vdGUiOiAiIgogIH0sCiAgewogICAibmFtZSI6ICJwcm9iZTNfaHlzdGVyZXNpc19ub19jaGF0dGVyIiwKICAgImN5Y2xlcyI6IDE4MDAsCiAgICJ0cmFuc2l0aW9ucyI6IFtdLAogICAiZmluYWxfbW9kZSI6ICJXQUxLIiwKICAgIm5vdGUiOiAiMjIgY20gc2l0cyBiZXR3ZWVuIGVudGVyIDIwIGFuZCBjbGVhciAyNTogdGhlIEZTTSBob2xkcyB0aGUgY3VycmVudCBnYWl0LCB6ZXJvIEFWT0lEIGVudHJpZXMsIG5vIGNoYXR0ZXIiCiAgfSwKICB7CiAgICJuYW1lIjogInByb2JlNF9wYXNzaW5nX3RhcmdldF9kd2VsbCIsCiAgICJjeWNsZXMiOiA1MDAsCiAgICJ0cmFuc2l0aW9ucyI6IFsKICAgIHsKICAgICAidF9tcyI6IDExNDAsCiAgICAgImZyb20iOiAiV0FMSyIsCiAgICAgInRvIjogIkFWT0lEIiwKICAgICAibWVkaWFuX2NtIjogMTUuMAogICAgfSwKICAgIHsKICAgICAidF9tcyI6IDI0NjAsCiAgICAgImZyb20iOiAiQVZPSUQiLAogICAgICJ0byI6ICJXQUxLIiwKICAgICAibWVkaWFuX2NtIjogMjYuMAogICAgfQogICBdLAogICAiZmluYWxfbW9kZSI6ICJXQUxLIiwKICAgIm5vdGUiOiAiIgogIH0sCiAgewogICAibmFtZSI6ICJwcm9iZTVfZHJvcHBlZF9waW5ncyIsCiAgICJjeWNsZXMiOiA5MDAsCiAgICJ0cmFuc2l0aW9ucyI6IFsKICAgIHsKICAgICAidF9tcyI6IDI0MCwKICAgICAiZnJvbSI6ICJXQUxLIiwKICAgICAidG8iOiAiQVZPSUQiLAogICAgICJtZWRpYW5fY20iOiAxOC4wCiAgICB9CiAgIF0sCiAgICJmaW5hbF9tb2RlIjogIkFWT0lEIiwKICAgIm5vdGUiOiAiIgogIH0sCiAgewogICAibmFtZSI6ICJwcm9iZTZfc2Nhbl9wcmVlbXB0ZWQiLAogICAiY3ljbGVzIjogNzAwLAogICAidHJhbnNpdGlvbnMiOiBbCiAgICB7CiAgICAgInRfbXMiOiA2NjAsCiAgICAgImZyb20iOiAiV0FMSyIsCiAgICAgInRvIjogIkFWT0lEIiwKICAgICAibWVkaWFuX2NtIjogOC4wCiAgICB9LAogICAgewogICAgICJ0X21zIjogMjk0MCwKICAgICAiZnJvbSI6ICJBVk9JRCIsCiAgICAgInRvIjogIldBTEsiLAogICAgICJtZWRpYW5fY20iOiA3MC4wCiAgICB9CiAgIF0sCiAgICJmaW5hbF9tb2RlIjogIldBTEsiLAogICAibm90ZSI6ICJBVk9JRCBwcmVlbXB0cyB3aGF0ZXZlciBpcyBydW5uaW5nOyB0aGUgcmVzdW1lIHJ1bGUgcmVzdG9yZXMgdGhlIHByZWVtcHRlZCBnYWl0IChoZXJlIHRoZSBkZWZhdWx0IFdBTEspIgogIH0sCiAgewogICAibmFtZSI6ICJwcm9iZTdfZW50cnlfbGF0ZW5jeSIsCiAgICJjeWNsZXMiOiAyMDAsCiAgICJ0cmFuc2l0aW9ucyI6IFsKICAgIHsKICAgICAidF9tcyI6IDI0MCwKICAgICAiZnJvbSI6ICJXQUxLIiwKICAgICAidG8iOiAiQVZPSUQiLAogICAgICJtZWRpYW5fY20iOiA1LjAKICAgIH0KICAgXSwKICAgImZpbmFsX21vZGUiOiAiQVZPSUQiLAogICAibm90ZSI6ICIiCiAgfSwKICB7CiAgICJuYW1lIjogInByb2JlOF9nbGl0Y2hfYm91bmNlIiwKICAgImN5Y2xlcyI6IDYwMCwKICAgInRyYW5zaXRpb25zIjogWwogICAgewogICAgICJ0X21zIjogMjQwLAogICAgICJmcm9tIjogIldBTEsiLAogICAgICJ0byI6ICJBVk9JRCIsCiAgICAgIm1lZGlhbl9jbSI6IDEwLjAKICAgIH0KICAgXSwKICAgImZpbmFsX21vZGUiOiAiQVZPSUQiLAogICAibm90ZSI6ICIiCiAgfQogXSwKICJzdW1tYXJ5IjogewogICJwcm9iZTFfd2Fsa19hdm9pZF93YWxrIjogewogICAiYXZvaWRfZW50cmllcyI6IDEsCiAgICJmaW5hbF9tb2RlIjogIldBTEsiLAogICAicGFzcyI6IHRydWUKICB9LAogICJwcm9iZTJfdHVybl9hdm9pZF90dXJuIjogewogICAiYXZvaWRfZW50cmllcyI6IDEsCiAgICJmaW5hbF9tb2RlIjogIldBTEsiLAogICAicGFzcyI6IHRydWUKICB9LAogICJwcm9iZTNfaHlzdGVyZXNpc19ub19jaGF0dGVyIjogewogICAiYXZvaWRfZW50cmllcyI6IDAsCiAgICJmaW5hbF9tb2RlIjogIldBTEsiLAogICAicGFzcyI6IHRydWUKICB9LAogICJwcm9iZTRfcGFzc2luZ190YXJnZXRfZHdlbGwiOiB7CiAgICJhdm9pZF9lbnRyaWVzIjogMSwKICAgImZpbmFsX21vZGUiOiAiV0FMSyIsCiAgICJwYXNzIjogdHJ1ZQogIH0sCiAgInByb2JlNV9kcm9wcGVkX3BpbmdzIjogewogICAiYXZvaWRfZW50cmllcyI6IDEsCiAgICJmaW5hbF9tb2RlIjogIkFWT0lEIiwKICAgInBhc3MiOiB0cnVlCiAgfSwKICAicHJvYmU2X3NjYW5fcHJlZW1wdGVkIjogewogICAiYXZvaWRfZW50cmllcyI6IDEsCiAgICJmaW5hbF9tb2RlIjogIldBTEsiLAogICAicGFzcyI6IHRydWUKICB9LAogICJwcm9iZTdfZW50cnlfbGF0ZW5jeSI6IHsKICAgImF2b2lkX2VudHJpZXMiOiAxLAogICAiZmluYWxfbW9kZSI6ICJBVk9JRCIsCiAgICJwYXNzIjogdHJ1ZQogIH0sCiAgInByb2JlOF9nbGl0Y2hfYm91bmNlIjogewogICAiYXZvaWRfZW50cmllcyI6IDEsCiAgICJmaW5hbF9tb2RlIjogIkFWT0lEIiwKICAgInBhc3MiOiB0cnVlCiAgfQogfQp9
+{
+ "test": "sonar_avoid_v05",
+ "date": "2026-11-12",
+ "firmware": "firmware/hexavision_fw_v05_sonar.ino",
+ "results": [
+  {
+   "name": "probe1_walk_avoid_walk",
+   "cycles": 900,
+   "transitions": [
+    {
+     "t_ms": 2160,
+     "from": "WALK",
+     "to": "AVOID",
+     "median_cm": 12.0
+    },
+    {
+     "t_ms": 6420,
+     "from": "AVOID",
+     "to": "WALK",
+     "median_cm": 60.0
+    }
+   ],
+   "final_mode": "WALK",
+   "note": ""
+  },
+  {
+   "name": "probe2_turn_avoid_turn",
+   "cycles": 900,
+   "transitions": [
+    {
+     "t_ms": 1140,
+     "from": "WALK",
+     "to": "AVOID",
+     "median_cm": 10.0
+    },
+    {
+     "t_ms": 5460,
+     "from": "AVOID",
+     "to": "WALK",
+     "median_cm": 40.0
+    }
+   ],
+   "final_mode": "WALK",
+   "note": ""
+  },
+  {
+   "name": "probe3_hysteresis_no_chatter",
+   "cycles": 1800,
+   "transitions": [],
+   "final_mode": "WALK",
+   "note": "22 cm sits between enter 20 and clear 25: the FSM holds the current gait, zero AVOID entries, no chatter"
+  },
+  {
+   "name": "probe4_passing_target_dwell",
+   "cycles": 500,
+   "transitions": [
+    {
+     "t_ms": 1140,
+     "from": "WALK",
+     "to": "AVOID",
+     "median_cm": 15.0
+    },
+    {
+     "t_ms": 2460,
+     "from": "AVOID",
+     "to": "WALK",
+     "median_cm": 26.0
+    }
+   ],
+   "final_mode": "WALK",
+   "note": ""
+  },
+  {
+   "name": "probe5_dropped_pings",
+   "cycles": 900,
+   "transitions": [
+    {
+     "t_ms": 240,
+     "from": "WALK",
+     "to": "AVOID",
+     "median_cm": 18.0
+    }
+   ],
+   "final_mode": "AVOID",
+   "note": ""
+  },
+  {
+   "name": "probe6_scan_preempted",
+   "cycles": 700,
+   "transitions": [
+    {
+     "t_ms": 660,
+     "from": "WALK",
+     "to": "AVOID",
+     "median_cm": 8.0
+    },
+    {
+     "t_ms": 2940,
+     "from": "AVOID",
+     "to": "WALK",
+     "median_cm": 70.0
+    }
+   ],
+   "final_mode": "WALK",
+   "note": "AVOID preempts whatever is running; the resume rule restores the preempted gait (here the default WALK)"
+  },
+  {
+   "name": "probe7_entry_latency",
+   "cycles": 200,
+   "transitions": [
+    {
+     "t_ms": 240,
+     "from": "WALK",
+     "to": "AVOID",
+     "median_cm": 5.0
+    }
+   ],
+   "final_mode": "AVOID",
+   "note": ""
+  },
+  {
+   "name": "probe8_glitch_bounce",
+   "cycles": 600,
+   "transitions": [
+    {
+     "t_ms": 240,
+     "from": "WALK",
+     "to": "AVOID",
+     "median_cm": 10.0
+    }
+   ],
+   "final_mode": "AVOID",
+   "note": ""
+  }
+ ],
+ "summary": {
+  "probe1_walk_avoid_walk": {
+   "avoid_entries": 1,
+   "final_mode": "WALK",
+   "pass": true
+  },
+  "probe2_turn_avoid_turn": {
+   "avoid_entries": 1,
+   "final_mode": "WALK",
+   "pass": true
+  },
+  "probe3_hysteresis_no_chatter": {
+   "avoid_entries": 0,
+   "final_mode": "WALK",
+   "pass": true
+  },
+  "probe4_passing_target_dwell": {
+   "avoid_entries": 1,
+   "final_mode": "WALK",
+   "pass": true
+  },
+  "probe5_dropped_pings": {
+   "avoid_entries": 1,
+   "final_mode": "AVOID",
+   "pass": true
+  },
+  "probe6_scan_preempted": {
+   "avoid_entries": 1,
+   "final_mode": "WALK",
+   "pass": true
+  },
+  "probe7_entry_latency": {
+   "avoid_entries": 1,
+   "final_mode": "AVOID",
+   "pass": true
+  },
+  "probe8_glitch_bounce": {
+   "avoid_entries": 1,
+   "final_mode": "AVOID",
+   "pass": true
+  }
+ }
+}

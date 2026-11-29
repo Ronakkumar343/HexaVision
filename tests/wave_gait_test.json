@@ -1,1 +1,8 @@
-ewogIndhdmVfY21kcyI6IDkzNiwKICJ2aW9sYXRpb25zIjogMCwKICJwdWxzZV9taW5fdXMiOiA4MTEsCiAicHVsc2VfbWF4X3VzIjogMTY1NiwKICJtYXBwaW5nIjogIjUwMCArIDIwMDAqZGVnLzE4MCAobWF0Y2hlcyBmaXJtd2FyZSBzZXRfc2Vydm9fZGVnKSIsCiAib25lX2xlZ19haXJib3JuZSI6IHRydWUKfQ==
+{
+ "wave_cmds": 936,
+ "violations": 0,
+ "pulse_min_us": 811,
+ "pulse_max_us": 1656,
+ "mapping": "500 + 2000*deg/180 (matches firmware set_servo_deg)",
+ "one_leg_airborne": true
+}

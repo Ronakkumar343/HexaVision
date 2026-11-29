@@ -1,1 +1,31 @@
-ewogImZyYW1lX2J1ZGdldF9tcyI6IDEwMCwKICJzdW1fbXMiOiA1My41LAogImhlYWRyb29tX21zIjogNDYuNSwKICJhbGxvYyI6IFsKICBbCiAgICJjYW1lcmEgY2FwdHVyZSAoUVZHQSBSR0I1NjUsIERNQSkiLAogICAzOC4wCiAgXSwKICBbCiAgICJkZWNpbWF0ZSAzMjB4MjQwIC0+IDgweDYwIiwKICAgMS44CiAgXSwKICBbCiAgICJIU1YgTFVUIGNsYXNzaWZ5IDQsODAwIHB4IiwKICAgMC45CiAgXSwKICBbCiAgICJmYW1pbHkgcmUtdm90ZSAoMi1vZi0zKSIsCiAgIDAuMwogIF0sCiAgWwogICAidGFyZ2V0IHF1ZXVlICsgc29uYXIgcGluZyBzaGFyZSIsCiAgIDAuNQogIF0sCiAgWwogICAiV2lGaSBUQ1Agc3RyZWFtIHNoYXJlIChjYW1fc3RyZWFtIE0xKSIsCiAgIDEyLjAKICBdCiBdCn0=
+{
+ "frame_budget_ms": 100,
+ "sum_ms": 53.5,
+ "headroom_ms": 46.5,
+ "alloc": [
+  [
+   "camera capture (QVGA RGB565, DMA)",
+   38.0
+  ],
+  [
+   "decimate 320x240 -> 80x60",
+   1.8
+  ],
+  [
+   "HSV LUT classify 4,800 px",
+   0.9
+  ],
+  [
+   "family re-vote (2-of-3)",
+   0.3
+  ],
+  [
+   "target queue + sonar ping share",
+   0.5
+  ],
+  [
+   "WiFi TCP stream share (cam_stream M1)",
+   12.0
+  ]
+ ]
+}

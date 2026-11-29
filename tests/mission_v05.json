@@ -1,1 +1,24 @@
-ewogInRlc3QiOiAibWlzc2lvbl92MDVfaW50ZWdyYXRpb24iLAogImRhdGUiOiAiMjAyNi0xMS0xMiIsCiAiZHVyYXRpb25fcyI6IDE2LjAsCiAibW9kZV9zZWNvbmRzIjogewogICJUVVJOIjogMC44OCwKICAiV0FMSyI6IDkuODQsCiAgIkFWT0lEIjogNS4yOAogfSwKICJtb2RlX3N3aXRjaGVzIjogMywKICJyYXBpZF9mbGFwc191bmRlcl8wcDVzIjogMCwKICJldmVudHMiOiBbCiAgewogICAidCI6IDQuMTUsCiAgICJ3aGF0IjogIkFWT0lEIGVudGVyIGF0IDE4IGNtLCByZXN1bWU9V0FMSyIKICB9LAogIHsKICAgInQiOiA5LjQzLAogICAid2hhdCI6ICJBVk9JRCBjbGVhciAtPiBXQUxLIgogIH0KIF0sCiAidmVyZGljdCI6ICJjbGVhbiIsCiAicGFzcyI6IHRydWUKfQ==
+{
+ "test": "mission_v05_integration",
+ "date": "2026-11-12",
+ "duration_s": 16.0,
+ "mode_seconds": {
+  "TURN": 0.88,
+  "WALK": 9.84,
+  "AVOID": 5.28
+ },
+ "mode_switches": 3,
+ "rapid_flaps_under_0p5s": 0,
+ "events": [
+  {
+   "t": 4.15,
+   "what": "AVOID enter at 18 cm, resume=WALK"
+  },
+  {
+   "t": 9.43,
+   "what": "AVOID clear -> WALK"
+  }
+ ],
+ "verdict": "clean",
+ "pass": true
+}
