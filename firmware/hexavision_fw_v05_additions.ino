@@ -1,1 +1,58 @@
-LyoqCiAqIEhleGFWaXNpb24gRmlybXdhcmUgdjAuNSBhZGRpdGlvbnMgLSBOb3YgOSBldmVuaW5nIGJsb2NrCiAqIEZTTSBoYXJkZW5pbmcgZnJvbSB0aGUgZWRnZS1jYXNlIGhhcm5lc3MgKHRlc3RzL2ZzbV9lZGdlX3Jlc3VsdHNfdjA1Lmpzb24pLgogKiBCdWlsZHMgb24gdjAuMiAod2Fsay90dXJuL3RpbHQvYmF0dGVyeSksIHYwLjMgKHdhdmUsIFNDQU4sIGRlYWRiYW5kIHR1cm4pCiAqIGFuZCB2MC40IChjcmFiICsgdGhyb3R0bGUgcmFtcCkuIFNhbWUgbGVnX2lrIEFQSSwgc2FtZSBzZXJ2byBtYXAuCiAqLwoKLy8gLS0tIHYwLjU6IFRVUk4gZXhpdCBoeXN0ZXJlc2lzIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQovLyBFZGdlIHRlc3QgNzogd2l0aCBleGl0ID09IGVudGVyICg0MCBweCksIGEgdGFyZ2V0IGhvdmVyaW5nIGF0IDQxIHB4Ci8vIHdpdGggKy8tMiBweCBzZW5zb3Igbm9pc2UgY2hhdHRlcnMgV0FMSzwtPlRVUk4gMTk5IHRpbWVzIGluIDEyMCBjeWNsZXMuCi8vIEZpeDogZW50ZXIgVFVSTiBhYm92ZSA0MCBweCwgZXhpdCBvbmx5IGJlbG93IFRVUk5fRVhJVF9QWCAoMjAgcHgsCi8vIGhhbGYgYmFuZCkuIEEgdGFyZ2V0IGluc2lkZSB0aGUgYmFuZCBob2xkcyB0aGUgY3VycmVudCBnYWl0Lgpjb25zdCBmbG9hdCBUVVJOX0VOVEVSX1BYICA9IDQwLjBmOyAgIC8vIGRlYWRiYW5kIGZyb20gdjAuMywgdW5jaGFuZ2VkCmNvbnN0IGZsb2F0IFRVUk5fRVhJVF9QWCAgID0gMjAuMGY7ICAgLy8gaGFsZiBiYW5kLCBleGl0LW9ubHkgdGhyZXNob2xkCgovLyBpbiB0aGUgV0FMSy9UVVJOIHNlY3Rpb24gb2YgdGhlIGNvbnRyb2wgbG9vcCwgcmVwbGFjZSB0aGUgYmFyZSBkZWFkYmFuZAovLyBjaGVjayB3aXRoIHRoZSBiYW5kIHZlcnNpb24uIGdfdGFyZ2V0X29mZnNldF9weCBpcyB0aGUgdmlzaW9uIHgtZXJyb3IuCnZvaWQgZnNtX3R1cm5fYmFuZChmbG9hdCB0YXJnZXRfb2Zmc2V0X3B4KSB7CiAgaWYgKGdhaXRfbW9kZSA9PSBNT0RFX1dBTEsgJiYgZmFic2YodGFyZ2V0X29mZnNldF9weCkgPiBUVVJOX0VOVEVSX1BYKSB7CiAgICBnYWl0X21vZGUgPSBNT0RFX1RVUk47ICAgICAgICAgICAgLy8gc3RhcnQgc3RlZXJpbmcgdG93YXJkIHRoZSB0YXJnZXQKICB9IGVsc2UgaWYgKGdhaXRfbW9kZSA9PSBNT0RFX1RVUk4gJiYKICAgICAgICAgICAgIGZhYnNmKHRhcmdldF9vZmZzZXRfcHgpIDwgVFVSTl9FWElUX1BYKSB7CiAgICBnYWl0X21vZGUgPSBNT0RFX1dBTEs7ICAgICAgICAgICAgLy8gd2VsbCBpbnNpZGUgdGhlIGJhbmQ6IHJlbGVhc2UKICB9CiAgLy8gYmV0d2VlbiAyMCBhbmQgNDAgcHg6IGhvbGQgdGhlIGN1cnJlbnQgbW9kZSwgbm8gY2hhdHRlcgp9CgovLyAtLS0gdjAuNTogQVZPSUQgcmVzdW1lIHJ1bGUsIG1hZGUgZXhwbGljaXQgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQovLyBUaGUgZG9jIHNhaWQgInJlc3VtZSIgd2l0aG91dCBuYW1pbmcgd2hhdC4gSGFybmVzcyBwcm9iZXMgMS0yOiBBVk9JRAovLyBtdXN0IHJldHVybiB0byB0aGUgZ2FpdCBpdCBwcmVlbXB0ZWQgKFdBTEsgcmVzdW1lcyBXQUxLLCBUVVJOIHJlc3VtZXMKLy8gVFVSTiksIGFuZCBob2xkcyBiZXR3ZWVuIHNvbmFyX2VudGVyIDIwIGFuZCBzb25hcl9jbGVhciAyNSBjbS4KR2FpdE1vZGUgZ19hdm9pZF9yZXN1bWUgPSBNT0RFX1dBTEs7ICAvLyBzZXQgb24gZW50cnksIHJlc3RvcmVkIG9uIGNsZWFyCgp2b2lkIGZzbV9hdm9pZF9lbnRlcih2b2lkKSB7CiAgZ19hdm9pZF9yZXN1bWUgPSBnYWl0X21vZGU7ICAgICAgICAgLy8gcmVtZW1iZXIgd2hhdCB3YXMgcnVubmluZwp9CnZvaWQgZnNtX2F2b2lkX2NsZWFyKHZvaWQpIHsKICBnYWl0X21vZGUgPSBnX2F2b2lkX3Jlc3VtZTsgICAgICAgICAvLyBwcm9iZXMgMSsyOiBib3RoIHJlc3VtZSBjb3JyZWN0bHkKfQoKLy8gLS0tIHYwLjU6IFNDQU4gaXMgcHJlZW1wdGlibGUgYW5kIHJldHVybnMgdG8gV0FMSyAtLS0tLS0tLS0tLS0tLS0tLS0KLy8gUHJvYmUgNzogc29uYXIgPCAyMCBjbSBwcmVlbXB0cyBTQ0FOIGxpa2UgYW55IG1vZGUuIEFmdGVyIGEgZnVsbCBzY2FuCi8vIHdpdGggbm8gdGFyZ2V0IGZvdW5kLCByZXR1cm4gdG8gV0FMSyAobm90IFRVUk4pIGFuZCBob2xkIGhlYWRpbmcuCnZvaWQgZnNtX3NjYW5fY29tcGxldGUodm9pZCkgewogIGdhaXRfbW9kZSA9IE1PREVfV0FMSzsKfQoKLyoKICogVGlsdCBndWFyZCB2MiAodHVuZWQgTm92IDEwLCB0ZXN0cy9pbXVfdGlsdF92MDUuanNvbik6CiAqIHJlcGxhY2UgdGhlIHNpbmdsZS1zYW1wbGUgU0FGRV9USUxUIGNoZWNrIHdpdGggYSBjb21wbGVtZW50YXJ5CiAqIGZpbHRlciBhdCAxMDAgSHogcGx1cyBhIGR3ZWxsIGNvdW50ZXIgYmVmb3JlIEZBTExFTi4KICogICBUSUxUX0FMUEhBIDAuOThmICAgKGZpbHRlciB3ZWlnaHQsIHRhdSB+MC40OSBzIGF0IDEwMCBIeikKICogICBUSUxUX0RXRUxMX01TIDQwMCAgKGVzdCBhYm92ZSAyNSBkZWcgdGhpcyBsb25nIC0+IEZBTExFTikKICogV2FsayB2aWJyYXRpb24gcGVha3MgdGhlIGVzdGltYXRlIGF0IH40IGRlZzsgYnVtcHMgdG8gMzAgZGVnIGhlbGQKICogMTUwLTMwMCBtcyBzdGF5IGNsZWFyOyB0aXAtb3ZlciB0cmlwcyB+MC41NSBzIGFmdGVyIHRoZSBldmVudC4KICovCiNkZWZpbmUgVElMVF9BTFBIQSAgICAgICAwLjk4ZgojZGVmaW5lIFRJTFRfRFdFTExfTVMgICAgNDAwCg==
+/**
+ * HexaVision Firmware v0.5 additions - Nov 9 evening block
+ * FSM hardening from the edge-case harness (tests/fsm_edge_results_v05.json).
+ * Builds on v0.2 (walk/turn/tilt/battery), v0.3 (wave, SCAN, deadband turn)
+ * and v0.4 (crab + throttle ramp). Same leg_ik API, same servo map.
+ */
+
+// --- v0.5: TURN exit hysteresis ------------------------------------
+// Edge test 7: with exit == enter (40 px), a target hovering at 41 px
+// with +/-2 px sensor noise chatters WALK<->TURN 199 times in 120 cycles.
+// Fix: enter TURN above 40 px, exit only below TURN_EXIT_PX (20 px,
+// half band). A target inside the band holds the current gait.
+const float TURN_ENTER_PX  = 40.0f;   // deadband from v0.3, unchanged
+const float TURN_EXIT_PX   = 20.0f;   // half band, exit-only threshold
+
+// in the WALK/TURN section of the control loop, replace the bare deadband
+// check with the band version. g_target_offset_px is the vision x-error.
+void fsm_turn_band(float target_offset_px) {
+  if (gait_mode == MODE_WALK && fabsf(target_offset_px) > TURN_ENTER_PX) {
+    gait_mode = MODE_TURN;            // start steering toward the target
+  } else if (gait_mode == MODE_TURN &&
+             fabsf(target_offset_px) < TURN_EXIT_PX) {
+    gait_mode = MODE_WALK;            // well inside the band: release
+  }
+  // between 20 and 40 px: hold the current mode, no chatter
+}
+
+// --- v0.5: AVOID resume rule, made explicit -------------------------
+// The doc said "resume" without naming what. Harness probes 1-2: AVOID
+// must return to the gait it preempted (WALK resumes WALK, TURN resumes
+// TURN), and holds between sonar_enter 20 and sonar_clear 25 cm.
+GaitMode g_avoid_resume = MODE_WALK;  // set on entry, restored on clear
+
+void fsm_avoid_enter(void) {
+  g_avoid_resume = gait_mode;         // remember what was running
+}
+void fsm_avoid_clear(void) {
+  gait_mode = g_avoid_resume;         // probes 1+2: both resume correctly
+}
+
+// --- v0.5: SCAN is preemptible and returns to WALK ------------------
+// Probe 7: sonar < 20 cm preempts SCAN like any mode. After a full scan
+// with no target found, return to WALK (not TURN) and hold heading.
+void fsm_scan_complete(void) {
+  gait_mode = MODE_WALK;
+}
+
+/*
+ * Tilt guard v2 (tuned Nov 10, tests/imu_tilt_v05.json):
+ * replace the single-sample SAFE_TILT check with a complementary
+ * filter at 100 Hz plus a dwell counter before FALLEN.
+ *   TILT_ALPHA 0.98f   (filter weight, tau ~0.49 s at 100 Hz)
+ *   TILT_DWELL_MS 400  (est above 25 deg this long -> FALLEN)
+ * Walk vibration peaks the estimate at ~4 deg; bumps to 30 deg held
+ * 150-300 ms stay clear; tip-over trips ~0.55 s after the event.
+ */
+#define TILT_ALPHA       0.98f
+#define TILT_DWELL_MS    400

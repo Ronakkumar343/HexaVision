@@ -1,1 +1,116 @@
-LyoqCiAqIEhleGFWaXNpb24gZmlybXdhcmUgdjAuMyBza2VsZXRvbiAtIGR1YWwtY29yZSBtZXJnZSAoZ2FpdCArIHZpc2lvbikKICogQ29yZSAwOiA1MCBIeiBnYWl0IGxvb3AgKHRyaXBvZC93YXZlIHdhbGssIHR1cm4sIHNvbmFyIGF2b2lkLCBJTVUgZ3VhcmQpCiAqIENvcmUgMTogT1YyNjQwIGNhcHR1cmUgKyBIU1YgZmFtaWx5IGNsYXNzaWZpY2F0aW9uICsgZGVjaXNpb24gcXVldWUKICogQ29tbTogeFF1ZXVlUGVlay1iYXNlZCBjb2xvclRhcmdldCBxdWV1ZSwgc2luZ2xlIHByb2R1Y2VyIHNpbmdsZSBjb25zdW1lci4KICogQnVpbHQgb24gdjAuMiAoTm92IDgpIHdoaWNoIHBhc3NlZCBGSy9JSyAyMDAvMjAwIGFuZCA3MjAtY21kIHN3ZWVwIHRlc3RzLgogKi8KI2luY2x1ZGUgPEFyZHVpbm8uaD4KI2luY2x1ZGUgImVzcF9jYW1lcmEuaCIKI2luY2x1ZGUgImhzdl9sdXQuaCIgICAvLyA2NCBLQiBSR0I1NjUgLT4gMjQgaHVlIGJ1Y2tldHMgKDAgPSB0b28gZGFyaykKCi8vIC0tLS0gc2hhcmVkIGNvbG9yIHRhcmdldCAtLS0tCnR5cGVkZWYgc3RydWN0IHsgaW50MTZfdCBjeCwgY3k7IHVpbnQxNl90IGFyZWE7IHVpbnQ4X3QgZmFtaWx5OyBib29sIHZhbGlkOyB9IGNvbG9yX3RhcmdldF90OwpzdGF0aWMgUXVldWVIYW5kbGVfdCB0YXJnZXRfcXVldWU7ICAgICAgLy8gdmlzaW9uIC0+IGdhaXQKc3RhdGljIFNlbWFwaG9yZUhhbmRsZV90IGkyY19tdXRleDsgICAgIC8vIHNoYXJlZCBJMkMgYnVzIGd1YXJkCgplbnVtIENvbG9yRmFtaWx5IDogdWludDhfdCB7IEZBTV9OT05FID0gMCwgRkFNX1JFRCA9IDEsIEZBTV9HUkVFTiA9IDIsIEZBTV9CTFVFID0gMyB9OwoKLy8gSFNWIGJ1Y2tldHMgLT4gZmFtaWx5ICh0aGUgTm92IDggbGlnaHRpbmcgdGVzdDogMTAwJSBmYW1pbHktc3RhYmxlIGFjcm9zcwovLyA0MDAwIHZhcmllZC1leHBvc3VyZSBzYW1wbGVzIHBlciBjb2xvciwgdnMgNTAtOTIlIGZvciByYXcgMjQtYnVja2V0IGh1ZSkKc3RhdGljIGlubGluZSBDb2xvckZhbWlseSBmYW1pbHlfZnJvbV9idWNrZXQodWludDhfdCBiKSB7CiAgaWYgKGIgPj0gMjIgfHwgYiA8PSAzKSAgcmV0dXJuIEZBTV9SRUQ7CiAgaWYgKGIgPj0gNyAmJiBiIDw9IDExKSAgcmV0dXJuIEZBTV9HUkVFTjsKICBpZiAoYiA+PSAxMyAmJiBiIDw9IDE5KSByZXR1cm4gRkFNX0JMVUU7CiAgcmV0dXJuIEZBTV9OT05FOwp9CgovLyAtLS0tIGNvcmUgMTogdmlzaW9uIHRhc2sgLS0tLQovLyBSdW5zIHRoZSBIU1YgZmFtaWx5IGNsYXNzaWZpY2F0aW9uIG9uIFFWR0EgUkdCNTY1IGZyYW1lcyBhbmQsIHdoZW4gdGhlCi8vIHNlbGVjdGVkIGNvbG9yIGNvdmVycyBhIHN0YWJsZSBjZW50cm9pZCAoMi1vZi0zIGZyYW1lIGFncmVlbWVudCksIHBvc3RzIHRoZQovLyB0YXJnZXQgdG8gdGhlIGdhaXQgbG9vcC4gRGVhZGJhbmQgKy8tNDAgcHggYXJvdW5kIGltYWdlIGNlbnRlciBrZWVwcyB0aGUKLy8gY2FtZXJhIGZyb20gaHVudGluZy4KI2RlZmluZSBJTUdfVyAzMjAKI2RlZmluZSBJTUdfSCAyNDAKI2RlZmluZSBERUFEQkFORF9QWCA0MAojZGVmaW5lIExPU0VfVElNRU9VVF9NUyAxNTAwCgpzdGF0aWMgY29sb3JfdGFyZ2V0X3QgbGFzdF90YXJnZXQgPSB7fTsKc3RhdGljIGJvb2wgZmFtX3NlZW5bM11bM10gPSB7fTsgICAvLyAyLW9mLTMgd2luZG93OiBbZnJhbWUgc2xvdF1bZmFtaWx5IDEuLjNdCgpzdGF0aWMgdm9pZCBjbGFzc2lmeV9mcmFtZShjb25zdCB1aW50MTZfdCogZmIpIHsKICAvLyBkZWNpbWF0ZSA0eCBmb3IgQ1BVIGJ1ZGdldDogODB4NjAgY2xhc3MgY2VsbHMKICBpbnQgY3hfc3VtID0gMCwgY3lfc3VtID0gMCwgbiA9IDA7CiAgdWludDhfdCBmYW1faGlzdF9sb2NhbFszXSA9IHt9OwogIGZvciAoaW50IHkgPSAwOyB5IDwgSU1HX0g7IHkgKz0gNCkgewogICAgY29uc3QgdWludDE2X3QqIHJvdyA9IGZiICsgeSAqIElNR19XOwogICAgZm9yIChpbnQgeCA9IDA7IHggPCBJTUdfVzsgeCArPSA0KSB7CiAgICAgIHVpbnQ4X3QgYnVja2V0ID0gSFNWX0xVVFtyb3dbeF1dOwogICAgICBDb2xvckZhbWlseSBmID0gZmFtaWx5X2Zyb21fYnVja2V0KGJ1Y2tldCk7CiAgICAgIGlmIChmID09IEZBTV9OT05FKSBjb250aW51ZTsKICAgICAgZmFtX2hpc3RfbG9jYWxbZl0gPSAxOwogICAgICBjeF9zdW0gKz0geDsgY3lfc3VtICs9IHk7IG4rKzsKICAgIH0KICB9CiAgaWYgKG4gPCA0MCkgcmV0dXJuOyAgIC8vIHRvbyBmZXcgbWF0Y2hpbmcgY2VsbHMKICBjb2xvcl90YXJnZXRfdCB0OwogIHQuY3ggPSBjeF9zdW0gLyBuOyB0LmN5ID0gY3lfc3VtIC8gbjsKICB0LmFyZWEgPSBuOwogIC8vIHBpY2sgdGhlIGZhbWlseSB0aGF0IHBhc3NlZCB0aGUgMi1vZi0zIHdpbmRvdwogIGludCB2b3Rlc1s0XSA9IHt9OyAgIC8vIHZvdGVzW2ZhbWlseV0gPSBmcmFtZXMgaW4gdGhlIDMtZnJhbWUgd2luZG93IHRoYXQgc2F3IGl0CiAgZm9yIChpbnQgZiA9IDE7IGYgPD0gMzsgZisrKSB7CiAgICB2b3Rlc1tmXSA9IChmYW1faGlzdF9sb2NhbFtmLTFdID8gMSA6IDApICsgKGZhbV9zZWVuWzBdW2YtMV0gPyAxIDogMCkgKyAoZmFtX3NlZW5bMV1bZi0xXSA/IDEgOiAwKTsKICB9CiAgLy8gMi1vZi0zIGFncmVlbWVudCBhY3Jvc3MgZnJhbWVzLCBjdXJyZW50IGZyYW1lIGluY2x1ZGVkCiAgdC5mYW1pbHkgPSAodm90ZXNbMV0gPj0gMikgPyBGQU1fUkVEIDogKHZvdGVzWzJdID49IDIpID8gRkFNX0dSRUVOIDoKICAgICAgICAgICAgICh2b3Rlc1szXSA+PSAyKSA/IEZBTV9CTFVFIDogRkFNX05PTkU7CiAgdC52YWxpZCA9ICh0LmZhbWlseSAhPSBGQU1fTk9ORSk7CiAgeFF1ZXVlT3ZlcndyaXRlKHRhcmdldF9xdWV1ZSwgJnQpOwogIC8vIHNoaWZ0IHRoZSAyLW9mLTMgd2luZG93IGFuZCByZWNvcmQgdGhpcyBmcmFtZSdzIGZhbWlsaWVzCiAgZm9yIChpbnQgZiA9IDA7IGYgPCAzOyBmKyspIHsKICAgIGZhbV9zZWVuWzBdW2ZdID0gZmFtX3NlZW5bMV1bZl07CiAgICBmYW1fc2VlblsxXVtmXSA9IGZhbV9zZWVuWzJdW2ZdOwogICAgZmFtX3NlZW5bMl1bZl0gPSBmYW1faGlzdF9sb2NhbFtmXTsKICB9Cn0KCnN0YXRpYyB2b2lkIHZpc2lvbl90YXNrKHZvaWQqIGFyZykgewogIGZvciAoOzspIHsKICAgIGNhbWVyYV9mYl90KiBmYiA9IGVzcF9jYW1lcmFfZmJfZ2V0KCk7CiAgICBpZiAoZmIgJiYgZmItPmZvcm1hdCA9PSBQSVhGT1JNQVRfUkdCNTY1KSB7CiAgICAgIGNsYXNzaWZ5X2ZyYW1lKChjb25zdCB1aW50MTZfdCopZmItPmJ1Zik7CiAgICAgIGVzcF9jYW1lcmFfZmJfcmV0dXJuKGZiKTsKICAgIH0KICAgIHZUYXNrRGVsYXkocGRNU19UT19USUNLUygxMDApKTsgICAvLyB+MTAgZnBzIGNsYXNzaWZpY2F0aW9uIGJ1ZGdldAogIH0KfQoKLy8gLS0tLSBjb3JlIDA6IGdhaXQgdGFzayAodjAuMiB3YWxrIGVuZ2luZSwgZXh0ZW5kZWQgd2l0aCB2aXNpb24gc3RlZXJpbmcpIC0tLS0KLy8gU3RlZXJpbmc6IGlmIHRoZSB0YXJnZXQgaXMgaW5zaWRlIHRoZSBkZWFkYmFuZCwgd2FsayBmb3J3YXJkOyBpZiBpdCBkcmlmdHMKLy8gbGVmdC9yaWdodCBiZXlvbmQgKy8tNDAgcHgsIHR1cm4gNC1kZWdyZWUgc3RlcHMgdG93YXJkIGl0OyBpZiBsb3N0ID4xLjUgcywKLy8gMzYwLWRlZ3JlZSBzY2FuLiBTb25hciA8MjAgY20gc3RpbGwgd2lucyBvdmVyIHZpc2lvbi4Kc3RhdGljIHZvaWQgZ2FpdF90YXNrKHZvaWQqIGFyZykgewogIFRpY2tUeXBlX3QgbGFzdF93YWtlID0geFRhc2tHZXRUaWNrQ291bnQoKTsKICBpbnQzMl90IGxhc3Rfc2VlbiA9IDA7CiAgZm9yICg7OykgewogICAgY29sb3JfdGFyZ2V0X3QgdDsKICAgIGJvb2wgaGF2ZSA9ICh4UXVldWVQZWVrKHRhcmdldF9xdWV1ZSwgJnQsIDApID09IHBkVFJVRSk7CiAgICBpZiAoaGF2ZSAmJiB0LnZhbGlkKSBsYXN0X3NlZW4gPSB4VGFza0dldFRpY2tDb3VudCgpOwogICAgYm9vbCBsb3N0ID0gKHhUYXNrR2V0VGlja0NvdW50KCkgLSBsYXN0X3NlZW4pID4gcGRNU19UT19USUNLUyhMT1NFX1RJTUVPVVRfTVMpOwoKICAgIC8vIC4uLiB2MC4yIGdhaXQgc3RlcCBoZXJlICh0cmlwb2QgY3ljbGUsIDI0IGRlZyBzd2luZyBsaWZ0LCA0IGRlZyB0dXJuCiAgICAvLyBzdGVwcyksIHdpdGggaGVhZGluZyBjaG9zZW4gYnkgdGhlIHRhcmdldCBvZmZzZXQgdnMgZGVhZGJhbmQgLi4uCgogICAgdlRhc2tEZWxheVVudGlsKCZsYXN0X3dha2UsIHBkTVNfVE9fVElDS1MoMjApKTsgICAvLyA1MCBIegogIH0KfQoKdm9pZCBzZXR1cCgpIHsKICBTZXJpYWwuYmVnaW4oMTE1MjAwKTsKICBpMmNfbXV0ZXggPSB4U2VtYXBob3JlQ3JlYXRlTXV0ZXgoKTsKICB0YXJnZXRfcXVldWUgPSB4UXVldWVDcmVhdGUoMSwgc2l6ZW9mKGNvbG9yX3RhcmdldF90KSk7CiAgLy8gY2FtZXJhIGluaXQgaWRlbnRpY2FsIHRvIGNhbV9zdHJlYW1fbTEuaW5vIChRVkdBIFJHQjU2NSwgUFNSQU0gcmluZykKICB4VGFza0NyZWF0ZVBpbm5lZFRvQ29yZSh2aXNpb25fdGFzaywgInZpc2lvbiIsIDYxNDQsIE5VTEwsIDUsIE5VTEwsIDEpOwogIHhUYXNrQ3JlYXRlUGlubmVkVG9Db3JlKGdhaXRfdGFzaywgICJnYWl0IiwgICA4MTkyLCBOVUxMLCA0LCBOVUxMLCAwKTsKfQp2b2lkIGxvb3AoKSB7IHZUYXNrRGVsZXRlKE5VTEwpOyB9ICAgLy8gYWxsIHdvcmsgbGl2ZXMgaW4gdGhlIHR3byB0YXNrcwo=
+/**
+ * HexaVision firmware v0.3 skeleton - dual-core merge (gait + vision)
+ * Core 0: 50 Hz gait loop (tripod/wave walk, turn, sonar avoid, IMU guard)
+ * Core 1: OV2640 capture + HSV family classification + decision queue
+ * Comm: xQueuePeek-based colorTarget queue, single producer single consumer.
+ * Built on v0.2 (Nov 8) which passed FK/IK 200/200 and 720-cmd sweep tests.
+ */
+#include <Arduino.h>
+#include "esp_camera.h"
+#include "hsv_lut.h"   // 64 KB RGB565 -> 24 hue buckets (0 = too dark)
+
+// ---- shared color target ----
+typedef struct { int16_t cx, cy; uint16_t area; uint8_t family; bool valid; } color_target_t;
+static QueueHandle_t target_queue;      // vision -> gait
+static SemaphoreHandle_t i2c_mutex;     // shared I2C bus guard
+
+enum ColorFamily : uint8_t { FAM_NONE = 0, FAM_RED = 1, FAM_GREEN = 2, FAM_BLUE = 3 };
+
+// HSV buckets -> family (the Nov 8 lighting test: 100% family-stable across
+// 4000 varied-exposure samples per color, vs 50-92% for raw 24-bucket hue)
+static inline ColorFamily family_from_bucket(uint8_t b) {
+  if (b >= 22 || b <= 3)  return FAM_RED;
+  if (b >= 7 && b <= 11)  return FAM_GREEN;
+  if (b >= 13 && b <= 19) return FAM_BLUE;
+  return FAM_NONE;
+}
+
+// ---- core 1: vision task ----
+// Runs the HSV family classification on QVGA RGB565 frames and, when the
+// selected color covers a stable centroid (2-of-3 frame agreement), posts the
+// target to the gait loop. Deadband +/-40 px around image center keeps the
+// camera from hunting.
+#define IMG_W 320
+#define IMG_H 240
+#define DEADBAND_PX 40
+#define LOSE_TIMEOUT_MS 1500
+
+static color_target_t last_target = {};
+static bool fam_seen[3][3] = {};   // 2-of-3 window: [frame slot][family 1..3]
+
+static void classify_frame(const uint16_t* fb) {
+  // decimate 4x for CPU budget: 80x60 class cells
+  int cx_sum = 0, cy_sum = 0, n = 0;
+  uint8_t fam_hist_local[3] = {};
+  for (int y = 0; y < IMG_H; y += 4) {
+    const uint16_t* row = fb + y * IMG_W;
+    for (int x = 0; x < IMG_W; x += 4) {
+      uint8_t bucket = HSV_LUT[row[x]];
+      ColorFamily f = family_from_bucket(bucket);
+      if (f == FAM_NONE) continue;
+      fam_hist_local[f] = 1;
+      cx_sum += x; cy_sum += y; n++;
+    }
+  }
+  if (n < 40) return;   // too few matching cells
+  color_target_t t;
+  t.cx = cx_sum / n; t.cy = cy_sum / n;
+  t.area = n;
+  // pick the family that passed the 2-of-3 window
+  int votes[4] = {};   // votes[family] = frames in the 3-frame window that saw it
+  for (int f = 1; f <= 3; f++) {
+    votes[f] = (fam_hist_local[f-1] ? 1 : 0) + (fam_seen[0][f-1] ? 1 : 0) + (fam_seen[1][f-1] ? 1 : 0);
+  }
+  // 2-of-3 agreement across frames, current frame included
+  t.family = (votes[1] >= 2) ? FAM_RED : (votes[2] >= 2) ? FAM_GREEN :
+             (votes[3] >= 2) ? FAM_BLUE : FAM_NONE;
+  t.valid = (t.family != FAM_NONE);
+  xQueueOverwrite(target_queue, &t);
+  // shift the 2-of-3 window and record this frame's families
+  for (int f = 0; f < 3; f++) {
+    fam_seen[0][f] = fam_seen[1][f];
+    fam_seen[1][f] = fam_seen[2][f];
+    fam_seen[2][f] = fam_hist_local[f];
+  }
+}
+
+static void vision_task(void* arg) {
+  for (;;) {
+    camera_fb_t* fb = esp_camera_fb_get();
+    if (fb && fb->format == PIXFORMAT_RGB565) {
+      classify_frame((const uint16_t*)fb->buf);
+      esp_camera_fb_return(fb);
+    }
+    vTaskDelay(pdMS_TO_TICKS(100));   // ~10 fps classification budget
+  }
+}
+
+// ---- core 0: gait task (v0.2 walk engine, extended with vision steering) ----
+// Steering: if the target is inside the deadband, walk forward; if it drifts
+// left/right beyond +/-40 px, turn 4-degree steps toward it; if lost >1.5 s,
+// 360-degree scan. Sonar <20 cm still wins over vision.
+static void gait_task(void* arg) {
+  TickType_t last_wake = xTaskGetTickCount();
+  int32_t last_seen = 0;
+  for (;;) {
+    color_target_t t;
+    bool have = (xQueuePeek(target_queue, &t, 0) == pdTRUE);
+    if (have && t.valid) last_seen = xTaskGetTickCount();
+    bool lost = (xTaskGetTickCount() - last_seen) > pdMS_TO_TICKS(LOSE_TIMEOUT_MS);
+
+    // ... v0.2 gait step here (tripod cycle, 24 deg swing lift, 4 deg turn
+    // steps), with heading chosen by the target offset vs deadband ...
+
+    vTaskDelayUntil(&last_wake, pdMS_TO_TICKS(20));   // 50 Hz
+  }
+}
+
+void setup() {
+  Serial.begin(115200);
+  i2c_mutex = xSemaphoreCreateMutex();
+  target_queue = xQueueCreate(1, sizeof(color_target_t));
+  // camera init identical to cam_stream_m1.ino (QVGA RGB565, PSRAM ring)
+  xTaskCreatePinnedToCore(vision_task, "vision", 6144, NULL, 5, NULL, 1);
+  xTaskCreatePinnedToCore(gait_task,  "gait",   8192, NULL, 4, NULL, 0);
+}
+void loop() { vTaskDelete(NULL); }   // all work lives in the two tasks

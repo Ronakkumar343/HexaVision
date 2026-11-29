@@ -1,1 +1,64 @@
-LyoqCiAqIEhleGFWaXNpb24gRmlybXdhcmUgdjAuNCBhZGRpdGlvbnMg4oCUIE5vdiA4IGV2ZW5pbmcgYmxvY2sKICogQnVpbGRzIG9uIHYwLjIgKHRyaXBvZCB3YWxrLCB0dXJuLWluLXBsYWNlLCB0aWx0IGd1YXJkLCBiYXR0ZXJ5IHdhcm4pCiAqIGFuZCB0aGUgdjAuMyB3YXZlIGdhaXQuIEFkZHM6IGxhdGVyYWwgY3JhYiB3YWxrLCB0aHJvdHRsZSByYW1wLCBhbmQKICogYSBNT0RFX0NSQUIgZW50cnkuIFNhbWUgbGVnX2lrIEFQSSwgc2FtZSBzZXJ2byBtYXAuCiAqLwoKLy8gLS0tLSB2MC40OiBnYWl0IG1vZGUgc2V0IGdhaW5zIGNyYWIgKyB0aHJvdHRsZSAtLS0tCmVudW0gR2FpdE1vZGUgeyBNT0RFX1dBTEssIE1PREVfVFVSTiwgTU9ERV9XQVZFLCBNT0RFX0NSQUIgfTsKR2FpdE1vZGUgZ2FpdF9tb2RlID0gTU9ERV9XQUxLOwoKLy8gdGhyb3R0bGU6IDAuLjEsIHNjYWxlcyBzdHJpZGUgYW5kIGN5Y2xlLiBSYW1wZWQsIG5ldmVyIGp1bXBzLCBzbyB0aGUKLy8gc3dpbmcgcmF0ZSBjaGVjayAoNDcgZGVnL3MgYXQgZnVsbCBzdHJpZGUsIERTMzIxOE1HIGRvZXMgMzc1IGRlZy9zKQovLyBjYW5ub3QgYmUgZXhjZWVkZWQgYnkgYSBzdGVwIGNoYW5nZSBpbiBjb21tYW5kZWQgc3BlZWQuCmZsb2F0IGdfdGhyb3R0bGUgPSAwLjZmOyAgICAgICAgICAvLyB3YWxraW5nIGRlZmF1bHQKY29uc3QgZmxvYXQgVEhST1RUTEVfUkFNUCA9IDAuMjVmOyAgLy8gcGVyIHNlY29uZCwgbWF4IGNoYW5nZQoKZmxvYXQgYXBwbHlfdGhyb3R0bGVfcmFtcChmbG9hdCB0YXJnZXQsIGZsb2F0IGR0X3MpIHsKICBmbG9hdCBkID0gdGFyZ2V0IC0gZ190aHJvdHRsZTsKICBmbG9hdCBsaW0gPSBUSFJPVFRMRV9SQU1QICogZHRfczsKICBpZiAoZCA+ICBsaW0pIGQgPSAgbGltOwogIGlmIChkIDwgLWxpbSkgZCA9IC1saW07CiAgZ190aHJvdHRsZSArPSBkOwogIGlmIChnX3Rocm90dGxlIDwgMC4wZikgZ190aHJvdHRsZSA9IDAuMGY7CiAgaWYgKGdfdGhyb3R0bGUgPiAxLjBmKSBnX3Rocm90dGxlID0gMS4wZjsKICByZXR1cm4gZ190aHJvdHRsZTsKfQoKLy8gLS0tLSB2MC40OiBsYXRlcmFsIGNyYWIgd2FsayAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQovLyBQdXJlIHNpZGV3YXlzIHRyYW5zbGF0aW9uLiBUaGUgaGlwIHlhdyBpcyB0aGUgYXhpcyB0aGF0IG1vdmVzIHRoZSBmb290Ci8vIGxhdGVyYWxseSwgc28gY3JhYiB1c2VzIGhpcCBzdHJpZGUgb24gQk9USCBsZWcgcGFpcnMsIHNpZ24tbWlycm9yZWQKLy8gbGVmdC9yaWdodCwgd2l0aCB0aGUgc2FtZSB0cmlwb2QgZ3JvdXBpbmcgKEE6IExGIExSIFJNIC8gQjogTE0gUkYgUlIpLgovLyBGZW11ciBob2xkcyB0aGUgbmV1dHJhbCBjYXJyeSBhbmdsZSwgbGlmdCAyNCBkZWcgb24gc3dpbmcgbGVncy4KLy8gU2lnbiBtYXA6IGxlZnQgbGVncyBwdXNoICt5LCByaWdodCBsZWdzIHB1c2ggLXksIHNvIHRoZSBib2R5IHNsaWRlcwovLyB0b3dhcmQgaXRzIGxlZnQgd2hpbGUgZXZlcnkgZ3JvdW5kZWQgZm9vdCBzdGF5cyBpdHMgY29udGFjdCBwb2ludC4Kdm9pZCBsZWdfaWtfY3JhYihMZWdJZCBsZWcsIGZsb2F0IHN0cmlkZV9kZWcsIGZsb2F0IGxpZnRfZGVnLCBib29sIHN0YW5jZSkgewogIHVpbnQ4X3QgaGlwID0gMiAqIGxlZywgZmVtID0gMiAqIGxlZyArIDE7CiAgYm9vbCBsZWZ0X3NpZGUgPSAobGVnID09IExGIHx8IGxlZyA9PSBMTSB8fCBsZWcgPT0gTFIpOwogIGZsb2F0IGhpcF9jbWQgPSA5MC4wZiArIChsZWZ0X3NpZGUgPyAtKHN0cmlkZV9kZWcgKyBDUkFCX1lBV19PRkZTRVRfREVHKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDogKHN0cmlkZV9kZWcgKyBDUkFCX1lBV19PRkZTRVRfREVHKSk7CiAgaWYgKHN0YW5jZSkgeyBzZXRfc2Vydm9fZGVnKGhpcCwgaGlwX2NtZCk7IHNldF9zZXJ2b19kZWcoZmVtLCBORVVUUkFMX0ZFTVVSX0RFRyk7IH0KICBlbHNlICAgICAgICB7IHNldF9zZXJ2b19kZWcoaGlwLCBoaXBfY21kICsgKGxlZnRfc2lkZSA/IDIqc3RyaWRlX2RlZyA6IC0yKnN0cmlkZV9kZWcpKTsKICAgICAgICAgICAgICAgIHNldF9zZXJ2b19kZWcoZmVtLCBORVVUUkFMX0ZFTVVSX0RFRyArIGxpZnRfZGVnKTsgfQp9CgovLyB2MC40LjEgbWFyZ2luIGZpeDogY2FsaWJyYXRlZCBzd2VlcCAoY3JhYl9tYXJnaW5fc3dlZXBfdjA0Lmpzb24pIHNob3dlZCB0aGUKLy8gYmFzZWxpbmUgY3JhYiBwb3NlIHJpZGVzIGF0IGEgMTAuNSBtbSB3b3JzdCBtYXJnaW4uIFdpZGVuaW5nIHRoZSBzdGFuY2UgYnkKLy8gMjAgbW0gYXQgbmV1dHJhbCBsaWZ0cyB0aGUgd29yc3QgbWFyZ2luIHRvIDMwLjUgbW0gYXQgdW5jaGFuZ2VkIHNwZWVkLgpjb25zdCBmbG9hdCBDUkFCX1NUUklERV9NQVggID0gMTIuMGY7ICAgLy8gZGVnCmNvbnN0IGZsb2F0IENSQUJfRk9PVF9PRkZTRVQgPSAyMC4wZjsgICAvLyBtbSwgc3RhbmNlIHdpZGVuaW5nIGF0IG5ldXRyYWwKLy8gaGlwIHlhdyB0aGF0IHB1dHMgZWFjaCBmb290IDIwIG1tIGZ1cnRoZXIgb3V0LCBlZmZlY3RpdmUgbGF0ZXJhbCByZWFjaAovLyB0YWtlbiBhcyB0aGUgOTUgbW0gaGlwIG9mZnNldCAoYXNpbigyMC85NSkpLiBTaWduIHZlcmlmaWVkIG9uIHRoZSBiZW5jaAovLyB3aXRoIHRoZSBzZXJ2byBtYXAgYmVmb3JlIHRoZSBmaXJzdCBjcmFiIHJ1bi4KY29uc3QgZmxvYXQgQ1JBQl9ZQVdfT0ZGU0VUX0RFRyA9IDEyLjJmOwoKdm9pZCBnYWl0X2NyYWIoZmxvYXQgcGhhc2UsIGZsb2F0IHRocm90dGxlKSB7CiAgY29uc3QgZmxvYXQgTElGVCA9IDI0LjBmOwogIGZsb2F0IHN0cmlkZSA9IENSQUJfU1RSSURFX01BWCAqIHRocm90dGxlOwogIGZvciAoaW50IGkgPSAwOyBpIDwgMzsgaSsrKSB7CiAgICBib29sIGFfc3dpbmcgPSBwaGFzZSA8IERVVFk7CiAgICBsZWdfaWtfY3JhYihUUklQT0RfQVtpXSwgc3RyaWRlLCBMSUZULCBhX3N3aW5nID8gZmFsc2UgOiB0cnVlKTsKICAgIGxlZ19pa19jcmFiKFRSSVBPRF9CW2ldLCBzdHJpZGUsIExJRlQsIGFfc3dpbmcgPyB0cnVlIDogZmFsc2UpOwogIH0KfQo=
+/**
+ * HexaVision Firmware v0.4 additions — Nov 8 evening block
+ * Builds on v0.2 (tripod walk, turn-in-place, tilt guard, battery warn)
+ * and the v0.3 wave gait. Adds: lateral crab walk, throttle ramp, and
+ * a MODE_CRAB entry. Same leg_ik API, same servo map.
+ */
+
+// ---- v0.4: gait mode set gains crab + throttle ----
+enum GaitMode { MODE_WALK, MODE_TURN, MODE_WAVE, MODE_CRAB };
+GaitMode gait_mode = MODE_WALK;
+
+// throttle: 0..1, scales stride and cycle. Ramped, never jumps, so the
+// swing rate check (47 deg/s at full stride, DS3218MG does 375 deg/s)
+// cannot be exceeded by a step change in commanded speed.
+float g_throttle = 0.6f;          // walking default
+const float THROTTLE_RAMP = 0.25f;  // per second, max change
+
+float apply_throttle_ramp(float target, float dt_s) {
+  float d = target - g_throttle;
+  float lim = THROTTLE_RAMP * dt_s;
+  if (d >  lim) d =  lim;
+  if (d < -lim) d = -lim;
+  g_throttle += d;
+  if (g_throttle < 0.0f) g_throttle = 0.0f;
+  if (g_throttle > 1.0f) g_throttle = 1.0f;
+  return g_throttle;
+}
+
+// ---- v0.4: lateral crab walk --------------------------------------
+// Pure sideways translation. The hip yaw is the axis that moves the foot
+// laterally, so crab uses hip stride on BOTH leg pairs, sign-mirrored
+// left/right, with the same tripod grouping (A: LF LR RM / B: LM RF RR).
+// Femur holds the neutral carry angle, lift 24 deg on swing legs.
+// Sign map: left legs push +y, right legs push -y, so the body slides
+// toward its left while every grounded foot stays its contact point.
+void leg_ik_crab(LegId leg, float stride_deg, float lift_deg, bool stance) {
+  uint8_t hip = 2 * leg, fem = 2 * leg + 1;
+  bool left_side = (leg == LF || leg == LM || leg == LR);
+  float hip_cmd = 90.0f + (left_side ? -(stride_deg + CRAB_YAW_OFFSET_DEG)
+                                      : (stride_deg + CRAB_YAW_OFFSET_DEG));
+  if (stance) { set_servo_deg(hip, hip_cmd); set_servo_deg(fem, NEUTRAL_FEMUR_DEG); }
+  else        { set_servo_deg(hip, hip_cmd + (left_side ? 2*stride_deg : -2*stride_deg));
+                set_servo_deg(fem, NEUTRAL_FEMUR_DEG + lift_deg); }
+}
+
+// v0.4.1 margin fix: calibrated sweep (crab_margin_sweep_v04.json) showed the
+// baseline crab pose rides at a 10.5 mm worst margin. Widening the stance by
+// 20 mm at neutral lifts the worst margin to 30.5 mm at unchanged speed.
+const float CRAB_STRIDE_MAX  = 12.0f;   // deg
+const float CRAB_FOOT_OFFSET = 20.0f;   // mm, stance widening at neutral
+// hip yaw that puts each foot 20 mm further out, effective lateral reach
+// taken as the 95 mm hip offset (asin(20/95)). Sign verified on the bench
+// with the servo map before the first crab run.
+const float CRAB_YAW_OFFSET_DEG = 12.2f;
+
+void gait_crab(float phase, float throttle) {
+  const float LIFT = 24.0f;
+  float stride = CRAB_STRIDE_MAX * throttle;
+  for (int i = 0; i < 3; i++) {
+    bool a_swing = phase < DUTY;
+    leg_ik_crab(TRIPOD_A[i], stride, LIFT, a_swing ? false : true);
+    leg_ik_crab(TRIPOD_B[i], stride, LIFT, a_swing ? true : false);
+  }
+}

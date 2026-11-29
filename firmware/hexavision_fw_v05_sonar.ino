@@ -1,1 +1,111 @@
-LyoqCiAqIEhleGFWaXNpb24gRmlybXdhcmUgdjAuNSBzb25hciAtIE5vdiAxMiBldmVuaW5nIGJsb2NrCiAqIFJlYWwgSEMtU1IwNCBkcml2ZXIgKyB0aGUgQVZPSUQgbW9kZSBpdCBmZWVkcy4KICogQnVpbGRzIG9uIHYwLjIgKHdhbGsvdHVybi90aWx0L2JhdHRlcnkpLCB2MC4zICh3YXZlLCBTQ0FOLCBkZWFkYmFuZCB0dXJuKSwKICogdjAuNCAoY3JhYiArIHRocm90dGxlIHJhbXApIGFuZCB0aGUgdjAuNSBhZGRpdGlvbnMgKHR1cm4gYmFuZCwgQVZPSUQKICogcmVzdW1lIGhlbHBlcnMsIHRpbHQgZ3VhcmQgdjIpLiBTYW1lIGxlZ19payBBUEksIHNhbWUgc2Vydm8gbWFwLgogKgogKiBIYXJkd2FyZSAoZG9jcy9QQ0JfUExBTi5tZCwgZG9jcy9QQ0JfUkVWX1YyX0NIRUNLTElTVC5tZCk6CiAqICAgSEMtU1IwNCBUUklHIC0+IEdQSU80IGRpcmVjdCAoNSBWIHRvbGVyYW50KQogKiAgIEhDLVNSMDQgRUNITyAtPiAxMGsvMjBrIGRpdmlkZXIgLT4gR1BJTzUgKDUgViBlY2hvIGRvd24gdG8gMy4zIFYpCiAqICAgSEMtU1IwNCByYW5nZSAyIGNtIC4uIDQwMCBjbSwgYmVhbSB+MTUgZGVnCiAqLwoKLy8gLS0tIHBpbnMgKyBwaHlzaWNhbCBjb25zdGFudHMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojZGVmaW5lIFNPTkFSX1RSSUdfUElOICAgNAojZGVmaW5lIFNPTkFSX0VDSE9fUElOICAgNQojZGVmaW5lIFNPTkFSX1RJTUVPVVRfVVMgMjUwMDBVTCAgIC8vIDI1IG1zIHJvdW5kIHRyaXAgfj0gNC4zIG0sIHBhc3QgbWF4IHJhbmdlCiNkZWZpbmUgU09OQVJfQ01fUEVSX1VTICAwLjAxNzFmICAgLy8gMzQzIG0vcyAvIDIsIGF0IDI0IEMKI2RlZmluZSBTT05BUl9NSU5fQ00gICAgIDIuMGYKI2RlZmluZSBTT05BUl9NQVhfQ00gICAgIDQwMC4wZgoKLy8gLS0tIEFWT0lEIHRocmVzaG9sZHMgKEZJUk1XQVJFX0NPTlNUQU5UU19WMDUubWQpIC0tLS0tLS0tLS0tLS0tLS0tLS0KY29uc3QgZmxvYXQgU09OQVJfRU5URVJfQ00gPSAyMC4wZjsgIC8vIE9CU1RBQ0xFX1NUT1BfQ006IGVudGVyIEFWT0lEIGJlbG93IHRoaXMKY29uc3QgZmxvYXQgU09OQVJfQ0xFQVJfQ00gPSAyNS4wZjsgIC8vIHJlc3VtZSB0aGUgcHJlZW1wdGVkIGdhaXQgYWJvdmUgdGhpcwovLyA1IGNtIGh5c3RlcmVzaXMgYmV0d2VlbiBlbnRlciBhbmQgY2xlYXI6IGEgd2FsbCBzaXR0aW5nIGF0IDIyIGNtIHdpdGgKLy8gKy8tMSBjbSBlY2hvIG5vaXNlIG11c3Qgbm90IGNoYXR0ZXIgQVZPSUQ8LT5nYWl0LCBzYW1lIGlkZWEgYXMgdGhlCi8vIFRVUk4gNDAvMjAgcHggYmFuZCBpbiB0aGUgdjAuNSBhZGRpdGlvbnMuCgovLyAtLS0gc29uYXIgcmVhZGluZyBwaXBlbGluZSAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQovLyBNZWRpYW4tb2YtNSByZWFkaW5ncyAoZWFjaCB2YWxpZCA2MCBtcyBhcGFydCwgSEMtU1IwNCByZS10cmlnZ2VyCi8vIGZsb29yKSBzbyBvbmUgZ2xpdGNoIGJvdW5jZSBuZXZlciBtb3ZlcyB0aGUgRlNNLgpjb25zdCB1aW50OF90ICBTT05BUl9NRURJQU5fTiA9IDU7CmNvbnN0IHVpbnQzMl90IFNPTkFSX1NBTVBMRV9NUyA9IDYwOyAgIC8vID42MCB1cyB0cmlnZ2VyIGhvbGQsIHBsZW50eSBhYm92ZSBpdApmbG9hdCAgICAgICAgICBnX3NvbmFyX2NtID0gU09OQVJfTUFYX0NNOyAgIC8vIGxhc3QgdmFsaWQgbWVkaWFuLCBjbQp1aW50MzJfdCAgICAgICBnX3NvbmFyX2xhc3RfbXMgPSAwOwpib29sICAgICAgICAgICBnX3NvbmFyX29rID0gZmFsc2U7CgpmbG9hdCBzb25hcl9yZWFkX29uY2VfY20odm9pZCkgewogIGRpZ2l0YWxXcml0ZShTT05BUl9UUklHX1BJTiwgTE9XKTsKICBkZWxheU1pY3Jvc2Vjb25kcyg0KTsKICBkaWdpdGFsV3JpdGUoU09OQVJfVFJJR19QSU4sIEhJR0gpOwogIGRlbGF5TWljcm9zZWNvbmRzKDEwKTsgICAgICAgICAgICAgICAgIC8vIEhDLVNSMDQgd2FudHMgYSAxMCB1cyB0cmlnZ2VyIHB1bHNlCiAgZGlnaXRhbFdyaXRlKFNPTkFSX1RSSUdfUElOLCBMT1cpOwogIHVpbnQzMl90IGVjaG9fdXMgPSBwdWxzZUluKFNPTkFSX0VDSE9fUElOLCBISUdILCBTT05BUl9USU1FT1VUX1VTKTsKICBpZiAoZWNob191cyA9PSAwKSB7ICAgICAgICAgICAgICAgICAgICAvLyB0aW1lb3V0OiBub3RoaW5nIGluIHJhbmdlIHRoaXMgcGluZwogICAgcmV0dXJuIC0xLjBmOwogIH0KICBmbG9hdCBjbSA9IGVjaG9fdXMgKiBTT05BUl9DTV9QRVJfVVM7CiAgaWYgKGNtIDwgU09OQVJfTUlOX0NNIHx8IGNtID4gU09OQVJfTUFYX0NNKSB7CiAgICByZXR1cm4gLTEuMGY7ICAgICAgICAgICAgICAgICAgICAgICAgLy8gaW5zaWRlIHRoZSB0cmFuc2R1Y2VyJ3MgYmxpbmQgem9uZQogIH0KICByZXR1cm4gY207Cn0KCi8vIG9uZSBwaXBlbGluZSBzdGVwIHBlciBsb29wIHRpY2s7IHJldHVybnMgYSBmcmVzaCBtZWRpYW4gd2hlbiA1IHNhbXBsZXMKLy8gYXJlIGluLCBvdGhlcndpc2Uga2VlcHMgdGhlIGxhc3QgdmFsdWUgYW5kIHJldHVybnMgLTEuMGYgZm9yICJubyBuZXdzIi4KLy8gSW52YWxpZCBwaW5ncyAoLTEpIGFyZSBkcm9wcGVkIGZyb20gdGhlIHdpbmRvdywgbm90IGF2ZXJhZ2VkIGluLgpmbG9hdCBzb25hcl9zdGVwX21lZGlhbih1aW50MzJfdCBub3dfbXMpIHsKICBzdGF0aWMgZmxvYXQgd2luZG93W1NPTkFSX01FRElBTl9OXTsKICBzdGF0aWMgdWludDhfdCBmaWxsZWQgPSAwOwogIGlmIChub3dfbXMgLSBnX3NvbmFyX2xhc3RfbXMgPCBTT05BUl9TQU1QTEVfTVMpIHJldHVybiAtMS4wZjsKICBnX3NvbmFyX2xhc3RfbXMgPSBub3dfbXM7CgogIGZsb2F0IGNtID0gc29uYXJfcmVhZF9vbmNlX2NtKCk7CiAgaWYgKGNtID4gMC4wZikgewogICAgd2luZG93W2ZpbGxlZCAlIFNPTkFSX01FRElBTl9OXSA9IGNtOwogICAgZmlsbGVkKys7CiAgICBpZiAoZmlsbGVkID49IFNPTkFSX01FRElBTl9OKSB7CiAgICAgIGZsb2F0IHNvcnRlZFtTT05BUl9NRURJQU5fTl07CiAgICAgIGZvciAodWludDhfdCBpID0gMDsgaSA8IFNPTkFSX01FRElBTl9OOyBpKyspIHNvcnRlZFtpXSA9IHdpbmRvd1tpXTsKICAgICAgZm9yICh1aW50OF90IGkgPSAxOyBpIDwgU09OQVJfTUVESUFOX047IGkrKykgeyAgICAgICAgLy8gdGlueSBpbnNlcnQgc29ydAogICAgICAgIGZsb2F0IHYgPSBzb3J0ZWRbaV07IGludDhfdCBqID0gaSAtIDE7CiAgICAgICAgd2hpbGUgKGogPj0gMCAmJiBzb3J0ZWRbal0gPiB2KSB7IHNvcnRlZFtqKzFdID0gc29ydGVkW2pdOyBqLS07IH0KICAgICAgICBzb3J0ZWRbaisxXSA9IHY7CiAgICAgIH0KICAgICAgZ19zb25hcl9jbSA9IHNvcnRlZFtTT05BUl9NRURJQU5fTiAvIDJdOwogICAgICBnX3NvbmFyX29rID0gdHJ1ZTsKICAgICAgcmV0dXJuIGdfc29uYXJfY207CiAgICB9CiAgfQogIHJldHVybiAtMS4wZjsgICAvLyBzdGlsbCBmaWxsaW5nIHRoZSB3aW5kb3csIG9yIHRoaXMgcGluZyB3YXMgaW52YWxpZAp9CgovLyAtLS0gQVZPSUQgbW9kZSAoZG9jcy9TVEFURV9NQUNISU5FLm1kLCB2MC41IHJlc3VtZSBydWxlcykgLS0tLS0tLS0tLS0KLy8gQVZPSUQgcHJlZW1wdHMgYW55dGhpbmcgKFdBTEssIFRVUk4sIENSQUIsIFNDQU4pLiBJdCBmcmVlemVzIHRoZSBnYWl0Ci8vIHBvc2UgKHNlcnZvcyBob2xkIHRoZWlyIGxhc3QgY29tbWFuZCwgbm8gZW1lcmdlbmN5IHR1Y2sgLSB0aGF0IHN0YXlzCi8vIHYwLjYpLCByZW1lbWJlcnMgd2hhdCB3YXMgcnVubmluZyBpbiBnX2F2b2lkX3Jlc3VtZSwgYW5kIG9ubHkKLy8gcmVsZWFzZXMgb25jZSB0aGUgbWVkaWFuIHJhbmdlIGhhcyBiZWVuIGFib3ZlIFNPTkFSX0NMRUFSX0NNIGZvcgovLyBBVk9JRF9DTEVBUl9EV0VMTF9NUyBzbyBhIHBhc3NpbmcgdGFyZ2V0IGF0IDI2IGNtIGRvZXNuJ3QgZHJvcCB1cwovLyBzdHJhaWdodCBiYWNrIGludG8gaXRzIGJlYW0uCmNvbnN0IHVpbnQzMl90IEFWT0lEX0NMRUFSX0RXRUxMX01TID0gMzAwOwp1aW50MzJfdCBnX2F2b2lkX2NsZWFyX3NpbmNlX21zID0gMDsKCnZvaWQgZnNtX2F2b2lkX3N0ZXAoZmxvYXQgc29uYXJfY20sIHVpbnQzMl90IG5vd19tcykgewogIGlmIChnYWl0X21vZGUgIT0gTU9ERV9BVk9JRCAmJiBzb25hcl9jbSA8IFNPTkFSX0VOVEVSX0NNKSB7CiAgICBmc21fYXZvaWRfZW50ZXIoKTsgICAgICAgICAgICAgICAgICAgIC8vIHYwLjUgaGVscGVyOiByZW1lbWJlciB0aGUgZ2FpdAogICAgZ2FpdF9tb2RlID0gTU9ERV9BVk9JRDsKICAgIGdfYXZvaWRfY2xlYXJfc2luY2VfbXMgPSAwOwogIH0gZWxzZSBpZiAoZ2FpdF9tb2RlID09IE1PREVfQVZPSUQpIHsKICAgIGlmIChzb25hcl9jbSA+PSBTT05BUl9DTEVBUl9DTSkgewogICAgICBpZiAoZ19hdm9pZF9jbGVhcl9zaW5jZV9tcyA9PSAwKSBnX2F2b2lkX2NsZWFyX3NpbmNlX21zID0gbm93X21zOwogICAgICBpZiAobm93X21zIC0gZ19hdm9pZF9jbGVhcl9zaW5jZV9tcyA+PSBBVk9JRF9DTEVBUl9EV0VMTF9NUykgewogICAgICAgIGZzbV9hdm9pZF9jbGVhcigpOyAgICAgICAgICAgICAgICAvLyB2MC41IGhlbHBlcjogcmVzdG9yZSB0aGUgZ2FpdAogICAgICAgIGdfYXZvaWRfY2xlYXJfc2luY2VfbXMgPSAwOwogICAgICB9CiAgICB9IGVsc2UgewogICAgICBnX2F2b2lkX2NsZWFyX3NpbmNlX21zID0gMDsgICAgICAgICAvLyBkaXBwZWQgYmFjayBpbnNpZGU6IHJlc3RhcnQgZHdlbGwKICAgIH0KICB9CiAgLy8gMjAuLjI1IGNtIHdpdGggbm8gbW9kZSBjaGFuZ2U6IGhvbGQgQVZPSUQgb3IgaG9sZCB0aGUgZ2FpdCwgbm8gY2hhdHRlcgp9Cg==
+/**
+ * HexaVision Firmware v0.5 sonar - Nov 12 evening block
+ * Real HC-SR04 driver + the AVOID mode it feeds.
+ * Builds on v0.2 (walk/turn/tilt/battery), v0.3 (wave, SCAN, deadband turn),
+ * v0.4 (crab + throttle ramp) and the v0.5 additions (turn band, AVOID
+ * resume helpers, tilt guard v2). Same leg_ik API, same servo map.
+ *
+ * Hardware (docs/PCB_PLAN.md, docs/PCB_REV_V2_CHECKLIST.md):
+ *   HC-SR04 TRIG -> GPIO4 direct (5 V tolerant)
+ *   HC-SR04 ECHO -> 10k/20k divider -> GPIO5 (5 V echo down to 3.3 V)
+ *   HC-SR04 range 2 cm .. 400 cm, beam ~15 deg
+ */
+
+// --- pins + physical constants -------------------------------------
+#define SONAR_TRIG_PIN   4
+#define SONAR_ECHO_PIN   5
+#define SONAR_TIMEOUT_US 25000UL   // 25 ms round trip ~= 4.3 m, past max range
+#define SONAR_CM_PER_US  0.0171f   // 343 m/s / 2, at 24 C
+#define SONAR_MIN_CM     2.0f
+#define SONAR_MAX_CM     400.0f
+
+// --- AVOID thresholds (FIRMWARE_CONSTANTS_V05.md) -------------------
+const float SONAR_ENTER_CM = 20.0f;  // OBSTACLE_STOP_CM: enter AVOID below this
+const float SONAR_CLEAR_CM = 25.0f;  // resume the preempted gait above this
+// 5 cm hysteresis between enter and clear: a wall sitting at 22 cm with
+// +/-1 cm echo noise must not chatter AVOID<->gait, same idea as the
+// TURN 40/20 px band in the v0.5 additions.
+
+// --- sonar reading pipeline -----------------------------------------
+// Median-of-5 readings (each valid 60 ms apart, HC-SR04 re-trigger
+// floor) so one glitch bounce never moves the FSM.
+const uint8_t  SONAR_MEDIAN_N = 5;
+const uint32_t SONAR_SAMPLE_MS = 60;   // >60 us trigger hold, plenty above it
+float          g_sonar_cm = SONAR_MAX_CM;   // last valid median, cm
+uint32_t       g_sonar_last_ms = 0;
+bool           g_sonar_ok = false;
+
+float sonar_read_once_cm(void) {
+  digitalWrite(SONAR_TRIG_PIN, LOW);
+  delayMicroseconds(4);
+  digitalWrite(SONAR_TRIG_PIN, HIGH);
+  delayMicroseconds(10);                 // HC-SR04 wants a 10 us trigger pulse
+  digitalWrite(SONAR_TRIG_PIN, LOW);
+  uint32_t echo_us = pulseIn(SONAR_ECHO_PIN, HIGH, SONAR_TIMEOUT_US);
+  if (echo_us == 0) {                    // timeout: nothing in range this ping
+    return -1.0f;
+  }
+  float cm = echo_us * SONAR_CM_PER_US;
+  if (cm < SONAR_MIN_CM || cm > SONAR_MAX_CM) {
+    return -1.0f;                        // inside the transducer's blind zone
+  }
+  return cm;
+}
+
+// one pipeline step per loop tick; returns a fresh median when 5 samples
+// are in, otherwise keeps the last value and returns -1.0f for "no news".
+// Invalid pings (-1) are dropped from the window, not averaged in.
+float sonar_step_median(uint32_t now_ms) {
+  static float window[SONAR_MEDIAN_N];
+  static uint8_t filled = 0;
+  if (now_ms - g_sonar_last_ms < SONAR_SAMPLE_MS) return -1.0f;
+  g_sonar_last_ms = now_ms;
+
+  float cm = sonar_read_once_cm();
+  if (cm > 0.0f) {
+    window[filled % SONAR_MEDIAN_N] = cm;
+    filled++;
+    if (filled >= SONAR_MEDIAN_N) {
+      float sorted[SONAR_MEDIAN_N];
+      for (uint8_t i = 0; i < SONAR_MEDIAN_N; i++) sorted[i] = window[i];
+      for (uint8_t i = 1; i < SONAR_MEDIAN_N; i++) {        // tiny insert sort
+        float v = sorted[i]; int8_t j = i - 1;
+        while (j >= 0 && sorted[j] > v) { sorted[j+1] = sorted[j]; j--; }
+        sorted[j+1] = v;
+      }
+      g_sonar_cm = sorted[SONAR_MEDIAN_N / 2];
+      g_sonar_ok = true;
+      return g_sonar_cm;
+    }
+  }
+  return -1.0f;   // still filling the window, or this ping was invalid
+}
+
+// --- AVOID mode (docs/STATE_MACHINE.md, v0.5 resume rules) -----------
+// AVOID preempts anything (WALK, TURN, CRAB, SCAN). It freezes the gait
+// pose (servos hold their last command, no emergency tuck - that stays
+// v0.6), remembers what was running in g_avoid_resume, and only
+// releases once the median range has been above SONAR_CLEAR_CM for
+// AVOID_CLEAR_DWELL_MS so a passing target at 26 cm doesn't drop us
+// straight back into its beam.
+const uint32_t AVOID_CLEAR_DWELL_MS = 300;
+uint32_t g_avoid_clear_since_ms = 0;
+
+void fsm_avoid_step(float sonar_cm, uint32_t now_ms) {
+  if (gait_mode != MODE_AVOID && sonar_cm < SONAR_ENTER_CM) {
+    fsm_avoid_enter();                    // v0.5 helper: remember the gait
+    gait_mode = MODE_AVOID;
+    g_avoid_clear_since_ms = 0;
+  } else if (gait_mode == MODE_AVOID) {
+    if (sonar_cm >= SONAR_CLEAR_CM) {
+      if (g_avoid_clear_since_ms == 0) g_avoid_clear_since_ms = now_ms;
+      if (now_ms - g_avoid_clear_since_ms >= AVOID_CLEAR_DWELL_MS) {
+        fsm_avoid_clear();                // v0.5 helper: restore the gait
+        g_avoid_clear_since_ms = 0;
+      }
+    } else {
+      g_avoid_clear_since_ms = 0;         // dipped back inside: restart dwell
+    }
+  }
+  // 20..25 cm with no mode change: hold AVOID or hold the gait, no chatter
+}
