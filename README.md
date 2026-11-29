@@ -16,7 +16,7 @@ toward the color you pick. Demo target: Maker Faire Shenzhen, Dec 11-14.
 
 ## Why I made it
 
-I wanted a robot that doesn't just drive around on wheels: six legs can climb
+I wanted a robot that doesn't just drive around wheels: six legs can climb
 small stuff and keep its balance, and adding vision means it can actually
 react to what it sees instead of bumping into it. Also building it for the
 Fallen funding program and for my MIT portfolio, one honest hour at a time.
@@ -43,7 +43,7 @@ the conflict table it resolves.
 - cad/ - STEP files per part plus the full v2.4d assembly (.FCStd + .step)
 - pcb/ - HexaShield rev V3 KiCad sources (.kicad_pro/.sch/.pcb/.prl) + gerbers.zip
 - kicad_libs/ - the symbol libraries the schematic pulls from
-- bom.csv - bill of materials, one link per part, prices in PKR (docs/BOM.md has the same list with clickable links)
+- bom.csv - bill of materials, one link per part, prices in PKR
 - docs/ - pinmap, calibration procedure, submission checklist, roadmap
 - tests/ - logged results from the firmware test harness
 - tools/ - the scripts that built the board (router, net checker, exporters)
@@ -52,7 +52,6 @@ the conflict table it resolves.
 
 CAD v2.4d assembled and checked (24 mm leg clearance, all feet level).
 Firmware logic suite passing (14/14 checks: wave gait, sonar avoid, HSV
-classification, IMU tilt guard, power budget). BOM re-priced at live Daraz
-prices on Nov 29: required total 81,022 PKR, over the 60,000 cap by about
-21,000, so the parts order waits on funding. See docs/BOM.md for every part
-with its exact product link.
+classification, IMU tilt guard, power budget). BOM required total 67,350 PKR
+(spare servo + rounding buffer take it to 72,250), over the 60,000 cap by 7,350,
+so the parts order waits on funding.

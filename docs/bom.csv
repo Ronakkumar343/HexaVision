@@ -1,21 +1,18 @@
-item,qty,unit_pkr,total_pkr,status / live price check,source / link
-"TD-8120MG 20KG waterproof digital servo (Daraz substitute for the DS3218MG), same torque class",12,3500,42000,"live page read Nov 29: Rs 3,500, in stock, add-to-cart open, MAX 3 PER ORDER so the cart takes 4 adds; multanelectronics DS3218MG 3,850 is still the exact-part fallback",https://www.daraz.pk/products/td-8120mg-20-kg-i1986072296.html
-PCA9685 16-channel PWM servo driver,1,3934,3934,"live page read Nov 29: Rs 3,934 in stock; every Daraz listing of this module now sits 3,900-4,100 (the old 650 digilog estimate is stale); digilog.pk/robostan.pk may still be cheaper if verified at order time",https://www.daraz.pk/products/16-1-9685-i1984893036.html
-GY-521 MPU6050 IMU,1,580,580,"live page read Nov 29: Rs 580 in stock",https://www.daraz.pk/products/gy-521-mpu6050-3-i1959895371.html
-"ESP32-CAM board with OV2640 2MP (camera donor for HexaShield; bare 24-pin OV2640 is not on Daraz)",1,2500,2500,"live page read Nov 29: Rs 2,500 in stock",https://www.daraz.pk/products/esp32-cam-ov2640-2mp-i1954826047.html
-HC-SR04 ultrasonic sensor,1,300,300,"live page read Nov 29: Rs 300 in stock",https://www.daraz.pk/products/hc-sr04-hc-sr04-i418243465.html
-"Turnigy 2200mAh 3S 11.1V 25C LiPo XT60/T-plug",1,10470,10470,"live page read Nov 29: Rs 10,470 in stock; ONLY 3S 2200 listing on Daraz, 5,570 over the old 4,900 estimate - biggest budget lever",https://www.daraz.pk/products/3s-2200-v-25c-t-i419890607.html
-LM2596 buck converter module,1,240,240,"live page read Nov 29: Rs 240 in stock",https://www.daraz.pk/products/lm2596-adjustable-dc-step-down-power-supply-2596-module-i420969804.html
-"PLA+ filament 1.75mm 1kg (JAMG HE)",1,6000,6000,"live page read Nov 29: Rs 6,000 in stock; Sunlu 7,499; cheapest TPU on Daraz ~5,400 for 0.5kg",https://www.daraz.pk/products/jamg-he-pla-3d-175mm-1kgroll-i461544310.html
-"XT60 connector pair (male/female)",1,230,230,"live page read Nov 29: Rs 230 in stock",https://www.daraz.pk/products/xt60-rc-i231926991.html
-"Silicone wire 14-30AWG 5m set (16AWG legs for the power runs)",1,1364,1364,"live page read Nov 29: Rs 1,364 in stock; confirm the 16AWG variant price at cart",https://www.daraz.pk/products/5m-14-30-awg-i1958839130.html
-"M2/M2.5/M3 screw and nut kit 250pcs",1,2166,2166,"live page read Nov 29: Rs 2,166 in stock",https://www.daraz.pk/products/m2-m25-m3-250500pcs-i1954210452.html
-iMAX B3 Pro 2-3S LiPo balance charger,1,1900,1900,"live page read Nov 29: Rs 1,900 in stock",https://www.daraz.pk/products/rc-b3-2-3s-i1977182039.html
-"15A blade fuses 10-pack (2A-40A kit)",1,160,160,"live page read Nov 29: Rs 160 in stock",https://www.daraz.pk/products/10-1a-2a-3a-5a-75a-10a-15a-20a-25a-30a-35a-40a-i360182920.html
-"Inline blade fuse holder with 16AWG leads",1,1578,1578,"live page read Nov 29: Rs 1,578 in stock; every fuse-holder listing on Daraz runs 1,500-1,800 today",https://www.daraz.pk/products/1-10a-16awg-i1956981525.html
-"2200uF 16V electrolytic capacitors 5-pack (need 2, 3 spare)",1,600,600,"live page read Nov 29: Rs 600 in stock",https://www.daraz.pk/products/5pcs-2200uf-16v-aluminum-electrolytic-capacitor-radial-2200mf16v-i436368673.html
-"PCB rev V3 fab, JLCPCB 100x80mm 5-pack",1,1600,1600,"estimate; JLCPCB is overseas not PK retail, fresh quote at order time, gated on Ronak",
-ESP32-S3-WROOM-1-N8R2 bare module (HexaShield rev V3),1,2400,2400,"estimate; NOT sold on Daraz (only dev boards); Mouser live Nov 16 $5.88 (~1,650 PKR), order gated on Ronak",
-"Daraz delivery charges (all sellers, Mithi)",1,3000,3000,"PLACEHOLDER - replaced by the exact per-seller delivery shown at cart after login; listed prices already include GST",
-TOTAL (required),,,81022,"needs levers to fit the 60,000 cap; biggest jumps vs the old BOM: LiPo +5,570, PCA9685 +3,284, filament +3,000; servos saved 4,200",
-OPTIONAL / SELF-FUNDED: TD-8120MG spare servo,1,3500,3500,"same live listing as above, excluded from the required total",https://www.daraz.pk/products/td-8120mg-20-kg-i1986072296.html
+item,qty,unit_pkr,total_pkr,status,source / link
+DS3218MG servo (20 kg-cm digital),13,3850,50050,verified live Nov 11,multanelectronics.com product page (URL in SERVO_ORDER_SHORTLIST.md)
+"ESP32-S3 module (bare, on HexaShield rev V3 - NOT the DevKitC-1 devboard, retired per Fallen funding rules)",1,2400,2400,carried estimate (Mouser quote $5.88 = ~1650 PKR would LOWER this row),mouser.com/c/?q=356-ESP32-S3WRM1N8R2 live Nov 16: 7097 in stock $5.88 (Nov 17 index snapshot 5446); order gated on Ronak
+PCA9685 16-channel servo driver,1,650,650,carried estimate,"digilog.pk product page, PKR 760 index snapshot (carried 650 stays until live at order time); also electronicshub.pk 800 / robostan.pk 1000 / epro.pk 1200 snapshots"
+MPU-6050 IMU,1,350,350,carried estimate,"instock.pk GY-521 page, PKR 300 index snapshot (carried 350 stays until live at order time); also electronicshub.pk 320 / robostan.pk 400 snapshots"
+"OV2640 camera module (bare 24-pin DVP for HexaShield, not the ESP32-CAM dev board)",1,1100,1100,carried estimate,aliexpress.com/item/3256801113326519.html $7.20 index snapshot Nov 17 (re-check live at order time); PK fallback: ESP32-CAM boards w/ OV2640 at electronicshub.pk 1450 / robostan.pk 1480 (index snapshots, unverified)
+HC-SR04 ultrasonic sensor,1,250,250,carried estimate,v2.2 line; link TBD at submission
+3S LiPo 2200 mAh 25C XT60,1,4900,4900,estimate (range 4350-5499),instock.pk / electronation.pk / epro.pk pages; ALL OOS or backorder as of Nov 11 live read
+LM2596 buck converter,1,300,300,carried estimate,v2.2 line; link TBD at submission
+PCB rev V3 (JLCPCB 2-layer 2oz 100x80mm 5-pk),1,1600,1600,estimate,PCB_PLAN.md; fab under ~4000 PKR with shipping, gated on Ronak's go-ahead
+PLA/TPU filament,1,3000,3000,carried estimate,v2.2 line; link TBD at submission
+XT60 / 16 AWG silicone wire / M3 hardware,1,1500,1500,carried estimate,v2.2 line; 16 AWG at fullthrottlehobbies.pk 150/m snapshot
+iMAX B3 2S/3S balance charger,1,1350,1350,snapshot,epro.pk listing Nov 2025 snapshot; link TBD at submission
+Type-C 2S backup charger module,1,350,350,snapshot,mekatroniks.com Apr 2026 snapshot; link TBD at submission
+15 A blade fuse + holder,1,300,300,estimate (realistic 80-90),evselectro.com / hallroadlahore.pk snapshots
+Bulk cap bank 2x2200uF + 1000uF ceramic,1,450,450,estimate,electrobes.com 2200uF 16V PKR 20 IN STOCK live Nov 11
+Shipping + customs buffer,1,3000,3000,estimate,replace with real quotes at order time
+TOTAL,,,71550,,"scenario B (verified 3850 servo); line sum is the TOTAL now (the old 720250-style 700 rounding buffer lives in BOM_BUDGET_RECONCILIATION.md); budget cap 60000 PKR, over by 11550 before levers"

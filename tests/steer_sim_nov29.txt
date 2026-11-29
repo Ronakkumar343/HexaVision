@@ -1,0 +1,12 @@
+Gait steering handoff sim, Nov 29 (v0.3 merge: vision -> gait queue)
+======================================================================
+  blue target at cx=170        -> WALK forward       [PASS]
+  blue target at cx=210        -> TURN 4deg right    [PASS]
+  blue target at cx=110        -> TURN 4deg left     [PASS]
+  no target 0.8s (40 ticks)    -> HOLD               [PASS]
+  no target 1.6s (80 ticks)    -> SCAN turn          [PASS]
+  sonar 15 cm preempts         -> AVOID stop         [PASS]
+  valid target off-deadband refreshes last_seen (never SCAN) -> TURN 4deg right    [PASS]
+  deadband edge 40px walks, 41px turns  [PASS]
+
+VERDICT: PASS

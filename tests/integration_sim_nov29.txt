@@ -1,0 +1,28 @@
+HexaVision integration sim, Nov 29 (v0.3 merged firmware: HSV + framing + WDT)
+==============================================================================
+
+A. 2-of-3 family window, VERBATIM port of classify_frame as shipped
+  solid red   x8 ticks -> votes R/G/B = 0/3/0  pick=2  [FAIL]
+  solid green x8 ticks -> votes R/G/B = 0/0/3  pick=3  [FAIL]
+  solid blue  x8 ticks -> votes R/G/B = 0/0/0  pick=0  [FAIL]
+  NOTE: as-shipped indexing writes history at 1..3 (3 = out of bounds)
+
+B. same window with the fix (write at f-1)
+  solid red   x8 ticks -> pick=1  [PASS]
+  solid green x8 ticks -> pick=2  [PASS]
+  solid blue  x8 ticks -> pick=3  [PASS]
+  flicker R R B R -> pick=1 (2-of-3 rejects the single blue)  [PASS]
+  isolated green in 1 of 3 -> pick=0 (needs 2-of-3)  [PASS]
+
+C. full tick pipeline on real RGB565 pixels + lossy stream
+  vision ticks: 5 (classify every tick, ship every other = 4 frames)
+  centroid from LUT classify: cx=158 cy=118 cells=4800 hist=(1, 0, 1)
+  blue blob detected on real LUT path  [PASS]
+  parser got 3/4 frames, resyncs 1, missed 1 after 1 header-byte dropped + 1 payload byte corrupted, 7-byte trickles
+  dropped header byte = one frame lost, next magic resyncs, seq gap counted  [PASS]
+
+D. watchdog tick-budget model (core 1 vision task, 10 Hz)
+  1000-tick worst-case vision tick = 20.8 ms vs 100 ms budget, WDT 5000 ms
+  feed sits at the TOP of the tick, before encode+send  [PASS]
+
+VERDICT: PASS  (A is expected to fail: that is the bug this sim documents)
