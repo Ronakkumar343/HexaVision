@@ -1,7 +1,7 @@
 /**
  * HexaVision firmware v0.3 - gait engine (core 0)
  * Ported from the v0.2 walk engine (Nov 8: FK/IK 200/200 PASS, 720-cmd sweep
- * PASS, tripod margin 46.3 mm, wave margin 94.3 mm) into the merged dual-core
+ * PASS, margin sims re-run Nov 30: swing-gap edge binds both gaits at 42.7 mm)
  * build, plus the three v0.3 gait additions:
  *   1. vision steering state machine (steer_sim_nov29 params, now driving the
  *      real servo writes instead of a sim stub)
