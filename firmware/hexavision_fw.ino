@@ -138,7 +138,7 @@ float read_battery_v() {
   return raw * (3.3f / 4095.0f) * 2.0f;
 }
 
-#define LOW_BATT_V 6.6   // 2S: 3.3 V/cell floor
+#define LOW_BATT_V 9.9   // 3S: 3.3 V/cell floor (11.1 V nominal, 12.6 V max)
 
 void setup() {
   Serial.begin(115200);
@@ -187,7 +187,7 @@ void loop() {
 }
 
 // wave gait (v0.3): one leg swings at a time, 6 x 0.6 s sub-cycles.
-// Stability margin 94.3 mm in sim (vs 46.3 tripod) - use for rough ground
+// v0.2 figure; Nov 30 re-sim: both gaits bottom out at 42.7 mm, wave's edge is 5 grounded feet
 // or when the battery monitor is in the warn band. Uses the leg_ik API
 // (stride_deg on the hip, lift_deg on the femur) with the cycloid lift
 // profile from the Nov 8 swing study: zero foot speed at touchdown.

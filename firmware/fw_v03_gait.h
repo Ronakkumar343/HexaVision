@@ -135,7 +135,7 @@ static void gait_turn(float phase, float sweep_deg) {
 }
 
 // wave gait (v0.3): one leg swings at a time, 6 x 0.6 s sub-cycles, margin
-// 94.3 mm. Used on rough ground or in the sonar slow band.
+// 5 grounded feet (contact redundancy). Used on rough ground or in the sonar slow band.
 static void gait_wave(float phase, float stride_deg = 14.0f) {
   const float LIFT = 24.0f;
   const LegId order[6] = { LF, RF, LM, RM, LR, RR };
