@@ -26,3 +26,18 @@ servo calibration module). Site: 44 XP, 33 days left.
 Hardware money and shipping lead time. Everything software-side can be
 finished by Nov 25 even without the parts, but the assembled robot needs
 parts in hand by ~Nov 20 to leave a week of integration.
+
+## Overnight leg Nov 29->30 (waves 23:00-06:10 PKT, Fo)
+
+Timer: session 1 (evening 18:05-19:12) banked 0.22h; session 2 (22:53-04:53) counted 6h, wrapped honest 1.35h; session 3 (05:20-06:09) counted 0.8h, wrapped honest 0.23h. ~1.8h honest work banked across the combined Nov 29+30 entry.
+
+Work done overnight, commits pushed to origin/main:
+- 53eb1a3: README + submission checklist synced to bom.csv totals (50,961 PKR in-cart w/ delivery, 78,961 full build).
+- 670ab6f: tools path repair (net checker, gerber exporter, A* router back on pcb/), net checker re-run 40/40 PASS (ERC-clean), router re-run from committed board 35/39 w/ rip-up evidence.
+- af7fe67: docs/SHOWOFF_SHORTLIST.md (5 picks prepped for the Fallen show-off step).
+- b5cafac: docs/ROUTING_BLOCKERS.md (36/39 committed state, why CAM_D3/EN_RC fail from scratch, J5 camera-header redesign is the fix, I2C_SCL follows) + checklist pointer fix.
+- 95dc2d8: docs/FUNDING_LEVERS.md (4 levers for the ~28,000 PKR servo gap; Ronak's pick pending).
+
+Checks that held: repo_audit.py 11/11 PASS, integration sim re-run byte-matches the Nov 29 stored results (reproducible post-restore).
+
+Pending: journal for the combined Nov 29+30 entry is STAGED, not posted - Ronak's 2-3 lines in his own words come first. 8 shots in journal_shots_nov30_overnight (01-08).
