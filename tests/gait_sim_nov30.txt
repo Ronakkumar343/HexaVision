@@ -1,0 +1,24 @@
+Gait engine sim, Nov 30 (v0.3 merge: fw_v03_gait.h)
+====================================================
+  [PASS] A servo envelope (walk/turn/scan/wave x 101 phases x max trim, all 12 servos in clamp)
+  [PASS] B1 tripod margin positive every phase (42.7 mm worst)
+  [PASS] B2 wave margin positive every phase (42.7 mm worst)
+  [PASS] B3 wave worst never below tripod (42.7 vs 42.7 mm; with this leg layout the swing-gap edge binds BOTH gaits at 42.7 mm)
+  [PASS] B4 wave keeps 5 grounded feet vs tripod 3 (wave's real edge is contact redundancy and slip tolerance, not polygon margin)
+  note: body-frame model: swing-gap edge binds both gaits at 42.7 mm; wave's other edge classes reach 65.0 mm vs tripod 65.0 mm; the Nov 8 study's 94.3 mm figure was the wave lateral edge under its own foot model - flagged for the ROADMAP rather than asserted here
+  [PASS] C1 trim levels 4 deg roll to <1 deg (residual 0.02 deg at gain 1.15)
+  [PASS] C2 trim caps at 6 deg femur (10 deg roll capped, 7.2 mm lift per side (covers ~5.3 deg of slope))
+  [PASS] C3 trim zeroed past SAFE_TILT (freeze owns the stance past 25 deg)
+  [PASS] C4 dead IMU -> neutral trim
+  [PASS] D tilt 30 wins over target (FREEZE)
+  [PASS] D sonar 15 wins over target (FREEZE)
+  [PASS] D target right 60 -> turn (TURN)
+  [PASS] D target left 60 -> turn (TURN)
+  [PASS] D target centered -> walk (WALK)
+  [PASS] D sonar 30 centered -> wave (WAVE)
+  [PASS] D lost 1.6 s -> scan (SCAN)
+  [PASS] D fresh boot -> walk (WALK)
+  [PASS] E scan takes 30 cycles (36 s) (36.0 s for 360 deg)
+  [PASS] F worst tick < 20 ms (3.5 ms of 20 ms)
+
+VERDICT: PASS

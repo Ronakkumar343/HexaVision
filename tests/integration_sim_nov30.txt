@@ -1,0 +1,12 @@
+Integration sim, Nov 30: vision -> steering -> gait commands
+========================================================
+  [PASS] 1 approach converges into deadband (1.2 s, 1 turn step(s), 8.2 deg left = 40 px dx, inside the 40 px deadband)
+  [PASS] 2 sonar freeze overrides vision (FREEZE)
+  [PASS] 3 slow band routes to wave (WAVE)
+  [PASS] 4 scan completes then walks on (36.0 s for 360 deg)
+  [PASS] 5a trim rises to femur cap (trim at 5 deg roll: -5.75 deg)
+  [PASS] 5b freeze takes over past 25 deg (froze at roll 25.5, trim was 0.00 deg (capped))
+  [PASS] 5c trim neutral while frozen (trim at 30 deg: 0.00)
+  [PASS] 6 tick schedule holds 50 Hz (max drift 0.0 ms over 60 s)
+
+VERDICT: PASS
