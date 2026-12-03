@@ -1,0 +1,162 @@
+{
+ "test": "show_loop_v2",
+ "date": "2026-12-03",
+ "firmware": "firmware/show_loop_v2.h",
+ "probes": [
+  {
+   "name": "p1_greet_to_follow",
+   "transitions": [
+    {
+     "from": "WAKE",
+     "to": "GREET"
+    },
+    {
+     "from": "GREET",
+     "to": "FOLLOW"
+    }
+   ],
+   "final_state": "FOLLOW",
+   "pass": true,
+   "note": "WAKE->GREET->FOLLOW, no stuck states"
+  },
+  {
+   "name": "p2_obstacle_hysteresis",
+   "transitions": [
+    {
+     "from": "FOLLOW",
+     "to": "OBSTACLE",
+     "at_cm": 18.0
+    },
+    {
+     "from": "OBSTACLE",
+     "to": "FOLLOW",
+     "at_cm": 26.0
+    }
+   ],
+   "final_state": "FOLLOW",
+   "pass": true,
+   "note": "enter <20, hold 22 (no chatter), resume >=25, 23 stays FOLLOW"
+  },
+  {
+   "name": "p3_scan_reacquire",
+   "transitions": [
+    {
+     "from": "FOLLOW",
+     "to": "SCAN"
+    },
+    {
+     "from": "SCAN",
+     "to": "FOLLOW"
+    }
+   ],
+   "final_state": "FOLLOW",
+   "pass": true,
+   "note": "lost target scans, reacquired -> FOLLOW"
+  },
+  {
+   "name": "p4_scan_timeout_bow",
+   "transitions": [
+    {
+     "from": "FOLLOW",
+     "to": "SCAN"
+    },
+    {
+     "from": "SCAN",
+     "to": "BOW"
+    }
+   ],
+   "final_state": "BOW",
+   "pass": true,
+   "note": "6.5 s lost -> BOW, demo ends politely"
+  },
+  {
+   "name": "p5_sonar_wins_over_scan",
+   "transitions": [
+    {
+     "from": "FOLLOW",
+     "to": "SCAN"
+    },
+    {
+     "from": "SCAN",
+     "to": "OBSTACLE"
+    },
+    {
+     "from": "OBSTACLE",
+     "to": "FOLLOW"
+    }
+   ],
+   "final_state": "FOLLOW",
+   "pass": true,
+   "note": "sonar preempts SCAN, no stale scan timeout fired after resume"
+  },
+  {
+   "name": "p6_full_demo_sequence",
+   "transitions": [
+    {
+     "t_ms": 0,
+     "from": "WAKE",
+     "to": "GREET"
+    },
+    {
+     "t_ms": 20,
+     "from": "GREET",
+     "to": "FOLLOW"
+    },
+    {
+     "t_ms": 200,
+     "from": "FOLLOW",
+     "to": "SCAN"
+    },
+    {
+     "t_ms": 1000,
+     "from": "SCAN",
+     "to": "FOLLOW"
+    },
+    {
+     "t_ms": 1400,
+     "from": "FOLLOW",
+     "to": "OBSTACLE"
+    },
+    {
+     "t_ms": 1600,
+     "from": "OBSTACLE",
+     "to": "FOLLOW"
+    },
+    {
+     "t_ms": 2400,
+     "from": "FOLLOW",
+     "to": "SCAN"
+    },
+    {
+     "t_ms": 2500,
+     "from": "SCAN",
+     "to": "FOLLOW"
+    }
+   ],
+   "final_state": "FOLLOW",
+   "pass": true,
+   "note": "full 5 s demo: greet/track/obstacle/scan/resume"
+  }
+ ],
+ "summary": {
+  "p1_greet_to_follow": {
+   "pass": true
+  },
+  "p2_obstacle_hysteresis": {
+   "pass": true
+  },
+  "p3_scan_reacquire": {
+   "pass": true
+  },
+  "p4_scan_timeout_bow": {
+   "pass": true
+  },
+  "p5_sonar_wins_over_scan": {
+   "pass": true
+  },
+  "p6_full_demo_sequence": {
+   "pass": true
+  }
+ },
+ "verdict": "PASS 6/6"
+}
