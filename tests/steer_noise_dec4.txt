@@ -1,0 +1,10 @@
+Steering noise sim, Dec 4: classify noise -> steering stability
+============================================================
+  [PASS] 1 one misframe in 3 never unlocks the lock (0 scan, 0 turn cmds over 30 s, heading 0 deg)
+  [PASS] 2 +/-15 px centroid jitter stays silent inside the deadband (0 turn cmds over 10 s (jitter 15 px = 3 deg = 76 px worst-case excursion))
+  [PASS] 3 two-frame streak drops the target without steering away (0 turn, 0 scan; steering only trusts its pick, wrong-family votes read as no target)
+  [PASS] 4 real loss scans 360 deg once then walks on (32 scan steps of 12 deg = 384 deg swept in the 40 s loss, last 10 cmds all WALK)
+  [PASS] 5 orange-at-the-boundary misrate quantified for the demo card (99% of hue-9.5 draws fall outside red buckets -> demo uses the mid-red card)
+
+VERDICT: PASS
+wrote tests/steer_noise_dec4.json

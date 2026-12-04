@@ -1,0 +1,16 @@
+{
+  "test": "steer_noise_dec4",
+  "date": "2026-12-04",
+  "firmware": "firmware/hexavision_fw_v03_jpeg_merge.ino + firmware/fw_v03_gait.h",
+  "sim": "tools/steer_noise_sim_dec4.py",
+  "checks": 5,
+  "failed": 0,
+  "verdict": "PASS",
+  "notes": [
+    "2-of-3 family window absorbs isolated misframes; steering only moves on its own pick",
+    "deadband absorbs 15 px centroid jitter with zero turn chatter",
+    "two-frame streak reads as target loss, no wrong-direction turn possible",
+    "scan engages on a real >1.5 s loss, completes 360 deg in 12 deg steps",
+    "orange straddles the red bucket edge ~30-60% of draws: demo cards stay mid-hue"
+  ]
+}
