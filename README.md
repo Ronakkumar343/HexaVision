@@ -44,6 +44,8 @@ the conflict table it resolves.
 - pcb/ - HexaShield rev V3 KiCad sources (.kicad_pro/.sch/.pcb/.prl) + gerbers.zip
 - kicad_libs/ - the symbol libraries the schematic pulls from
 - bom.csv - bill of materials, one link per part, prices in PKR
+- BOM.md - the same bill of materials as a viewable table, prices in USD
+  with the exchange rate noted and one source link per part
 - docs/ - pinmap, calibration procedure, submission checklist, roadmap
 - tests/ - logged results from the firmware test harness
 - tools/ - the scripts that built the board (router, net checker, exporters)
@@ -57,3 +59,5 @@ Daraz cart prices and delivery to Mithi: 50,961 PKR for the 16 items sitting
 in the cart (4 of 12 servos included), about 9,000 under the 60,000 cap, but
 the complete build with all 12 servos, PCB fab and the ESP32-S3 module reads
 78,961, about 19,000 over, so the servo gap needs a decision before ordering.
+The same BOM in USD lives in BOM.md: 297.32 USD for the complete build at the
+Dec 5 rate.
